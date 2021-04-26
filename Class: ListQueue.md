@@ -1,4 +1,4 @@
-# Class: LinkedQueue<T\>
+# Class: ListQueue<T\>
 
 ## Type parameters
 
@@ -14,7 +14,7 @@
 
 ### constructor
 
-\+ **new LinkedQueue**<T\>(`list?`: [*List*](../wiki/Interface:%20List)<T\>): [*LinkedQueue*](../wiki/Class:%20LinkedQueue)<T\>
+\+ **new ListQueue**<T\>(`list?`: [*List*](../wiki/Interface:%20List)<T\>): [*ListQueue*](../wiki/Class:%20ListQueue)<T\>
 
 #### Type parameters:
 
@@ -28,9 +28,9 @@
 | :------ | :------ |
 | `list` | [*List*](../wiki/Interface:%20List)<T\> |
 
-**Returns:** [*LinkedQueue*](../wiki/Class:%20LinkedQueue)<T\>
+**Returns:** [*ListQueue*](../wiki/Class:%20ListQueue)<T\>
 
-Defined in: [structures/queue/linkedQueue.ts:5](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/linkedQueue.ts#L5)
+Defined in: [structures/queue/listQueue.ts:5](https://github.com/havelessbemore/dastal/blob/5fab342/src/structures/queue/listQueue.ts#L5)
 
 ## Properties
 
@@ -38,7 +38,7 @@ Defined in: [structures/queue/linkedQueue.ts:5](https://github.com/havelessbemor
 
 • `Protected` **list**: [*List*](../wiki/Interface:%20List)<T\>
 
-Defined in: [structures/queue/linkedQueue.ts:5](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/linkedQueue.ts#L5)
+Defined in: [structures/queue/listQueue.ts:5](https://github.com/havelessbemore/dastal/blob/5fab342/src/structures/queue/listQueue.ts#L5)
 
 ## Accessors
 
@@ -52,7 +52,7 @@ The number of elements in this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue).[size](../wiki/Interface:%20Queue#size)
 
-Defined in: [structures/queue/linkedQueue.ts:27](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/linkedQueue.ts#L27)
+Defined in: [structures/queue/listQueue.ts:27](https://github.com/havelessbemore/dastal/blob/5fab342/src/structures/queue/listQueue.ts#L27)
 
 ## Methods
 
@@ -66,7 +66,7 @@ Removes all elements from this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/linkedQueue.ts:11](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/linkedQueue.ts#L11)
+Defined in: [structures/queue/listQueue.ts:11](https://github.com/havelessbemore/dastal/blob/5fab342/src/structures/queue/listQueue.ts#L11)
 
 ___
 
@@ -80,7 +80,7 @@ Retrieves and removes the head of this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/linkedQueue.ts:15](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/linkedQueue.ts#L15)
+Defined in: [structures/queue/listQueue.ts:15](https://github.com/havelessbemore/dastal/blob/5fab342/src/structures/queue/listQueue.ts#L15)
 
 ___
 
@@ -100,7 +100,7 @@ Inserts the specified value into this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/linkedQueue.ts:19](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/linkedQueue.ts#L19)
+Defined in: [structures/queue/listQueue.ts:19](https://github.com/havelessbemore/dastal/blob/5fab342/src/structures/queue/listQueue.ts#L19)
 
 ___
 
@@ -114,7 +114,7 @@ Retrieves, but does not remove, the head of this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/linkedQueue.ts:23](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/linkedQueue.ts#L23)
+Defined in: [structures/queue/listQueue.ts:23](https://github.com/havelessbemore/dastal/blob/5fab342/src/structures/queue/listQueue.ts#L23)
 
 ___
 
@@ -128,4 +128,4 @@ Convert the queue into an array
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/linkedQueue.ts:31](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/linkedQueue.ts#L31)
+Defined in: [structures/queue/listQueue.ts:31](https://github.com/havelessbemore/dastal/blob/5fab342/src/structures/queue/listQueue.ts#L31)

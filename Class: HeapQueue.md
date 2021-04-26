@@ -1,4 +1,4 @@
-# Class: PriorityQueue<T\>
+# Class: HeapQueue<T\>
 
 ## Type parameters
 
@@ -9,13 +9,13 @@
 ## Implements
 
 * [*Queue*](../wiki/Interface:%20Queue)<T\>
-* *Sorted*<T\>
+* [*Sorted*](../wiki/Interface:%20Sorted)<T\>
 
 ## Constructors
 
 ### constructor
 
-\+ **new PriorityQueue**<T\>(`heap`: [*Heap*](../wiki/Interface:%20Heap)<T\>): [*PriorityQueue*](../wiki/Class:%20PriorityQueue)<T\>
+\+ **new HeapQueue**<T\>(`heap`: [*Heap*](../wiki/Interface:%20Heap)<T\>): [*HeapQueue*](../wiki/Class:%20HeapQueue)<T\>
 
 #### Type parameters:
 
@@ -29,9 +29,9 @@
 | :------ | :------ |
 | `heap` | [*Heap*](../wiki/Interface:%20Heap)<T\> |
 
-**Returns:** [*PriorityQueue*](../wiki/Class:%20PriorityQueue)<T\>
+**Returns:** [*HeapQueue*](../wiki/Class:%20HeapQueue)<T\>
 
-Defined in: [structures/queue/priorityQueue.ts:5](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/priorityQueue.ts#L5)
+Defined in: [structures/queue/heapQueue.ts:6](https://github.com/havelessbemore/dastal/blob/5fab342/src/structures/queue/heapQueue.ts#L6)
 
 ## Properties
 
@@ -51,7 +51,7 @@ The number of elements in this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue).[size](../wiki/Interface:%20Queue#size)
 
-Defined in: [structures/queue/priorityQueue.ts:29](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/priorityQueue.ts#L29)
+Defined in: [structures/queue/heapQueue.ts:30](https://github.com/havelessbemore/dastal/blob/5fab342/src/structures/queue/heapQueue.ts#L30)
 
 ## Methods
 
@@ -65,19 +65,19 @@ Removes all elements from this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/priorityQueue.ts:8](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/priorityQueue.ts#L8)
+Defined in: [structures/queue/heapQueue.ts:9](https://github.com/havelessbemore/dastal/blob/5fab342/src/structures/queue/heapQueue.ts#L9)
 
 ___
 
 ### comparator
 
-▸ **comparator**(): *Comparator*<T\>
+▸ **comparator**(): [*Comparator*](../wiki/Interface:%20Comparator)<T\>
 
-**Returns:** *Comparator*<T\>
+**Returns:** [*Comparator*](../wiki/Interface:%20Comparator)<T\>
 
-Implementation of: Sorted.comparator
+Implementation of: [Sorted](../wiki/Interface:%20Sorted)
 
-Defined in: [structures/queue/priorityQueue.ts:12](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/priorityQueue.ts#L12)
+Defined in: [structures/queue/heapQueue.ts:13](https://github.com/havelessbemore/dastal/blob/5fab342/src/structures/queue/heapQueue.ts#L13)
 
 ___
 
@@ -91,7 +91,7 @@ Retrieves and removes the head of this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/priorityQueue.ts:21](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/priorityQueue.ts#L21)
+Defined in: [structures/queue/heapQueue.ts:22](https://github.com/havelessbemore/dastal/blob/5fab342/src/structures/queue/heapQueue.ts#L22)
 
 ___
 
@@ -111,7 +111,7 @@ Inserts the specified value into this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/priorityQueue.ts:16](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/priorityQueue.ts#L16)
+Defined in: [structures/queue/heapQueue.ts:17](https://github.com/havelessbemore/dastal/blob/5fab342/src/structures/queue/heapQueue.ts#L17)
 
 ___
 
@@ -125,7 +125,7 @@ Retrieves, but does not remove, the head of this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/priorityQueue.ts:25](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/priorityQueue.ts#L25)
+Defined in: [structures/queue/heapQueue.ts:26](https://github.com/havelessbemore/dastal/blob/5fab342/src/structures/queue/heapQueue.ts#L26)
 
 ___
 
@@ -139,4 +139,4 @@ Convert the queue into an array
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/priorityQueue.ts:33](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/priorityQueue.ts#L33)
+Defined in: [structures/queue/heapQueue.ts:34](https://github.com/havelessbemore/dastal/blob/5fab342/src/structures/queue/heapQueue.ts#L34)
