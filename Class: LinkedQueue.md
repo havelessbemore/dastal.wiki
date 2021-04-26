@@ -14,7 +14,7 @@
 
 ### constructor
 
-\+ **new LinkedQueue**<T\>(): [*LinkedQueue*](../wiki/Class:%20LinkedQueue)<T\>
+\+ **new LinkedQueue**<T\>(`list?`: [*List*](../wiki/Interface:%20List)<T\>): [*LinkedQueue*](../wiki/Class:%20LinkedQueue)<T\>
 
 #### Type parameters:
 
@@ -22,25 +22,23 @@
 | :------ |
 | `T` |
 
+#### Parameters:
+
+| Name | Type |
+| :------ | :------ |
+| `list` | [*List*](../wiki/Interface:%20List)<T\> |
+
 **Returns:** [*LinkedQueue*](../wiki/Class:%20LinkedQueue)<T\>
 
-Defined in: [structures/queue/linkedQueue.ts:10](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/linkedQueue.ts#L10)
+Defined in: [structures/queue/linkedQueue.ts:5](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/linkedQueue.ts#L5)
 
 ## Properties
 
-### length
+### list
 
-• `Protected` **length**: *number*
+• `Protected` **list**: [*List*](../wiki/Interface:%20List)<T\>
 
-Defined in: [structures/queue/linkedQueue.ts:9](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/linkedQueue.ts#L9)
-
-___
-
-### tail
-
-• `Protected` `Optional` **tail**: [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\>
-
-Defined in: [structures/queue/linkedQueue.ts:10](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/linkedQueue.ts#L10)
+Defined in: [structures/queue/linkedQueue.ts:5](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/linkedQueue.ts#L5)
 
 ## Accessors
 
@@ -54,7 +52,7 @@ The number of elements in this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue).[size](../wiki/Interface:%20Queue#size)
 
-Defined in: [structures/queue/linkedQueue.ts:54](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/linkedQueue.ts#L54)
+Defined in: [structures/queue/linkedQueue.ts:27](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/linkedQueue.ts#L27)
 
 ## Methods
 
@@ -68,21 +66,21 @@ Removes all elements from this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/linkedQueue.ts:16](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/linkedQueue.ts#L16)
+Defined in: [structures/queue/linkedQueue.ts:11](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/linkedQueue.ts#L11)
 
 ___
 
 ### dequeue
 
-▸ **dequeue**(): ``null`` \| T
+▸ **dequeue**(): *undefined* \| T
 
 Retrieves and removes the head of this queue
 
-**Returns:** ``null`` \| T
+**Returns:** *undefined* \| T
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/linkedQueue.ts:21](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/linkedQueue.ts#L21)
+Defined in: [structures/queue/linkedQueue.ts:15](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/linkedQueue.ts#L15)
 
 ___
 
@@ -102,21 +100,21 @@ Inserts the specified value into this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/linkedQueue.ts:35](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/linkedQueue.ts#L35)
+Defined in: [structures/queue/linkedQueue.ts:19](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/linkedQueue.ts#L19)
 
 ___
 
 ### peek
 
-▸ **peek**(): ``null`` \| T
+▸ **peek**(): *undefined* \| T
 
 Retrieves, but does not remove, the head of this queue
 
-**Returns:** ``null`` \| T
+**Returns:** *undefined* \| T
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/linkedQueue.ts:50](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/linkedQueue.ts#L50)
+Defined in: [structures/queue/linkedQueue.ts:23](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/linkedQueue.ts#L23)
 
 ___
 
@@ -130,4 +128,4 @@ Convert the queue into an array
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/linkedQueue.ts:58](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/linkedQueue.ts#L58)
+Defined in: [structures/queue/linkedQueue.ts:31](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/linkedQueue.ts#L31)

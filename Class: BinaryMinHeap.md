@@ -35,7 +35,7 @@
 
 Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
 
-Defined in: [structures/heap/binaryHeap.ts:5](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryHeap.ts#L5)
+Defined in: [structures/heap/binaryHeap.ts:5](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L5)
 
 ## Properties
 
@@ -45,7 +45,7 @@ Defined in: [structures/heap/binaryHeap.ts:5](https://github.com/havelessbemore/
 
 Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap).[_comparator](../wiki/Class:%20BinaryHeap#_comparator)
 
-Defined in: [structures/heap/binaryHeap.ts:5](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryHeap.ts#L5)
+Defined in: [structures/heap/binaryHeap.ts:5](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L5)
 
 ___
 
@@ -63,9 +63,28 @@ Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap).[array](../wiki/Class:
 
 **Returns:** *number*
 
-Defined in: [structures/heap/binaryHeap.ts:101](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryHeap.ts#L101)
+Defined in: [structures/heap/binaryHeap.ts:132](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L132)
 
 ## Methods
+
+### \_ate
+
+▸ `Protected`**_ate**(`a`: T, `b`: T): *boolean*
+
+#### Parameters:
+
+| Name | Type |
+| :------ | :------ |
+| `a` | T |
+| `b` | T |
+
+**Returns:** *boolean*
+
+Overrides: [BinaryHeap](../wiki/Class:%20BinaryHeap)
+
+Defined in: [structures/heap/binaryMinHeap.ts:5](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryMinHeap.ts#L5)
+
+___
 
 ### \_bubbleUp
 
@@ -82,7 +101,25 @@ Defined in: [structures/heap/binaryHeap.ts:101](https://github.com/havelessbemor
 
 Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
 
-Defined in: [structures/heap/binaryHeap.ts:105](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryHeap.ts#L105)
+Defined in: [structures/heap/binaryHeap.ts:146](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L146)
+
+___
+
+### \_find
+
+▸ `Protected`**_find**(`element`: T): *number*
+
+#### Parameters:
+
+| Name | Type |
+| :------ | :------ |
+| `element` | T |
+
+**Returns:** *number*
+
+Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
+
+Defined in: [structures/heap/binaryHeap.ts:14](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L14)
 
 ___
 
@@ -100,7 +137,7 @@ ___
 
 Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
 
-Defined in: [structures/heap/binaryHeap.ts:15](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryHeap.ts#L15)
+Defined in: [structures/heap/binaryHeap.ts:24](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L24)
 
 ___
 
@@ -119,26 +156,7 @@ ___
 
 Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
 
-Defined in: [structures/heap/binaryHeap.ts:126](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryHeap.ts#L126)
-
-___
-
-### ate
-
-▸ `Protected`**ate**(`a`: T, `b`: T): *boolean*
-
-#### Parameters:
-
-| Name | Type |
-| :------ | :------ |
-| `a` | T |
-| `b` | T |
-
-**Returns:** *boolean*
-
-Overrides: [BinaryHeap](../wiki/Class:%20BinaryHeap)
-
-Defined in: [structures/heap/binaryMinHeap.ts:5](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryMinHeap.ts#L5)
+Defined in: [structures/heap/binaryHeap.ts:167](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L167)
 
 ___
 
@@ -150,7 +168,7 @@ ___
 
 Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
 
-Defined in: [structures/heap/binaryHeap.ts:22](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryHeap.ts#L22)
+Defined in: [structures/heap/binaryHeap.ts:31](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L31)
 
 ___
 
@@ -162,43 +180,61 @@ ___
 
 Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
 
-Defined in: [structures/heap/binaryHeap.ts:26](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryHeap.ts#L26)
+Defined in: [structures/heap/binaryHeap.ts:35](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L35)
+
+___
+
+### contains
+
+▸ **contains**(`element`: T): *boolean*
+
+#### Parameters:
+
+| Name | Type |
+| :------ | :------ |
+| `element` | T |
+
+**Returns:** *boolean*
+
+Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
+
+Defined in: [structures/heap/binaryHeap.ts:39](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L39)
+
+___
+
+### delete
+
+▸ **delete**(`element`: T): *boolean*
+
+#### Parameters:
+
+| Name | Type |
+| :------ | :------ |
+| `element` | T |
+
+**Returns:** *boolean*
+
+Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
+
+Defined in: [structures/heap/binaryHeap.ts:43](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L43)
 
 ___
 
 ### heapify
 
-▸ **heapify**(`iterable`: *Iterable*<T\>): [*BinaryMinHeap*](../wiki/Class:%20BinaryMinHeap)<T\>
+▸ **heapify**(...`iterables`: *Iterable*<T\>[]): [*BinaryMinHeap*](../wiki/Class:%20BinaryMinHeap)<T\>
 
 #### Parameters:
 
 | Name | Type |
 | :------ | :------ |
-| `iterable` | *Iterable*<T\> |
+| `...iterables` | *Iterable*<T\>[] |
 
 **Returns:** [*BinaryMinHeap*](../wiki/Class:%20BinaryMinHeap)<T\>
 
 Overrides: [BinaryHeap](../wiki/Class:%20BinaryHeap)
 
-Defined in: [structures/heap/binaryMinHeap.ts:9](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryMinHeap.ts#L9)
-
-___
-
-### meld
-
-▸ **meld**(`heap`: [*Heap*](../wiki/Interface:%20Heap)<T\>): [*BinaryMinHeap*](../wiki/Class:%20BinaryMinHeap)<T\>
-
-#### Parameters:
-
-| Name | Type |
-| :------ | :------ |
-| `heap` | [*Heap*](../wiki/Interface:%20Heap)<T\> |
-
-**Returns:** [*BinaryMinHeap*](../wiki/Class:%20BinaryMinHeap)<T\>
-
-Overrides: [BinaryHeap](../wiki/Class:%20BinaryHeap)
-
-Defined in: [structures/heap/binaryMinHeap.ts:15](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryMinHeap.ts#L15)
+Defined in: [structures/heap/binaryMinHeap.ts:9](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryMinHeap.ts#L9)
 
 ___
 
@@ -216,7 +252,7 @@ ___
 
 Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
 
-Defined in: [structures/heap/binaryHeap.ts:30](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryHeap.ts#L30)
+Defined in: [structures/heap/binaryHeap.ts:62](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L62)
 
 ___
 
@@ -228,7 +264,7 @@ ___
 
 Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
 
-Defined in: [structures/heap/binaryHeap.ts:39](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryHeap.ts#L39)
+Defined in: [structures/heap/binaryHeap.ts:70](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L70)
 
 ___
 
@@ -240,7 +276,7 @@ ___
 
 Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
 
-Defined in: [structures/heap/binaryHeap.ts:43](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryHeap.ts#L43)
+Defined in: [structures/heap/binaryHeap.ts:74](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L74)
 
 ___
 
@@ -258,7 +294,7 @@ ___
 
 Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
 
-Defined in: [structures/heap/binaryHeap.ts:63](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryHeap.ts#L63)
+Defined in: [structures/heap/binaryHeap.ts:94](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L94)
 
 ___
 
@@ -276,7 +312,7 @@ ___
 
 Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
 
-Defined in: [structures/heap/binaryHeap.ts:72](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryHeap.ts#L72)
+Defined in: [structures/heap/binaryHeap.ts:103](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L103)
 
 ___
 
@@ -294,7 +330,7 @@ ___
 
 Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
 
-Defined in: [structures/heap/binaryHeap.ts:86](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryHeap.ts#L86)
+Defined in: [structures/heap/binaryHeap.ts:117](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L117)
 
 ___
 
@@ -306,4 +342,22 @@ ___
 
 Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
 
-Defined in: [structures/heap/binaryHeap.ts:157](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/heap/binaryHeap.ts#L157)
+Defined in: [structures/heap/binaryHeap.ts:198](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L198)
+
+___
+
+### update
+
+▸ **update**(`element`: T): *boolean*
+
+#### Parameters:
+
+| Name | Type |
+| :------ | :------ |
+| `element` | T |
+
+**Returns:** *boolean*
+
+Inherited from: [BinaryHeap](../wiki/Class:%20BinaryHeap)
+
+Defined in: [structures/heap/binaryHeap.ts:136](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/heap/binaryHeap.ts#L136)

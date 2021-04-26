@@ -31,7 +31,7 @@
 
 **Returns:** [*PriorityQueue*](../wiki/Class:%20PriorityQueue)<T\>
 
-Defined in: [structures/queue/priorityQueue.ts:5](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/priorityQueue.ts#L5)
+Defined in: [structures/queue/priorityQueue.ts:5](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/priorityQueue.ts#L5)
 
 ## Properties
 
@@ -51,7 +51,7 @@ The number of elements in this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue).[size](../wiki/Interface:%20Queue#size)
 
-Defined in: [structures/queue/priorityQueue.ts:29](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/priorityQueue.ts#L29)
+Defined in: [structures/queue/priorityQueue.ts:29](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/priorityQueue.ts#L29)
 
 ## Methods
 
@@ -65,7 +65,7 @@ Removes all elements from this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/priorityQueue.ts:8](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/priorityQueue.ts#L8)
+Defined in: [structures/queue/priorityQueue.ts:8](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/priorityQueue.ts#L8)
 
 ___
 
@@ -77,21 +77,21 @@ ___
 
 Implementation of: Sorted.comparator
 
-Defined in: [structures/queue/priorityQueue.ts:12](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/priorityQueue.ts#L12)
+Defined in: [structures/queue/priorityQueue.ts:12](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/priorityQueue.ts#L12)
 
 ___
 
 ### dequeue
 
-▸ **dequeue**(): ``null`` \| T
+▸ **dequeue**(): *undefined* \| T
 
 Retrieves and removes the head of this queue
 
-**Returns:** ``null`` \| T
+**Returns:** *undefined* \| T
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/priorityQueue.ts:21](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/priorityQueue.ts#L21)
+Defined in: [structures/queue/priorityQueue.ts:21](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/priorityQueue.ts#L21)
 
 ___
 
@@ -111,21 +111,21 @@ Inserts the specified value into this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/priorityQueue.ts:16](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/priorityQueue.ts#L16)
+Defined in: [structures/queue/priorityQueue.ts:16](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/priorityQueue.ts#L16)
 
 ___
 
 ### peek
 
-▸ **peek**(): ``null`` \| T
+▸ **peek**(): *undefined* \| T
 
 Retrieves, but does not remove, the head of this queue
 
-**Returns:** ``null`` \| T
+**Returns:** *undefined* \| T
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/priorityQueue.ts:25](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/priorityQueue.ts#L25)
+Defined in: [structures/queue/priorityQueue.ts:25](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/priorityQueue.ts#L25)
 
 ___
 
@@ -139,4 +139,4 @@ Convert the queue into an array
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/priorityQueue.ts:33](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/priorityQueue.ts#L33)
+Defined in: [structures/queue/priorityQueue.ts:33](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/priorityQueue.ts#L33)

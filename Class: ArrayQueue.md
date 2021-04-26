@@ -30,7 +30,7 @@
 
 **Returns:** [*ArrayQueue*](../wiki/Class:%20ArrayQueue)<T\>
 
-Defined in: [structures/queue/arrayQueue.ts:3](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/arrayQueue.ts#L3)
+Defined in: [structures/queue/arrayQueue.ts:3](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/arrayQueue.ts#L3)
 
 ## Properties
 
@@ -50,7 +50,7 @@ The number of elements in this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue).[size](../wiki/Interface:%20Queue#size)
 
-Defined in: [structures/queue/arrayQueue.ts:23](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/arrayQueue.ts#L23)
+Defined in: [structures/queue/arrayQueue.ts:23](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/arrayQueue.ts#L23)
 
 ## Methods
 
@@ -64,21 +64,21 @@ Removes all elements from this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/arrayQueue.ts:6](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/arrayQueue.ts#L6)
+Defined in: [structures/queue/arrayQueue.ts:6](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/arrayQueue.ts#L6)
 
 ___
 
 ### dequeue
 
-▸ **dequeue**(): ``null`` \| T
+▸ **dequeue**(): *undefined* \| T
 
 Retrieves and removes the head of this queue
 
-**Returns:** ``null`` \| T
+**Returns:** *undefined* \| T
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/arrayQueue.ts:15](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/arrayQueue.ts#L15)
+Defined in: [structures/queue/arrayQueue.ts:15](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/arrayQueue.ts#L15)
 
 ___
 
@@ -98,21 +98,21 @@ Inserts the specified value into this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/arrayQueue.ts:10](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/arrayQueue.ts#L10)
+Defined in: [structures/queue/arrayQueue.ts:10](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/arrayQueue.ts#L10)
 
 ___
 
 ### peek
 
-▸ **peek**(): ``null`` \| T
+▸ **peek**(): *undefined* \| T
 
 Retrieves, but does not remove, the head of this queue
 
-**Returns:** ``null`` \| T
+**Returns:** *undefined* \| T
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/arrayQueue.ts:19](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/arrayQueue.ts#L19)
+Defined in: [structures/queue/arrayQueue.ts:19](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/arrayQueue.ts#L19)
 
 ___
 
@@ -126,4 +126,4 @@ Convert the queue into an array
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [structures/queue/arrayQueue.ts:27](https://github.com/havelessbemore/dastal/blob/cbab567/src/structures/queue/arrayQueue.ts#L27)
+Defined in: [structures/queue/arrayQueue.ts:27](https://github.com/havelessbemore/dastal/blob/563c214/src/structures/queue/arrayQueue.ts#L27)
