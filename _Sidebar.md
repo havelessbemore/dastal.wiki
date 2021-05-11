@@ -3,26 +3,18 @@
 
 ### Classes
 
-- [ArrayList](../wiki/Class:%20ArrayList)
-- [ArrayQueue](../wiki/Class:%20ArrayQueue)
-- [ArrayStack](../wiki/Class:%20ArrayStack)
-- [BinaryHeap](../wiki/Class:%20BinaryHeap)
-- [BinaryMaxHeap](../wiki/Class:%20BinaryMaxHeap)
-- [BinaryMinHeap](../wiki/Class:%20BinaryMinHeap)
-- [HeapQueue](../wiki/Class:%20HeapQueue)
-- [LinkedList](../wiki/Class:%20LinkedList)
-- [ListQueue](../wiki/Class:%20ListQueue)
-- [ListStack](../wiki/Class:%20ListStack)
+- [InOrderSegmentTree](../wiki/Class:%20InOrderSegmentTree)
+- [LevelOrderSegmentTree](../wiki/Class:%20LevelOrderSegmentTree)
 
 ### Interfaces
 
+- [Combinator](../wiki/Interface:%20Combinator)
+- [CombineFn](../wiki/Interface:%20CombineFn)
 - [Comparator](../wiki/Interface:%20Comparator)
-- [ComparatorFn](../wiki/Interface:%20ComparatorFn)
-- [Heap](../wiki/Interface:%20Heap)
-- [LinkedNode](../wiki/Interface:%20LinkedNode)
-- [List](../wiki/Interface:%20List)
-- [Queue](../wiki/Interface:%20Queue)
+- [CompareFn](../wiki/Interface:%20CompareFn)
+- [SegmentTree](../wiki/Interface:%20SegmentTree)
+- [SortFn](../wiki/Interface:%20SortFn)
 - [Sortable](../wiki/Interface:%20Sortable)
-- [SortableFn](../wiki/Interface:%20SortableFn)
 - [Sorted](../wiki/Interface:%20Sorted)
-- [Stack](../wiki/Interface:%20Stack)
+- [TokenizeFn](../wiki/Interface:%20TokenizeFn)
+- [Tokenizer](../wiki/Interface:%20Tokenizer)

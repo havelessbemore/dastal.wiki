@@ -10,6 +10,6 @@
 
 ### compare
 
-• **compare**: [*ComparatorFn*](../wiki/Interface:%20ComparatorFn)<T\>
+• **compare**: [*CompareFn*](../wiki/Interface:%20CompareFn)<T\>
 
-Defined in: [comparable.ts:5](https://github.com/havelessbemore/dastal/blob/5fab342/src/comparable.ts#L5)
+Defined in: [src/index.ts:28](https://github.com/havelessbemore/dastal/blob/3cce60b/src/index.ts#L28)
