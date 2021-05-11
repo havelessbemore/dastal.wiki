@@ -14,4 +14,4 @@
 
 **Returns:** [*Comparator*](../wiki/Interface:%20Comparator)<T\>
 
-Defined in: [src/index.ts:49](https://github.com/havelessbemore/dastal/blob/7cfb505/src/index.ts#L49)
+Defined in: [src/index.ts:49](https://github.com/havelessbemore/dastal/blob/27768c3/src/index.ts#L49)

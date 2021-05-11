@@ -12,4 +12,4 @@
 
 • **sort**: [*SortFn*](../wiki/Interface:%20SortFn)<T\>
 
-Defined in: [src/index.ts:42](https://github.com/havelessbemore/dastal/blob/7cfb505/src/index.ts#L42)
+Defined in: [src/index.ts:42](https://github.com/havelessbemore/dastal/blob/27768c3/src/index.ts#L42)
