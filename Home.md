@@ -4,18 +4,20 @@
 
 ### Classes
 
-- [InOrderSegmentTree](../wiki/Class:%20InOrderSegmentTree)
-- [LevelOrderSegmentTree](../wiki/Class:%20LevelOrderSegmentTree)
+- [ArrayList](../wiki/Class:%20ArrayList)
+- [ArrayQueue](../wiki/Class:%20ArrayQueue)
+- [ArrayStack](../wiki/Class:%20ArrayStack)
+- [DoublyLinkedList](../wiki/Class:%20DoublyLinkedList)
+- [LinkedList](../wiki/Class:%20LinkedList)
+- [LinkedQueue](../wiki/Class:%20LinkedQueue)
+- [LinkedStack](../wiki/Class:%20LinkedStack)
 
 ### Interfaces
 
 - [Combinator](../wiki/Interface:%20Combinator)
 - [CombineFn](../wiki/Interface:%20CombineFn)
-- [Comparator](../wiki/Interface:%20Comparator)
-- [CompareFn](../wiki/Interface:%20CompareFn)
-- [SegmentTree](../wiki/Interface:%20SegmentTree)
-- [SortFn](../wiki/Interface:%20SortFn)
-- [Sortable](../wiki/Interface:%20Sortable)
-- [Sorted](../wiki/Interface:%20Sorted)
-- [TokenizeFn](../wiki/Interface:%20TokenizeFn)
-- [Tokenizer](../wiki/Interface:%20Tokenizer)
+- [DoublyLinkedNode](../wiki/Interface:%20DoublyLinkedNode)
+- [LinkedNode](../wiki/Interface:%20LinkedNode)
+- [List](../wiki/Interface:%20List)
+- [Queue](../wiki/Interface:%20Queue)
+- [Stack](../wiki/Interface:%20Stack)
