@@ -34,7 +34,7 @@ Operations that index into the list will traverse the list from the beginning or
 
 **Returns:** [*DoublyLinkedList*](../wiki/Class:%20DoublyLinkedList)<T\>
 
-Defined in: [src/list/doublyLinkedList.ts:37](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/list/doublyLinkedList.ts#L37)
+Defined in: [src/list/doublyLinkedList.ts:37](https://github.com/havelessbemore/dastal/blob/f1eca00/src/list/doublyLinkedList.ts#L37)
 
 ## Accessors
 
@@ -48,7 +48,7 @@ The number of elements in this list
 
 Implementation of: [List](../wiki/Interface:%20List).[size](../wiki/Interface:%20List#size)
 
-Defined in: [src/list/doublyLinkedList.ts:177](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/list/doublyLinkedList.ts#L177)
+Defined in: [src/list/doublyLinkedList.ts:236](https://github.com/havelessbemore/dastal/blob/f1eca00/src/list/doublyLinkedList.ts#L236)
 
 ## Methods
 
@@ -66,7 +66,7 @@ An iterator through the list
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/doublyLinkedList.ts:187](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/list/doublyLinkedList.ts#L187)
+Defined in: [src/list/doublyLinkedList.ts:246](https://github.com/havelessbemore/dastal/blob/f1eca00/src/list/doublyLinkedList.ts#L246)
 
 ___
 
@@ -87,7 +87,7 @@ Add the element at the specified index
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/doublyLinkedList.ts:53](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/list/doublyLinkedList.ts#L53)
+Defined in: [src/list/doublyLinkedList.ts:53](https://github.com/havelessbemore/dastal/blob/f1eca00/src/list/doublyLinkedList.ts#L53)
 
 ___
 
@@ -101,7 +101,56 @@ Removes all elements
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/doublyLinkedList.ts:65](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/list/doublyLinkedList.ts#L65)
+Defined in: [src/list/doublyLinkedList.ts:65](https://github.com/havelessbemore/dastal/blob/f1eca00/src/list/doublyLinkedList.ts#L65)
+
+___
+
+### concat
+
+▸ **concat**(...`lists`: *Iterable*<T\>[]): [*DoublyLinkedList*](../wiki/Class:%20DoublyLinkedList)<T\>
+
+Combines the list with multiple iterables into a new list.
+Does not modify the existing list or inputs.
+
+#### Parameters:
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `...lists` | *Iterable*<T\>[] | — Additional iterables to add to the end of the list. |
+
+**Returns:** [*DoublyLinkedList*](../wiki/Class:%20DoublyLinkedList)<T\>
+
+A new list consisting of the elements in the list on which
+it is called, followed in order by the elements of each argument. It
+does not recurse into nested iterable arguments
+
+Implementation of: [List](../wiki/Interface:%20List)
+
+Defined in: [src/list/doublyLinkedList.ts:79](https://github.com/havelessbemore/dastal/blob/f1eca00/src/list/doublyLinkedList.ts#L79)
+
+___
+
+### fill
+
+▸ **fill**(`element`: T, `min?`: *number*, `max?`: *number*): [*DoublyLinkedList*](../wiki/Class:%20DoublyLinkedList)<T\>
+
+Returns the this object after filling the section identified by min and max with element
+
+#### Parameters:
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `element` | T | — element to fill list section with |
+| `min?` | *number* | index to start filling the list at. If start is negative, it is treated as length+start where length is the length of the list. |
+| `max?` | *number* | - |
+
+**Returns:** [*DoublyLinkedList*](../wiki/Class:%20DoublyLinkedList)<T\>
+
+The list on which this method was called
+
+Implementation of: [List](../wiki/Interface:%20List)
+
+Defined in: [src/list/doublyLinkedList.ts:99](https://github.com/havelessbemore/dastal/blob/f1eca00/src/list/doublyLinkedList.ts#L99)
 
 ___
 
@@ -123,7 +172,7 @@ The element at the index, or `undefined` if index is invalid
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/doublyLinkedList.ts:76](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/list/doublyLinkedList.ts#L76)
+Defined in: [src/list/doublyLinkedList.ts:120](https://github.com/havelessbemore/dastal/blob/f1eca00/src/list/doublyLinkedList.ts#L120)
 
 ___
 
@@ -146,7 +195,7 @@ The previous element at the index, or `undefined` if index is invalid
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/doublyLinkedList.ts:88](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/list/doublyLinkedList.ts#L88)
+Defined in: [src/list/doublyLinkedList.ts:132](https://github.com/havelessbemore/dastal/blob/f1eca00/src/list/doublyLinkedList.ts#L132)
 
 ___
 
@@ -162,7 +211,7 @@ The element at the end of the list, or `undefined` if empty.
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/doublyLinkedList.ts:102](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/list/doublyLinkedList.ts#L102)
+Defined in: [src/list/doublyLinkedList.ts:146](https://github.com/havelessbemore/dastal/blob/f1eca00/src/list/doublyLinkedList.ts#L146)
 
 ___
 
@@ -184,7 +233,7 @@ Inserts the specified element into the end of the list
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/doublyLinkedList.ts:119](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/list/doublyLinkedList.ts#L119)
+Defined in: [src/list/doublyLinkedList.ts:163](https://github.com/havelessbemore/dastal/blob/f1eca00/src/list/doublyLinkedList.ts#L163)
 
 ___
 
@@ -206,7 +255,23 @@ The element at the index or `undefined` if the index is invalid
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/doublyLinkedList.ts:132](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/list/doublyLinkedList.ts#L132)
+Defined in: [src/list/doublyLinkedList.ts:176](https://github.com/havelessbemore/dastal/blob/f1eca00/src/list/doublyLinkedList.ts#L176)
+
+___
+
+### reverse
+
+▸ **reverse**(): [*DoublyLinkedList*](../wiki/Class:%20DoublyLinkedList)<T\>
+
+Reverses the elements in the list in place.
+
+**Returns:** [*DoublyLinkedList*](../wiki/Class:%20DoublyLinkedList)<T\>
+
+a reference to the same list
+
+Implementation of: [List](../wiki/Interface:%20List)
+
+Defined in: [src/list/doublyLinkedList.ts:191](https://github.com/havelessbemore/dastal/blob/f1eca00/src/list/doublyLinkedList.ts#L191)
 
 ___
 
@@ -229,7 +294,7 @@ The previous element in the index, or undefined if the index is invalid
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/doublyLinkedList.ts:150](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/list/doublyLinkedList.ts#L150)
+Defined in: [src/list/doublyLinkedList.ts:209](https://github.com/havelessbemore/dastal/blob/f1eca00/src/list/doublyLinkedList.ts#L209)
 
 ___
 
@@ -245,7 +310,7 @@ The element at the front of the list or `undefined` if this list is empty.
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/doublyLinkedList.ts:164](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/list/doublyLinkedList.ts#L164)
+Defined in: [src/list/doublyLinkedList.ts:223](https://github.com/havelessbemore/dastal/blob/f1eca00/src/list/doublyLinkedList.ts#L223)
 
 ___
 
@@ -267,4 +332,4 @@ Inserts the specified element into the front of the list
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/doublyLinkedList.ts:201](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/list/doublyLinkedList.ts#L201)
+Defined in: [src/list/doublyLinkedList.ts:260](https://github.com/havelessbemore/dastal/blob/f1eca00/src/list/doublyLinkedList.ts#L260)

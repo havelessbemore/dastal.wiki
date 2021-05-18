@@ -32,7 +32,7 @@ A linked list implementation of the [Stack](../wiki/Interface:%20Stack) interfac
 
 **Returns:** [*LinkedStack*](../wiki/Class:%20LinkedStack)<T\>
 
-Defined in: [src/stack/linkedStack.ts:11](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/stack/linkedStack.ts#L11)
+Defined in: [src/stack/linkedStack.ts:11](https://github.com/havelessbemore/dastal/blob/f1eca00/src/stack/linkedStack.ts#L11)
 
 ## Accessors
 
@@ -46,7 +46,7 @@ The number of elements in the stack
 
 Implementation of: [Stack](../wiki/Interface:%20Stack).[size](../wiki/Interface:%20Stack#size)
 
-Defined in: [src/stack/linkedStack.ts:54](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/stack/linkedStack.ts#L54)
+Defined in: [src/stack/linkedStack.ts:54](https://github.com/havelessbemore/dastal/blob/f1eca00/src/stack/linkedStack.ts#L54)
 
 ## Methods
 
@@ -64,7 +64,7 @@ An iterator through the stack
 
 Implementation of: [Stack](../wiki/Interface:%20Stack)
 
-Defined in: [src/stack/linkedStack.ts:64](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/stack/linkedStack.ts#L64)
+Defined in: [src/stack/linkedStack.ts:64](https://github.com/havelessbemore/dastal/blob/f1eca00/src/stack/linkedStack.ts#L64)
 
 ___
 
@@ -78,7 +78,7 @@ Removes all elements from the stack
 
 Implementation of: [Stack](../wiki/Interface:%20Stack)
 
-Defined in: [src/stack/linkedStack.ts:22](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/stack/linkedStack.ts#L22)
+Defined in: [src/stack/linkedStack.ts:22](https://github.com/havelessbemore/dastal/blob/f1eca00/src/stack/linkedStack.ts#L22)
 
 ___
 
@@ -94,7 +94,7 @@ The element at the top of the stack or `undefined` if empty.
 
 Implementation of: [Stack](../wiki/Interface:%20Stack)
 
-Defined in: [src/stack/linkedStack.ts:30](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/stack/linkedStack.ts#L30)
+Defined in: [src/stack/linkedStack.ts:30](https://github.com/havelessbemore/dastal/blob/f1eca00/src/stack/linkedStack.ts#L30)
 
 ___
 
@@ -110,7 +110,7 @@ The element at the top of the stack or `undefined` if empty.
 
 Implementation of: [Stack](../wiki/Interface:%20Stack)
 
-Defined in: [src/stack/linkedStack.ts:38](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/stack/linkedStack.ts#L38)
+Defined in: [src/stack/linkedStack.ts:38](https://github.com/havelessbemore/dastal/blob/f1eca00/src/stack/linkedStack.ts#L38)
 
 ___
 
@@ -132,4 +132,4 @@ The new size of the stack
 
 Implementation of: [Stack](../wiki/Interface:%20Stack)
 
-Defined in: [src/stack/linkedStack.ts:48](https://github.com/havelessbemore/dastal/blob/4d87fc5/src/stack/linkedStack.ts#L48)
+Defined in: [src/stack/linkedStack.ts:48](https://github.com/havelessbemore/dastal/blob/f1eca00/src/stack/linkedStack.ts#L48)
