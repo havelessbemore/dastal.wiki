@@ -20,4 +20,4 @@
 
 **Returns:** K
 
-Defined in: [src/index.ts:14](https://github.com/havelessbemore/dastal/blob/f1eca00/src/index.ts#L14)
+Defined in: [src/index.ts:14](https://github.com/havelessbemore/dastal/blob/2a8401f/src/index.ts#L14)
