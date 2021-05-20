@@ -1,4 +1,4 @@
-# dastal - v1.2.0
+# dastal - v1.3.0
 
 ## Table of contents
 
@@ -14,8 +14,6 @@
 
 ### Interfaces
 
-- [Combinator](../wiki/Interface:%20Combinator)
-- [CombineFn](../wiki/Interface:%20CombineFn)
 - [DoublyLinkedNode](../wiki/Interface:%20DoublyLinkedNode)
 - [LinkedNode](../wiki/Interface:%20LinkedNode)
 - [List](../wiki/Interface:%20List)
