@@ -1,4 +1,4 @@
-## [dastal - v1.3.0](../wiki/Home)
+## [dastal - v1.3.1](../wiki/Home)
 
 
 ### Classes

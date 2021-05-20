@@ -18,7 +18,7 @@ Each node links to its next neighbor.
 
 A link to the node's neighbor
 
-Defined in: [src/list/linkedList.ts:13](https://github.com/havelessbemore/dastal/blob/cb5e8f6/src/list/linkedList.ts#L13)
+Defined in: [src/list/linkedList.ts:13](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L13)
 
 ___
 
@@ -28,4 +28,4 @@ ___
 
 The value of the node
 
-Defined in: [src/list/linkedList.ts:17](https://github.com/havelessbemore/dastal/blob/cb5e8f6/src/list/linkedList.ts#L17)
+Defined in: [src/list/linkedList.ts:17](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L17)
