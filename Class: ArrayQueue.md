@@ -18,6 +18,8 @@ An implementation of the [Queue](../wiki/Interface:%20Queue) interface using an 
 
 \+ **new ArrayQueue**<T\>(`elements?`: *Iterable*<T\>): [*ArrayQueue*](../wiki/Class:%20ArrayQueue)<T\>
 
+Instantiate the queue.
+
 #### Type parameters:
 
 | Name |
@@ -26,13 +28,23 @@ An implementation of the [Queue](../wiki/Interface:%20Queue) interface using an 
 
 #### Parameters:
 
-| Name | Type |
-| :------ | :------ |
-| `elements?` | *Iterable*<T\> |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `elements?` | *Iterable*<T\> | A set of elements to initialize the queue with. |
 
 **Returns:** [*ArrayQueue*](../wiki/Class:%20ArrayQueue)<T\>
 
-Defined in: [src/queue/arrayQueue.ts:10](https://github.com/havelessbemore/dastal/blob/0f470df/src/queue/arrayQueue.ts#L10)
+Defined in: [src/queue/arrayQueue.ts:10](https://github.com/havelessbemore/dastal/blob/dba59a5/src/queue/arrayQueue.ts#L10)
+
+## Properties
+
+### array
+
+• `Protected` **array**: T[]
+
+The array containing every element.
+
+Defined in: [src/queue/arrayQueue.ts:10](https://github.com/havelessbemore/dastal/blob/dba59a5/src/queue/arrayQueue.ts#L10)
 
 ## Accessors
 
@@ -46,7 +58,7 @@ The number of elements in this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue).[size](../wiki/Interface:%20Queue#size)
 
-Defined in: [src/queue/arrayQueue.ts:48](https://github.com/havelessbemore/dastal/blob/0f470df/src/queue/arrayQueue.ts#L48)
+Defined in: [src/queue/arrayQueue.ts:36](https://github.com/havelessbemore/dastal/blob/dba59a5/src/queue/arrayQueue.ts#L36)
 
 ## Methods
 
@@ -64,7 +76,7 @@ An iterator through the queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [src/queue/arrayQueue.ts:58](https://github.com/havelessbemore/dastal/blob/0f470df/src/queue/arrayQueue.ts#L58)
+Defined in: [src/queue/arrayQueue.ts:46](https://github.com/havelessbemore/dastal/blob/dba59a5/src/queue/arrayQueue.ts#L46)
 
 ___
 
@@ -78,7 +90,7 @@ Removes all elements from this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [src/queue/arrayQueue.ts:18](https://github.com/havelessbemore/dastal/blob/0f470df/src/queue/arrayQueue.ts#L18)
+Defined in: [src/queue/arrayQueue.ts:20](https://github.com/havelessbemore/dastal/blob/dba59a5/src/queue/arrayQueue.ts#L20)
 
 ___
 
@@ -90,11 +102,9 @@ Retrieves and removes the head of this queue
 
 **Returns:** *undefined* \| T
 
-The element at the head of the queue or `undefined` if this queue is empty.
-
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [src/queue/arrayQueue.ts:26](https://github.com/havelessbemore/dastal/blob/0f470df/src/queue/arrayQueue.ts#L26)
+Defined in: [src/queue/arrayQueue.ts:24](https://github.com/havelessbemore/dastal/blob/dba59a5/src/queue/arrayQueue.ts#L24)
 
 ___
 
@@ -102,19 +112,19 @@ ___
 
 ▸ **enqueue**(`element`: T): *number*
 
-Inserts the specified element into this queue
+Inserts the specified value into this queue
 
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `element` | T | The element to be inserted |
+| Name | Type |
+| :------ | :------ |
+| `element` | T |
 
 **Returns:** *number*
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [src/queue/arrayQueue.ts:34](https://github.com/havelessbemore/dastal/blob/0f470df/src/queue/arrayQueue.ts#L34)
+Defined in: [src/queue/arrayQueue.ts:28](https://github.com/havelessbemore/dastal/blob/dba59a5/src/queue/arrayQueue.ts#L28)
 
 ___
 
@@ -126,8 +136,6 @@ Retrieves, but does not remove, the head of this queue
 
 **Returns:** *undefined* \| T
 
-The value at the head of the queue or `undefined` if this queue is empty.
-
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [src/queue/arrayQueue.ts:42](https://github.com/havelessbemore/dastal/blob/0f470df/src/queue/arrayQueue.ts#L42)
+Defined in: [src/queue/arrayQueue.ts:32](https://github.com/havelessbemore/dastal/blob/dba59a5/src/queue/arrayQueue.ts#L32)

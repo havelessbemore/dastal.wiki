@@ -18,7 +18,7 @@ Each node links to its neighbors on the left (prev) and right (next) of it.
 
 A link to the node's next (right) neighbor
 
-Defined in: [src/list/doublyLinkedList.ts:13](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/doublyLinkedList.ts#L13)
+Defined in: [src/list/doublyLinkedList.ts:14](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/doublyLinkedList.ts#L14)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 A link to the node's previous (left) neighbor
 
-Defined in: [src/list/doublyLinkedList.ts:17](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/doublyLinkedList.ts#L17)
+Defined in: [src/list/doublyLinkedList.ts:18](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/doublyLinkedList.ts#L18)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 The value of the node
 
-Defined in: [src/list/doublyLinkedList.ts:21](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/doublyLinkedList.ts#L21)
+Defined in: [src/list/doublyLinkedList.ts:22](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/doublyLinkedList.ts#L22)

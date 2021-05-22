@@ -18,6 +18,8 @@ A (circular) linked list implementation of the [List](../wiki/Interface:%20List)
 
 \+ **new LinkedList**<T\>(`elements?`: *Iterable*<T\>): [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
+Instantiate the list.
+
 #### Type parameters:
 
 | Name |
@@ -26,13 +28,43 @@ A (circular) linked list implementation of the [List](../wiki/Interface:%20List)
 
 #### Parameters:
 
-| Name | Type |
-| :------ | :------ |
-| `elements?` | *Iterable*<T\> |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `elements?` | *Iterable*<T\> | A set of elements to initialize the list with. |
 
 **Returns:** [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
-Defined in: [src/list/linkedList.ts:34](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L34)
+Defined in: [src/list/linkedList.ts:35](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L35)
+
+## Properties
+
+### length
+
+• `Protected` **length**: *number*
+
+The number of elements in the list.
+
+Defined in: [src/list/linkedList.ts:27](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L27)
+
+___
+
+### root
+
+• `Protected` **root**: [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\>
+
+The sentinel node at the fron of the list.
+
+Defined in: [src/list/linkedList.ts:31](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L31)
+
+___
+
+### tail
+
+• `Protected` **tail**: [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\>
+
+The last node of the list.
+
+Defined in: [src/list/linkedList.ts:35](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L35)
 
 ## Accessors
 
@@ -46,7 +78,7 @@ The number of elements in this list
 
 Implementation of: [List](../wiki/Interface:%20List).[size](../wiki/Interface:%20List#size)
 
-Defined in: [src/list/linkedList.ts:319](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L319)
+Defined in: [src/list/linkedList.ts:221](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L221)
 
 ## Methods
 
@@ -64,7 +96,7 @@ An iterator through the list
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:393](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L393)
+Defined in: [src/list/linkedList.ts:271](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L271)
 
 ___
 
@@ -81,7 +113,48 @@ ___
 
 **Returns:** [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\>
 
-Defined in: [src/list/linkedList.ts:503](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L503)
+Defined in: [src/list/linkedList.ts:335](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L335)
+
+___
+
+### \_copyWithin
+
+▸ `Protected`**_copyWithin**(`from`: [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\>, `to`: [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\>, `count`: *number*): [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\>
+
+Copy values from 'from' to 'to'.
+
+#### Parameters:
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `from` | [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\> | The initial node to copy from |
+| `to` | [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\> | - |
+| `count` | *number* | The number of values to copy |
+
+**Returns:** [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\>
+
+Defined in: [src/list/linkedList.ts:353](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L353)
+
+___
+
+### \_get
+
+▸ `Protected`**_get**(`index`: *number*, `root?`: [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\>): [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\>
+
+Get the node at the given index.
+
+#### Parameters:
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `index` | *number* | The index to retrieve |
+| `root` | [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\> | - |
+
+**Returns:** [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\>
+
+The node at the given index
+
+Defined in: [src/list/linkedList.ts:368](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L368)
 
 ___
 
@@ -93,18 +166,16 @@ Add the element at the specified index.
 
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `index` | *number* | The index to add into (0 <= index <= size) |
-| `value` | T | - |
+| Name | Type |
+| :------ | :------ |
+| `index` | *number* |
+| `value` | T |
 
 **Returns:** *number*
 
-The new size of the list
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:50](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L50)
+Defined in: [src/list/linkedList.ts:48](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L48)
 
 ___
 
@@ -116,18 +187,16 @@ Add elements at the specified index.
 
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `index` | *number* | The index to add into (0 <= index <= size) |
-| `elements` | *Iterable*<T\> | - |
+| Name | Type |
+| :------ | :------ |
+| `index` | *number* |
+| `elements` | *Iterable*<T\> |
 
 **Returns:** *number*
 
-The new size of the list
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:68](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L68)
+Defined in: [src/list/linkedList.ts:59](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L59)
 
 ___
 
@@ -141,7 +210,7 @@ Removes all elements
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:79](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L79)
+Defined in: [src/list/linkedList.ts:68](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L68)
 
 ___
 
@@ -149,24 +218,19 @@ ___
 
 ▸ **concat**(...`lists`: *Iterable*<T\>[]): [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
-Combines the list with multiple iterables into a new list.
-Does not modify the existing list or inputs.
+Combines the list with multiple iterables into a new list. Does not modify the existing list or inputs.
 
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `...lists` | *Iterable*<T\>[] | — Additional iterables to add to the end of the list. |
+| Name | Type |
+| :------ | :------ |
+| `...lists` | *Iterable*<T\>[] |
 
 **Returns:** [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
-A new list consisting of the elements in the list on which
-it is called, followed in order by the elements of each argument. It
-does not recurse into nested iterable arguments
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:93](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L93)
+Defined in: [src/list/linkedList.ts:73](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L73)
 
 ___
 
@@ -184,19 +248,17 @@ the copied sequence will be trimmed to fit list.size
 
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `index` | *number* | Where to copy the sequence to |
-| `min?` | *number* | Where to start copying elements from, inclusive. Defaults to 0 |
-| `max?` | *number* | Where to end copying elements from, exclusive. Defaults to list.size |
+| Name | Type |
+| :------ | :------ |
+| `index` | *number* |
+| `min?` | *number* |
+| `max?` | *number* |
 
 **Returns:** [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
-The list
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:115](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L115)
+Defined in: [src/list/linkedList.ts:81](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L81)
 
 ___
 
@@ -211,19 +273,17 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `element` | T | — element to fill list section with |
-| `min?` | *number* | Where to start filling the list, inclusive. Defaults to 0 |
-| `max?` | *number* | - |
+| Name | Type |
+| :------ | :------ |
+| `element` | T |
+| `min?` | *number* |
+| `max?` | *number* |
 
 **Returns:** [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
-The list on which this method was called
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:169](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L169)
+Defined in: [src/list/linkedList.ts:124](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L124)
 
 ___
 
@@ -235,17 +295,15 @@ Return the element at the specified index.
 
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `index` | *number* | The index to retrieve (0 <= index < size) |
+| Name | Type |
+| :------ | :------ |
+| `index` | *number* |
 
 **Returns:** *undefined* \| T
 
-The element at the index, or `undefined` if index is invalid
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:188](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L188)
+Defined in: [src/list/linkedList.ts:137](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L137)
 
 ___
 
@@ -257,18 +315,16 @@ Update the element at the specified index.
 
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `index` | *number* | The index to retrieve (0 <= index < size) |
-| `callback` | (`element`: T) => T | A function that receives the previous element and returns the new element. The function is only called if the index is valid |
+| Name | Type |
+| :------ | :------ |
+| `index` | *number* |
+| `callback` | (`element`: T) => T |
 
 **Returns:** *undefined* \| T
 
-The previous element at the index, or `undefined` if index is invalid
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:203](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L203)
+Defined in: [src/list/linkedList.ts:144](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L144)
 
 ___
 
@@ -276,15 +332,13 @@ ___
 
 ▸ **pop**(): *undefined* \| T
 
-Retrieves and removes the end of the list
+Retrieves and removes the end of the list.
 
 **Returns:** *undefined* \| T
 
-The value at the end of the list, or `undefined` if empty.
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:217](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L217)
+Defined in: [src/list/linkedList.ts:154](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L154)
 
 ___
 
@@ -302,11 +356,9 @@ Inserts the specified value into the end of the list
 
 **Returns:** *number*
 
-`true` upon success, otherwise `false`
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:234](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L234)
+Defined in: [src/list/linkedList.ts:165](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L165)
 
 ___
 
@@ -316,19 +368,20 @@ ___
 
 Retrieves and removes the element at the given index.
 
+A negative index can be used to indicate an offset from the
+end of the list. For example, -2 refers to the second to last element of the list.
+
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `index` | *number* | The index to remove (0 <= index < size) |
+| Name | Type |
+| :------ | :------ |
+| `index` | *number* |
 
 **Returns:** *undefined* \| T
 
-The value at the index, or `undefined` if the index is invalid
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:247](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L247)
+Defined in: [src/list/linkedList.ts:172](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L172)
 
 ___
 
@@ -343,18 +396,16 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `min?` | *number* | The beginning index of the specified portion of the list, inclusive. Defaults to 0 |
-| `max?` | *number* | The end index of the specified portion of the list, exclusive. Defaults to list.size |
+| Name | Type |
+| :------ | :------ |
+| `min?` | *number* |
+| `max?` | *number* |
 
 **Returns:** [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
-a reference to the same list
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:270](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L270)
+Defined in: [src/list/linkedList.ts:185](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L185)
 
 ___
 
@@ -366,18 +417,16 @@ Update the element at the specified index.
 
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `index` | *number* | The index to retrieve (0 <= index < size) |
-| `element` | T | The new element to insert at index |
+| Name | Type |
+| :------ | :------ |
+| `index` | *number* |
+| `element` | T |
 
 **Returns:** *undefined* \| T
 
-The previous element in the index, or undefined if the index is invalid
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:299](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L299)
+Defined in: [src/list/linkedList.ts:207](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L207)
 
 ___
 
@@ -385,15 +434,13 @@ ___
 
 ▸ **shift**(): *undefined* \| T
 
-Retrieves and removes the first element in the list
+Retrieves and removes the first element in the list.
 
 **Returns:** *undefined* \| T
 
-The value at the front of the list or `undefined` if this list is empty.
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:313](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L313)
+Defined in: [src/list/linkedList.ts:217](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L217)
 
 ___
 
@@ -408,18 +455,36 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `min?` | *number* | The beginning index of the specified portion of the list, inclusive. Defaults to 0 |
-| `max?` | *number* | The end index of the specified portion of the list, exclusive. Defaults to list.size |
+| Name | Type |
+| :------ | :------ |
+| `min?` | *number* |
+| `max?` | *number* |
 
 **Returns:** [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
-A new list with a copy of the indicated section of the original list
+Implementation of: [List](../wiki/Interface:%20List)
+
+Defined in: [src/list/linkedList.ts:225](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L225)
+
+___
+
+### sort
+
+▸ **sort**(`compareFn`: [*CompareFn*](../wiki/Home#comparefn)<T\>): [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
+
+Sorts the elements in place.
+
+#### Parameters:
+
+| Name | Type |
+| :------ | :------ |
+| `compareFn` | [*CompareFn*](../wiki/Home#comparefn)<T\> |
+
+**Returns:** [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:333](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L333)
+Defined in: [src/list/linkedList.ts:256](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L256)
 
 ___
 
@@ -432,19 +497,17 @@ Returns any deleted elements.
 
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `start?` | *number* | The index from which to start removing elements. Defaults to 0  If > size, start will be set to size. In this case, no element will be deleted but the method can still add elements to the end of the list.  If < 0, start will indicate an offset from the end of the list. For example, -2 refers to the second to last element of the list.  If < -size, start will be set to 0 |
-| `count?` | *number* | The number of elements to remove. Defaults to size - start  If >= size - start (that is, if it's >= than the number of elements from start until the end of the list), then all the elements from start until the end of the list will be removed.  If <= 0, no elements are removed |
-| `elements?` | *Iterable*<T\> | The new elements to insert at start. Defaults to none |
+| Name | Type |
+| :------ | :------ |
+| `start?` | *number* |
+| `count?` | *number* |
+| `elements?` | *Iterable*<T\> |
 
 **Returns:** [*List*](../wiki/Interface:%20List)<T\>
 
-A new list of deleted elements
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:360](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L360)
+Defined in: [src/list/linkedList.ts:229](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L229)
 
 ___
 
@@ -462,11 +525,9 @@ Inserts the specified value into the front of the list
 
 **Returns:** *number*
 
-`true` upon success, otherwise `false`
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:405](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L405)
+Defined in: [src/list/linkedList.ts:277](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L277)
 
 ___
 
@@ -478,17 +539,15 @@ Update the elements of the list
 
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `callback` | (`element`: T, `index`: *number*) => T | A function called for each index. Returns the new element |
+| Name | Type |
+| :------ | :------ |
+| `callback` | (`element`: T, `index`: *number*) => T |
 
 **Returns:** [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
-The list on which this method was called
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:415](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L415)
+Defined in: [src/list/linkedList.ts:281](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L281)
 
 ▸ **update**(`min`: *undefined* \| *number*, `callback`: (`element`: T, `index`: *number*) => T): [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
@@ -499,18 +558,16 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `min` | *undefined* \| *number* | Where to start filling the list, inclusive. Defaults to 0 |
-| `callback` | (`element`: T, `index`: *number*) => T | A function called for each index. Returns the new element |
+| Name | Type |
+| :------ | :------ |
+| `min` | *undefined* \| *number* |
+| `callback` | (`element`: T, `index`: *number*) => T |
 
 **Returns:** [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
-The list on which this method was called
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:427](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L427)
+Defined in: [src/list/linkedList.ts:282](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L282)
 
 ▸ **update**(`min`: *undefined* \| *number*, `max`: *undefined* \| *number*, `callback`: (`element`: T, `index`: *number*) => T): [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
@@ -521,19 +578,17 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `min` | *undefined* \| *number* | Where to start filling the list, inclusive. Defaults to 0 |
-| `max` | *undefined* \| *number* | Where to stop filling the list, exclusive. Defaults to list.size |
-| `callback` | (`element`: T, `index`: *number*) => T | A function called for each index. Returns the new element |
+| Name | Type |
+| :------ | :------ |
+| `min` | *undefined* \| *number* |
+| `max` | *undefined* \| *number* |
+| `callback` | (`element`: T, `index`: *number*) => T |
 
 **Returns:** [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
-The list on which this method was called
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:440](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L440)
+Defined in: [src/list/linkedList.ts:283](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L283)
 
 ___
 
@@ -550,15 +605,13 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 #### Parameters:
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `min?` | *number* | The beginning index of the specified portion of the list, inclusive. Defaults to 0 |
-| `max?` | *number* | The end index of the specified portion of the list, exclusive. Defaults to list.size |
+| Name | Type |
+| :------ | :------ |
+| `min?` | *number* |
+| `max?` | *number* |
 
 **Returns:** *Iterable*<T\>
 
-An iterator through the indicated section of the list
-
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:483](https://github.com/havelessbemore/dastal/blob/0f470df/src/list/linkedList.ts#L483)
+Defined in: [src/list/linkedList.ts:314](https://github.com/havelessbemore/dastal/blob/dba59a5/src/list/linkedList.ts#L314)
