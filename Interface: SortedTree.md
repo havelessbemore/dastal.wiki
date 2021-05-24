@@ -1,0 +1,224 @@
+# Interface: SortedTree<T\>
+
+Represents a sorted tree data structure.
+
+## Type parameters
+
+| Name |
+| :------ |
+| `T` |
+
+## Hierarchy
+
+* [*Tree*](../wiki/Interface:%20Tree)<T\>
+
+* [*Sorted*](../wiki/Interface:%20Sorted)<T\>
+
+  ↳ **SortedTree**
+
+## Implemented by
+
+* [*AATree*](../wiki/Class:%20AATree)
+
+## Properties
+
+### size
+
+• `Readonly` **size**: *number*
+
+The number of elements in the tree.
+
+Inherited from: [Tree](../wiki/Interface:%20Tree).[size](../wiki/Interface:%20Tree#size)
+
+Defined in: src/tree/tree.ts:60
+
+## Methods
+
+### [Symbol.iterator]
+
+▸ **[Symbol.iterator]**(): *Iterator*<T, any, undefined\>
+
+**Returns:** *Iterator*<T, any, undefined\>
+
+Inherited from: [Tree](../wiki/Interface:%20Tree)
+
+Defined in: node_modules/typescript/lib/lib.es2015.iterable.d.ts:51
+
+___
+
+### add
+
+▸ **add**(`element`: T): *number*
+
+Inserts an element into the tree.
+
+#### Parameters:
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `element` | T | The element to be inserted. |
+
+**Returns:** *number*
+
+The new size of the tree.
+
+Inherited from: [Tree](../wiki/Interface:%20Tree)
+
+Defined in: src/tree/tree.ts:36
+
+___
+
+### clear
+
+▸ **clear**(): *void*
+
+Remove all elements.
+
+**Returns:** *void*
+
+Inherited from: [Tree](../wiki/Interface:%20Tree)
+
+Defined in: src/tree/tree.ts:40
+
+___
+
+### comparator
+
+▸ **comparator**(): [*CompareFn*](../wiki/Home#comparefn)<T\>
+
+**Returns:** [*CompareFn*](../wiki/Home#comparefn)<T\>
+
+The function with which elements are sorted
+
+Inherited from: [Sorted](../wiki/Interface:%20Sorted)
+
+Defined in: [src/index.ts:47](https://github.com/havelessbemore/dastal/blob/5cebce9/src/index.ts#L47)
+
+___
+
+### contains
+
+▸ **contains**(`element`: T): *boolean*
+
+Check if an element is in the tree.
+
+#### Parameters:
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `element` | T | The element to find. |
+
+**Returns:** *boolean*
+
+`true` if the element was found, otherwise `false`.
+
+Inherited from: [Tree](../wiki/Interface:%20Tree)
+
+Defined in: src/tree/tree.ts:48
+
+___
+
+### delete
+
+▸ **delete**(`element`: T): *boolean*
+
+Delete an element from the tree.
+
+#### Parameters:
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `element` | T | The element to delete. |
+
+**Returns:** *boolean*
+
+`true` if the element was found and deleted, otherwise `false`.
+
+Inherited from: [Tree](../wiki/Interface:%20Tree)
+
+Defined in: src/tree/tree.ts:56
+
+___
+
+### max
+
+▸ **max**(): *undefined* \| T
+
+Get the maximum element.
+
+**Returns:** *undefined* \| T
+
+Defined in: src/tree/sortedTree.ts:11
+
+___
+
+### min
+
+▸ **min**(): *undefined* \| T
+
+Get the minimum element.
+
+**Returns:** *undefined* \| T
+
+Defined in: src/tree/sortedTree.ts:15
+
+___
+
+### pop
+
+▸ **pop**(): *undefined* \| T
+
+Remove the maximum element.
+
+**Returns:** *undefined* \| T
+
+Defined in: src/tree/sortedTree.ts:19
+
+___
+
+### shift
+
+▸ **shift**(): *undefined* \| T
+
+Remove the minimum element.
+
+**Returns:** *undefined* \| T
+
+Defined in: src/tree/sortedTree.ts:23
+
+___
+
+### sorted
+
+▸ **sorted**(): *Iterable*<T\>
+
+Iterate through the tree in sorted order (i.e in-order traversal).
+
+**Note:** Unexpected behavior can occur if the collection is modified during iteration.
+
+**Returns:** *Iterable*<T\>
+
+Defined in: src/tree/sortedTree.ts:29
+
+___
+
+### update
+
+▸ **update**(`curElement`: T, `newElement`: T): *boolean*
+
+Update a specific element.
+
+#### Parameters:
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `curElement` | T | The element to update. |
+| `newElement` | T | The new element to insert. |
+
+**Returns:** *boolean*
+
+`true` if curElement was found and updated, otherwise `false`.
+
+Inherited from: [Tree](../wiki/Interface:%20Tree)
+
+Defined in: src/tree/tree.ts:69

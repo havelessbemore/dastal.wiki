@@ -1,8 +1,9 @@
-## [dastal - v1.4.0](../wiki/Home)
+## [dastal - v2.0.0](../wiki/Home)
 
 
 ### Classes
 
+- [AATree](../wiki/Class:%20AATree)
 - [ArrayList](../wiki/Class:%20ArrayList)
 - [ArrayQueue](../wiki/Class:%20ArrayQueue)
 - [ArrayStack](../wiki/Class:%20ArrayStack)
@@ -15,6 +16,8 @@
 
 ### Interfaces
 
+- [AATreeNode](../wiki/Interface:%20AATreeNode)
+- [BinaryTreeNode](../wiki/Interface:%20BinaryTreeNode)
 - [DoublyLinkedNode](../wiki/Interface:%20DoublyLinkedNode)
 - [Heap](../wiki/Interface:%20Heap)
 - [LinkedNode](../wiki/Interface:%20LinkedNode)
@@ -22,4 +25,6 @@
 - [Queue](../wiki/Interface:%20Queue)
 - [Sortable](../wiki/Interface:%20Sortable)
 - [Sorted](../wiki/Interface:%20Sorted)
+- [SortedTree](../wiki/Interface:%20SortedTree)
 - [Stack](../wiki/Interface:%20Stack)
+- [Tree](../wiki/Interface:%20Tree)

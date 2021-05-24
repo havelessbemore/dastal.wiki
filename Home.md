@@ -1,9 +1,10 @@
-# dastal - v1.4.0
+# dastal - v2.0.0
 
 ## Table of contents
 
 ### Classes
 
+- [AATree](../wiki/Class:%20AATree)
 - [ArrayList](../wiki/Class:%20ArrayList)
 - [ArrayQueue](../wiki/Class:%20ArrayQueue)
 - [ArrayStack](../wiki/Class:%20ArrayStack)
@@ -16,6 +17,8 @@
 
 ### Interfaces
 
+- [AATreeNode](../wiki/Interface:%20AATreeNode)
+- [BinaryTreeNode](../wiki/Interface:%20BinaryTreeNode)
 - [DoublyLinkedNode](../wiki/Interface:%20DoublyLinkedNode)
 - [Heap](../wiki/Interface:%20Heap)
 - [LinkedNode](../wiki/Interface:%20LinkedNode)
@@ -23,7 +26,9 @@
 - [Queue](../wiki/Interface:%20Queue)
 - [Sortable](../wiki/Interface:%20Sortable)
 - [Sorted](../wiki/Interface:%20Sorted)
+- [SortedTree](../wiki/Interface:%20SortedTree)
 - [Stack](../wiki/Interface:%20Stack)
+- [Tree](../wiki/Interface:%20Tree)
 
 ## Type aliases
 
@@ -61,4 +66,4 @@ A function used to determine the order of a set of elements.
 
 **Returns:** *number*
 
-Defined in: [src/index.ts:21](https://github.com/havelessbemore/dastal/blob/ae4a0f6/src/index.ts#L21)
+Defined in: [src/index.ts:21](https://github.com/havelessbemore/dastal/blob/5cebce9/src/index.ts#L21)
