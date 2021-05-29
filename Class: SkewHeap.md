@@ -33,7 +33,7 @@ approximately 1.44*log<sub>2</sub>(n).
 
 ## Implements
 
-* [*Heap*](../wiki/Interface:%20Heap)<T\>
+- [*Heap*](../wiki/Interface:%20Heap)<T\>
 
 ## Constructors
 
@@ -43,13 +43,13 @@ approximately 1.44*log<sub>2</sub>(n).
 
 Instantiate a heap.
 
-#### Type parameters:
+#### Type parameters
 
 | Name |
 | :------ |
 | `T` |
 
-#### Parameters:
+#### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
@@ -58,7 +58,7 @@ Instantiate a heap.
 
 **Returns:** [*SkewHeap*](../wiki/Class:%20SkewHeap)<T\>
 
-Defined in: [src/heap/skewHeap.ts:47](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L47)
+Defined in: [src/heap/skewHeap.ts:47](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L47)
 
 ## Properties
 
@@ -68,7 +68,7 @@ Defined in: [src/heap/skewHeap.ts:47](https://github.com/havelessbemore/dastal/b
 
 The function to determine the order of elements.
 
-Defined in: [src/heap/skewHeap.ts:39](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L39)
+Defined in: [src/heap/skewHeap.ts:39](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L39)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 The number of elements in the list.
 
-Defined in: [src/heap/skewHeap.ts:43](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L43)
+Defined in: [src/heap/skewHeap.ts:43](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L43)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 The node at the "top" of the heap.
 
-Defined in: [src/heap/skewHeap.ts:47](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L47)
+Defined in: [src/heap/skewHeap.ts:47](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L47)
 
 ## Accessors
 
@@ -102,7 +102,7 @@ The number of elements in the heap.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap).[size](../wiki/Interface:%20Heap#size)
 
-Defined in: [src/heap/skewHeap.ts:166](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L166)
+Defined in: [src/heap/skewHeap.ts:168](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L168)
 
 ## Methods
 
@@ -120,7 +120,7 @@ An iterator through the list
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/skewHeap.ts:191](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L191)
+Defined in: [src/heap/skewHeap.ts:194](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L194)
 
 ___
 
@@ -130,7 +130,7 @@ ___
 
 Insert a set of elements into the heap.
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -142,7 +142,7 @@ The new size of the list.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/skewHeap.ts:60](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L60)
+Defined in: [src/heap/skewHeap.ts:60](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L60)
 
 ___
 
@@ -156,7 +156,7 @@ Remove all elements.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/skewHeap.ts:73](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L73)
+Defined in: [src/heap/skewHeap.ts:75](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L75)
 
 ___
 
@@ -170,7 +170,7 @@ The function with which elements are sorted
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/skewHeap.ts:78](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L78)
+Defined in: [src/heap/skewHeap.ts:80](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L80)
 
 ___
 
@@ -180,7 +180,7 @@ ___
 
 Check if an element is in the heap.
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -192,7 +192,7 @@ Check if an element is in the heap.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/skewHeap.ts:82](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L82)
+Defined in: [src/heap/skewHeap.ts:84](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L84)
 
 ___
 
@@ -202,7 +202,7 @@ ___
 
 Delete an element from the heap.
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -214,7 +214,7 @@ Delete an element from the heap.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/skewHeap.ts:91](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L91)
+Defined in: [src/heap/skewHeap.ts:93](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L93)
 
 ___
 
@@ -225,7 +225,7 @@ ___
 Join with a different heap and modify the existing heap to
 contain elements of both. Does not modify the input.
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -237,7 +237,7 @@ The new heap size.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/skewHeap.ts:116](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L116)
+Defined in: [src/heap/skewHeap.ts:118](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L118)
 
 ___
 
@@ -253,7 +253,7 @@ The element at the top of the heap or `undefined` if empty.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/skewHeap.ts:131](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L131)
+Defined in: [src/heap/skewHeap.ts:133](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L133)
 
 ___
 
@@ -269,7 +269,7 @@ The element at the top of the heap or `undefined` if empty.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/skewHeap.ts:135](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L135)
+Defined in: [src/heap/skewHeap.ts:137](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L137)
 
 ___
 
@@ -279,7 +279,7 @@ ___
 
 Inserts an element into the heap (AKA insert, add).
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -291,7 +291,7 @@ The new size of the heap.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/skewHeap.ts:145](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L145)
+Defined in: [src/heap/skewHeap.ts:147](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L147)
 
 ___
 
@@ -301,7 +301,7 @@ ___
 
 Insert an element and then remove the top of the heap.
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -313,7 +313,7 @@ The element at the top of the heap.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/skewHeap.ts:150](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L150)
+Defined in: [src/heap/skewHeap.ts:152](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L152)
 
 ___
 
@@ -323,7 +323,7 @@ ___
 
 Remove the top of the heap and then insert a new element (AKA popPush).
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -335,7 +335,7 @@ The element at the top of the heap or `undefined` if empty.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/skewHeap.ts:155](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L155)
+Defined in: [src/heap/skewHeap.ts:157](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L157)
 
 ___
 
@@ -351,7 +351,7 @@ Iterate through the heap in sorted order.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/skewHeap.ts:170](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L170)
+Defined in: [src/heap/skewHeap.ts:172](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L172)
 
 ___
 
@@ -361,7 +361,7 @@ ___
 
 Update a specific element.
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -374,4 +374,4 @@ Update a specific element.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/skewHeap.ts:197](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/skewHeap.ts#L197)
+Defined in: [src/heap/skewHeap.ts:200](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/skewHeap.ts#L200)

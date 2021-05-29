@@ -17,14 +17,14 @@ Every implementation should specify its ordering properties. Otherwise, insertio
 
 ## Hierarchy
 
-* *Iterable*<T\>
+- *Iterable*<T\>
 
   ↳ **Stack**
 
 ## Implemented by
 
-* [*ArrayStack*](../wiki/Class:%20ArrayStack)
-* [*LinkedStack*](../wiki/Class:%20LinkedStack)
+- [*ArrayStack*](../wiki/Class:%20ArrayStack)
+- [*LinkedStack*](../wiki/Class:%20LinkedStack)
 
 ## Properties
 
@@ -34,7 +34,7 @@ Every implementation should specify its ordering properties. Otherwise, insertio
 
 The number of elements in the stack
 
-Defined in: [src/stack/stack.ts:39](https://github.com/havelessbemore/dastal/blob/5cebce9/src/stack/stack.ts#L39)
+Defined in: [src/stack/stack.ts:39](https://github.com/havelessbemore/dastal/blob/8c69c82/src/stack/stack.ts#L39)
 
 ## Methods
 
@@ -58,7 +58,7 @@ Removes all elements from the stack
 
 **Returns:** *void*
 
-Defined in: [src/stack/stack.ts:15](https://github.com/havelessbemore/dastal/blob/5cebce9/src/stack/stack.ts#L15)
+Defined in: [src/stack/stack.ts:15](https://github.com/havelessbemore/dastal/blob/8c69c82/src/stack/stack.ts#L15)
 
 ___
 
@@ -72,7 +72,7 @@ Retrieves, but does not remove, the top of the stack
 
 The element at the top of the stack or `undefined` if empty.
 
-Defined in: [src/stack/stack.ts:21](https://github.com/havelessbemore/dastal/blob/5cebce9/src/stack/stack.ts#L21)
+Defined in: [src/stack/stack.ts:21](https://github.com/havelessbemore/dastal/blob/8c69c82/src/stack/stack.ts#L21)
 
 ___
 
@@ -86,7 +86,7 @@ Retrieves and removes the top of the stack
 
 The element at the top of the stack or `undefined` if empty.
 
-Defined in: [src/stack/stack.ts:27](https://github.com/havelessbemore/dastal/blob/5cebce9/src/stack/stack.ts#L27)
+Defined in: [src/stack/stack.ts:27](https://github.com/havelessbemore/dastal/blob/8c69c82/src/stack/stack.ts#L27)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 Inserts an element into the stack
 
-#### Parameters:
+#### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
@@ -106,4 +106,4 @@ Inserts an element into the stack
 
 The new size of the stack
 
-Defined in: [src/stack/stack.ts:35](https://github.com/havelessbemore/dastal/blob/5cebce9/src/stack/stack.ts#L35)
+Defined in: [src/stack/stack.ts:35](https://github.com/havelessbemore/dastal/blob/8c69c82/src/stack/stack.ts#L35)

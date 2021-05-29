@@ -23,7 +23,7 @@ in slightly faster search times.
 
 ## Implements
 
-* [*SortedTree*](../wiki/Interface:%20SortedTree)<T\>
+- [*SortedTree*](../wiki/Interface:%20SortedTree)<T\>
 
 ## Constructors
 
@@ -33,13 +33,13 @@ in slightly faster search times.
 
 Instantiate a tree.
 
-#### Type parameters:
+#### Type parameters
 
 | Name |
 | :------ |
 | `T` |
 
-#### Parameters:
+#### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
@@ -48,7 +48,7 @@ Instantiate a tree.
 
 **Returns:** [*AATree*](../wiki/Class:%20AATree)<T\>
 
-Defined in: src/tree/aaTree.ts:36
+Defined in: [src/tree/aaTree.ts:36](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L36)
 
 ## Properties
 
@@ -58,7 +58,7 @@ Defined in: src/tree/aaTree.ts:36
 
 The function to determine the order of elements.
 
-Defined in: src/tree/aaTree.ts:28
+Defined in: [src/tree/aaTree.ts:28](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L28)
 
 ___
 
@@ -68,7 +68,7 @@ ___
 
 The number of elements in the list.
 
-Defined in: src/tree/aaTree.ts:32
+Defined in: [src/tree/aaTree.ts:32](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L32)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 The node at the "top" of the heap.
 
-Defined in: src/tree/aaTree.ts:36
+Defined in: [src/tree/aaTree.ts:36](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L36)
 
 ## Accessors
 
@@ -92,7 +92,7 @@ The number of elements in the tree.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree).[size](../wiki/Interface:%20SortedTree#size)
 
-Defined in: src/tree/aaTree.ts:121
+Defined in: [src/tree/aaTree.ts:121](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L121)
 
 ## Methods
 
@@ -110,7 +110,7 @@ An iterator through the list
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: src/tree/aaTree.ts:137
+Defined in: [src/tree/aaTree.ts:137](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L137)
 
 ___
 
@@ -120,7 +120,7 @@ ___
 
 Inserts an element into the tree.
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -130,15 +130,15 @@ Inserts an element into the tree.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: src/tree/aaTree.ts:49
+Defined in: [src/tree/aaTree.ts:49](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L49)
 
 ___
 
 ### build
 
-▸ `Protected`**build**(`obj`: *Iterable*<T\>): *void*
+▸ `Protected` **build**(`obj`: *Iterable*<T\>): *void*
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -146,7 +146,7 @@ ___
 
 **Returns:** *void*
 
-Defined in: src/tree/aaTree.ts:151
+Defined in: [src/tree/aaTree.ts:151](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L151)
 
 ___
 
@@ -160,7 +160,7 @@ Remove all elements.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: src/tree/aaTree.ts:54
+Defined in: [src/tree/aaTree.ts:54](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L54)
 
 ___
 
@@ -172,7 +172,7 @@ ___
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: src/tree/aaTree.ts:59
+Defined in: [src/tree/aaTree.ts:59](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L59)
 
 ___
 
@@ -182,7 +182,7 @@ ___
 
 Check if an element is in the tree.
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -192,7 +192,7 @@ Check if an element is in the tree.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: src/tree/aaTree.ts:63
+Defined in: [src/tree/aaTree.ts:63](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L63)
 
 ___
 
@@ -202,7 +202,7 @@ ___
 
 Delete an element from the tree.
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -212,7 +212,7 @@ Delete an element from the tree.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: src/tree/aaTree.ts:74
+Defined in: [src/tree/aaTree.ts:74](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L74)
 
 ___
 
@@ -226,7 +226,7 @@ Get the maximum element.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: src/tree/aaTree.ts:81
+Defined in: [src/tree/aaTree.ts:81](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L81)
 
 ___
 
@@ -240,7 +240,7 @@ Get the minimum element.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: src/tree/aaTree.ts:92
+Defined in: [src/tree/aaTree.ts:92](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L92)
 
 ___
 
@@ -254,7 +254,7 @@ Remove the maximum element.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: src/tree/aaTree.ts:103
+Defined in: [src/tree/aaTree.ts:103](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L103)
 
 ___
 
@@ -268,7 +268,7 @@ Remove the minimum element.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: src/tree/aaTree.ts:112
+Defined in: [src/tree/aaTree.ts:112](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L112)
 
 ___
 
@@ -284,7 +284,7 @@ Iterate through the tree in sorted order (i.e in-order traversal).
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: src/tree/aaTree.ts:125
+Defined in: [src/tree/aaTree.ts:125](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L125)
 
 ___
 
@@ -294,7 +294,7 @@ ___
 
 Update a specific element.
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -305,4 +305,4 @@ Update a specific element.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: src/tree/aaTree.ts:143
+Defined in: [src/tree/aaTree.ts:143](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/aaTree.ts#L143)

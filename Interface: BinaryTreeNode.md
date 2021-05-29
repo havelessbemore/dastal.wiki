@@ -12,9 +12,11 @@ Each node links to its left and right child.
 
 ## Hierarchy
 
-* **BinaryTreeNode**
+- **BinaryTreeNode**
 
   ↳ [*AATreeNode*](../wiki/Interface:%20AATreeNode)
+
+  ↳ [*AVLTreeNode*](../wiki/Interface:%20AVLTreeNode)
 
 ## Properties
 
@@ -24,7 +26,7 @@ Each node links to its left and right child.
 
 A link to the node's left child.
 
-Defined in: src/tree/binaryTreeNode.ts:10
+Defined in: [src/tree/binaryTreeNode.ts:10](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/binaryTreeNode.ts#L10)
 
 ___
 
@@ -34,7 +36,7 @@ ___
 
 A link to the node's right child.
 
-Defined in: src/tree/binaryTreeNode.ts:14
+Defined in: [src/tree/binaryTreeNode.ts:14](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/binaryTreeNode.ts#L14)
 
 ___
 
@@ -44,4 +46,4 @@ ___
 
 The value of the node
 
-Defined in: src/tree/binaryTreeNode.ts:18
+Defined in: [src/tree/binaryTreeNode.ts:18](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/binaryTreeNode.ts#L18)

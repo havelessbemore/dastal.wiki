@@ -10,7 +10,7 @@ Represents an object containing a set of sorted elements.
 
 ## Hierarchy
 
-* **Sorted**
+- **Sorted**
 
   ↳ [*Heap*](../wiki/Interface:%20Heap)
 
@@ -26,4 +26,4 @@ Represents an object containing a set of sorted elements.
 
 The function with which elements are sorted
 
-Defined in: [src/index.ts:47](https://github.com/havelessbemore/dastal/blob/5cebce9/src/index.ts#L47)
+Defined in: [src/index.ts:47](https://github.com/havelessbemore/dastal/blob/8c69c82/src/index.ts#L47)

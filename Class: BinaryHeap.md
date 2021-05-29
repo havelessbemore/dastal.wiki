@@ -25,7 +25,7 @@ the nodes of that level are filled from left to right.
 
 ## Implements
 
-* [*Heap*](../wiki/Interface:%20Heap)<T\>
+- [*Heap*](../wiki/Interface:%20Heap)<T\>
 
 ## Constructors
 
@@ -35,13 +35,13 @@ the nodes of that level are filled from left to right.
 
 Instantiate a heap.
 
-#### Type parameters:
+#### Type parameters
 
 | Name |
 | :------ |
 | `T` |
 
-#### Parameters:
+#### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
@@ -50,7 +50,7 @@ Instantiate a heap.
 
 **Returns:** [*BinaryHeap*](../wiki/Class:%20BinaryHeap)<T\>
 
-Defined in: [src/heap/binaryHeap.ts:32](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L32)
+Defined in: [src/heap/binaryHeap.ts:32](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L32)
 
 ## Properties
 
@@ -60,7 +60,7 @@ Defined in: [src/heap/binaryHeap.ts:32](https://github.com/havelessbemore/dastal
 
 The array containing every element.
 
-Defined in: [src/heap/binaryHeap.ts:28](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L28)
+Defined in: [src/heap/binaryHeap.ts:28](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L28)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 The function to determine the order of elements.
 
-Defined in: [src/heap/binaryHeap.ts:32](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L32)
+Defined in: [src/heap/binaryHeap.ts:32](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L32)
 
 ## Accessors
 
@@ -84,7 +84,7 @@ The number of elements in the heap.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap).[size](../wiki/Interface:%20Heap#size)
 
-Defined in: [src/heap/binaryHeap.ts:186](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L186)
+Defined in: [src/heap/binaryHeap.ts:186](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L186)
 
 ## Methods
 
@@ -102,7 +102,7 @@ An iterator through the list
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/binaryHeap.ts:213](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L213)
+Defined in: [src/heap/binaryHeap.ts:213](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L213)
 
 ___
 
@@ -112,7 +112,7 @@ ___
 
 Insert a set of elements into the heap.
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -122,7 +122,7 @@ Insert a set of elements into the heap.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/binaryHeap.ts:45](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L45)
+Defined in: [src/heap/binaryHeap.ts:45](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L45)
 
 ___
 
@@ -136,7 +136,7 @@ Remove all elements.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/binaryHeap.ts:73](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L73)
+Defined in: [src/heap/binaryHeap.ts:73](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L73)
 
 ___
 
@@ -148,7 +148,7 @@ ___
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/binaryHeap.ts:77](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L77)
+Defined in: [src/heap/binaryHeap.ts:77](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L77)
 
 ___
 
@@ -158,7 +158,7 @@ ___
 
 Check if an element is in the heap.
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -168,7 +168,7 @@ Check if an element is in the heap.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/binaryHeap.ts:81](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L81)
+Defined in: [src/heap/binaryHeap.ts:81](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L81)
 
 ___
 
@@ -178,7 +178,7 @@ ___
 
 Delete an element from the heap.
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -188,7 +188,7 @@ Delete an element from the heap.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/binaryHeap.ts:85](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L85)
+Defined in: [src/heap/binaryHeap.ts:85](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L85)
 
 ___
 
@@ -199,7 +199,7 @@ ___
 Join with a different heap and modify the existing heap to
 contain elements of both. Does not modify the input.
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -209,7 +209,7 @@ contain elements of both. Does not modify the input.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/binaryHeap.ts:105](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L105)
+Defined in: [src/heap/binaryHeap.ts:105](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L105)
 
 ___
 
@@ -223,7 +223,7 @@ Retrieves, but does not remove, the top of the heap.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/binaryHeap.ts:124](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L124)
+Defined in: [src/heap/binaryHeap.ts:124](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L124)
 
 ___
 
@@ -237,7 +237,7 @@ Remove the top of the heap (AKA extract).
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/binaryHeap.ts:128](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L128)
+Defined in: [src/heap/binaryHeap.ts:128](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L128)
 
 ___
 
@@ -247,7 +247,7 @@ ___
 
 Inserts an element into the heap (AKA insert, add).
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -257,7 +257,7 @@ Inserts an element into the heap (AKA insert, add).
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/binaryHeap.ts:147](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L147)
+Defined in: [src/heap/binaryHeap.ts:147](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L147)
 
 ___
 
@@ -267,7 +267,7 @@ ___
 
 Insert an element and then remove the top of the heap.
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -277,7 +277,7 @@ Insert an element and then remove the top of the heap.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/binaryHeap.ts:156](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L156)
+Defined in: [src/heap/binaryHeap.ts:156](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L156)
 
 ___
 
@@ -287,7 +287,7 @@ ___
 
 Remove the top of the heap and then insert a new element (AKA popPush).
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -297,7 +297,7 @@ Remove the top of the heap and then insert a new element (AKA popPush).
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/binaryHeap.ts:169](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L169)
+Defined in: [src/heap/binaryHeap.ts:169](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L169)
 
 ___
 
@@ -313,7 +313,7 @@ Iterate through the heap in sorted order.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/binaryHeap.ts:190](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L190)
+Defined in: [src/heap/binaryHeap.ts:190](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L190)
 
 ___
 
@@ -323,7 +323,7 @@ ___
 
 Update a specific element.
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -334,4 +334,4 @@ Update a specific element.
 
 Implementation of: [Heap](../wiki/Interface:%20Heap)
 
-Defined in: [src/heap/binaryHeap.ts:217](https://github.com/havelessbemore/dastal/blob/5cebce9/src/heap/binaryHeap.ts#L217)
+Defined in: [src/heap/binaryHeap.ts:217](https://github.com/havelessbemore/dastal/blob/8c69c82/src/heap/binaryHeap.ts#L217)

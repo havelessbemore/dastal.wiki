@@ -1,10 +1,9 @@
-# dastal - v2.0.0
+# dastal - v2.0.1
 
-## Table of contents
-
-### Classes
+## Classes
 
 - [AATree](../wiki/Class:%20AATree)
+- [AVLTree](../wiki/Class:%20AVLTree)
 - [ArrayList](../wiki/Class:%20ArrayList)
 - [ArrayQueue](../wiki/Class:%20ArrayQueue)
 - [ArrayStack](../wiki/Class:%20ArrayStack)
@@ -15,9 +14,10 @@
 - [LinkedStack](../wiki/Class:%20LinkedStack)
 - [SkewHeap](../wiki/Class:%20SkewHeap)
 
-### Interfaces
+## Interfaces
 
 - [AATreeNode](../wiki/Interface:%20AATreeNode)
+- [AVLTreeNode](../wiki/Interface:%20AVLTreeNode)
 - [BinaryTreeNode](../wiki/Interface:%20BinaryTreeNode)
 - [DoublyLinkedNode](../wiki/Interface:%20DoublyLinkedNode)
 - [Heap](../wiki/Interface:%20Heap)
@@ -42,22 +42,22 @@ A function used to determine the order of a set of elements.
 
 **`param`** The second element
 
-**`returns`** 
+**`returns`**
 - A negative value if a < b
 - Zero if a == b
 - A positive value if a > b
 
-#### Type parameters:
+#### Type parameters
 
 | Name |
 | :------ |
 | `T` |
 
-#### Type declaration:
+#### Type declaration
 
 ▸ (`a`: T, `b`: T): *number*
 
-#### Parameters:
+#### Parameters
 
 | Name | Type |
 | :------ | :------ |
@@ -66,4 +66,4 @@ A function used to determine the order of a set of elements.
 
 **Returns:** *number*
 
-Defined in: [src/index.ts:21](https://github.com/havelessbemore/dastal/blob/5cebce9/src/index.ts#L21)
+Defined in: [src/index.ts:21](https://github.com/havelessbemore/dastal/blob/8c69c82/src/index.ts#L21)
