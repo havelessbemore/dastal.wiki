@@ -34,7 +34,7 @@ Instantiate the queue.
 
 **Returns:** [*ArrayQueue*](../wiki/Class:%20ArrayQueue)<T\>
 
-Defined in: [src/queue/arrayQueue.ts:10](https://github.com/havelessbemore/dastal/blob/8c69c82/src/queue/arrayQueue.ts#L10)
+Defined in: [src/queue/arrayQueue.ts:10](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/arrayQueue.ts#L10)
 
 ## Properties
 
@@ -44,7 +44,7 @@ Defined in: [src/queue/arrayQueue.ts:10](https://github.com/havelessbemore/dasta
 
 The array containing every element.
 
-Defined in: [src/queue/arrayQueue.ts:10](https://github.com/havelessbemore/dastal/blob/8c69c82/src/queue/arrayQueue.ts#L10)
+Defined in: [src/queue/arrayQueue.ts:10](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/arrayQueue.ts#L10)
 
 ## Accessors
 
@@ -58,7 +58,7 @@ The number of elements in this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue).[size](../wiki/Interface:%20Queue#size)
 
-Defined in: [src/queue/arrayQueue.ts:36](https://github.com/havelessbemore/dastal/blob/8c69c82/src/queue/arrayQueue.ts#L36)
+Defined in: [src/queue/arrayQueue.ts:36](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/arrayQueue.ts#L36)
 
 ## Methods
 
@@ -76,7 +76,7 @@ An iterator through the queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [src/queue/arrayQueue.ts:46](https://github.com/havelessbemore/dastal/blob/8c69c82/src/queue/arrayQueue.ts#L46)
+Defined in: [src/queue/arrayQueue.ts:46](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/arrayQueue.ts#L46)
 
 ___
 
@@ -90,7 +90,7 @@ Removes all elements from this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [src/queue/arrayQueue.ts:20](https://github.com/havelessbemore/dastal/blob/8c69c82/src/queue/arrayQueue.ts#L20)
+Defined in: [src/queue/arrayQueue.ts:20](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/arrayQueue.ts#L20)
 
 ___
 
@@ -104,7 +104,7 @@ Retrieves and removes the head of this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [src/queue/arrayQueue.ts:24](https://github.com/havelessbemore/dastal/blob/8c69c82/src/queue/arrayQueue.ts#L24)
+Defined in: [src/queue/arrayQueue.ts:24](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/arrayQueue.ts#L24)
 
 ___
 
@@ -124,7 +124,7 @@ Inserts the specified value into this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [src/queue/arrayQueue.ts:28](https://github.com/havelessbemore/dastal/blob/8c69c82/src/queue/arrayQueue.ts#L28)
+Defined in: [src/queue/arrayQueue.ts:28](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/arrayQueue.ts#L28)
 
 ___
 
@@ -138,4 +138,4 @@ Retrieves, but does not remove, the head of this queue
 
 Implementation of: [Queue](../wiki/Interface:%20Queue)
 
-Defined in: [src/queue/arrayQueue.ts:32](https://github.com/havelessbemore/dastal/blob/8c69c82/src/queue/arrayQueue.ts#L32)
+Defined in: [src/queue/arrayQueue.ts:32](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/arrayQueue.ts#L32)

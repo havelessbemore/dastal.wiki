@@ -34,7 +34,7 @@ Instantiate the list.
 
 **Returns:** [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
-Defined in: [src/list/linkedList.ts:21](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L21)
+Defined in: [src/list/linkedList.ts:21](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L21)
 
 ## Properties
 
@@ -44,7 +44,7 @@ Defined in: [src/list/linkedList.ts:21](https://github.com/havelessbemore/dastal
 
 The number of elements in the list.
 
-Defined in: [src/list/linkedList.ts:13](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L13)
+Defined in: [src/list/linkedList.ts:13](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L13)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 The sentinel node at the fron of the list.
 
-Defined in: [src/list/linkedList.ts:17](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L17)
+Defined in: [src/list/linkedList.ts:17](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L17)
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 The last node of the list.
 
-Defined in: [src/list/linkedList.ts:21](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L21)
+Defined in: [src/list/linkedList.ts:21](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L21)
 
 ## Accessors
 
@@ -78,7 +78,7 @@ The number of elements in this list
 
 Implementation of: [List](../wiki/Interface:%20List).[size](../wiki/Interface:%20List#size)
 
-Defined in: [src/list/linkedList.ts:207](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L207)
+Defined in: [src/list/linkedList.ts:207](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L207)
 
 ## Methods
 
@@ -96,7 +96,7 @@ An iterator through the list
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:257](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L257)
+Defined in: [src/list/linkedList.ts:257](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L257)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 **Returns:** [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\>
 
-Defined in: [src/list/linkedList.ts:321](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L321)
+Defined in: [src/list/linkedList.ts:321](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L321)
 
 ___
 
@@ -133,7 +133,7 @@ Copy values from 'from' to 'to'.
 
 **Returns:** [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\>
 
-Defined in: [src/list/linkedList.ts:339](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L339)
+Defined in: [src/list/linkedList.ts:339](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L339)
 
 ___
 
@@ -154,7 +154,7 @@ Get the node at the given index.
 
 The node at the given index
 
-Defined in: [src/list/linkedList.ts:354](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L354)
+Defined in: [src/list/linkedList.ts:354](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L354)
 
 ___
 
@@ -175,7 +175,7 @@ Add the element at the specified index.
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:34](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L34)
+Defined in: [src/list/linkedList.ts:34](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L34)
 
 ___
 
@@ -196,7 +196,7 @@ Add elements at the specified index.
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:45](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L45)
+Defined in: [src/list/linkedList.ts:45](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L45)
 
 ___
 
@@ -210,7 +210,7 @@ Removes all elements
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:54](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L54)
+Defined in: [src/list/linkedList.ts:54](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L54)
 
 ___
 
@@ -230,7 +230,7 @@ Combines the list with multiple iterables into a new list. Does not modify the e
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:59](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L59)
+Defined in: [src/list/linkedList.ts:59](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L59)
 
 ___
 
@@ -258,7 +258,7 @@ the copied sequence will be trimmed to fit list.size
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:67](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L67)
+Defined in: [src/list/linkedList.ts:67](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L67)
 
 ___
 
@@ -283,7 +283,7 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:110](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L110)
+Defined in: [src/list/linkedList.ts:110](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L110)
 
 ___
 
@@ -303,7 +303,7 @@ Return the element at the specified index.
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:123](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L123)
+Defined in: [src/list/linkedList.ts:123](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L123)
 
 ___
 
@@ -324,7 +324,7 @@ Update the element at the specified index.
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:130](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L130)
+Defined in: [src/list/linkedList.ts:130](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L130)
 
 ___
 
@@ -338,7 +338,7 @@ Retrieves and removes the end of the list.
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:140](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L140)
+Defined in: [src/list/linkedList.ts:140](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L140)
 
 ___
 
@@ -358,7 +358,7 @@ Inserts the specified value into the end of the list
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:151](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L151)
+Defined in: [src/list/linkedList.ts:151](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L151)
 
 ___
 
@@ -381,7 +381,7 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:158](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L158)
+Defined in: [src/list/linkedList.ts:158](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L158)
 
 ___
 
@@ -405,7 +405,7 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:171](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L171)
+Defined in: [src/list/linkedList.ts:171](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L171)
 
 ___
 
@@ -426,7 +426,7 @@ Update the element at the specified index.
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:193](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L193)
+Defined in: [src/list/linkedList.ts:193](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L193)
 
 ___
 
@@ -440,7 +440,7 @@ Retrieves and removes the first element in the list.
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:203](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L203)
+Defined in: [src/list/linkedList.ts:203](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L203)
 
 ___
 
@@ -464,7 +464,7 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:211](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L211)
+Defined in: [src/list/linkedList.ts:211](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L211)
 
 ___
 
@@ -484,7 +484,7 @@ Sorts the elements in place.
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:242](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L242)
+Defined in: [src/list/linkedList.ts:242](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L242)
 
 ___
 
@@ -507,7 +507,7 @@ Returns any deleted elements.
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:215](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L215)
+Defined in: [src/list/linkedList.ts:215](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L215)
 
 ___
 
@@ -527,7 +527,7 @@ Inserts the specified value into the front of the list
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:263](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L263)
+Defined in: [src/list/linkedList.ts:263](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L263)
 
 ___
 
@@ -547,7 +547,7 @@ Update the elements of the list
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:267](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L267)
+Defined in: [src/list/linkedList.ts:267](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L267)
 
 ▸ **update**(`min`: *undefined* \| *number*, `callback`: (`element`: T, `index`: *number*) => T): [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
@@ -567,7 +567,7 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:268](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L268)
+Defined in: [src/list/linkedList.ts:268](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L268)
 
 ▸ **update**(`min`: *undefined* \| *number*, `max`: *undefined* \| *number*, `callback`: (`element`: T, `index`: *number*) => T): [*LinkedList*](../wiki/Class:%20LinkedList)<T\>
 
@@ -588,7 +588,7 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:269](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L269)
+Defined in: [src/list/linkedList.ts:269](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L269)
 
 ___
 
@@ -614,4 +614,4 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 Implementation of: [List](../wiki/Interface:%20List)
 
-Defined in: [src/list/linkedList.ts:300](https://github.com/havelessbemore/dastal/blob/8c69c82/src/list/linkedList.ts#L300)
+Defined in: [src/list/linkedList.ts:300](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedList.ts#L300)

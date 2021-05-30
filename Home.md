@@ -1,4 +1,4 @@
-# dastal - v2.0.1
+# dastal - v2.1.0
 
 ## Classes
 
@@ -66,4 +66,4 @@ A function used to determine the order of a set of elements.
 
 **Returns:** *number*
 
-Defined in: [src/index.ts:21](https://github.com/havelessbemore/dastal/blob/8c69c82/src/index.ts#L21)
+Defined in: [src/index.ts:21](https://github.com/havelessbemore/dastal/blob/99eb870/src/index.ts#L21)

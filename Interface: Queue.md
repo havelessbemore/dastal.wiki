@@ -36,7 +36,7 @@ Every implementation should specify its ordering properties. Otherwise, insertio
 
 The number of elements in this queue
 
-Defined in: [src/queue/queue.ts:41](https://github.com/havelessbemore/dastal/blob/8c69c82/src/queue/queue.ts#L41)
+Defined in: [src/queue/queue.ts:41](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/queue.ts#L41)
 
 ## Methods
 
@@ -60,7 +60,7 @@ Removes all elements from this queue
 
 **Returns:** *void*
 
-Defined in: [src/queue/queue.ts:17](https://github.com/havelessbemore/dastal/blob/8c69c82/src/queue/queue.ts#L17)
+Defined in: [src/queue/queue.ts:17](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/queue.ts#L17)
 
 ___
 
@@ -74,7 +74,7 @@ Retrieves and removes the head of this queue
 
 The value at the head of the queue or `undefined` if this queue is empty.
 
-Defined in: [src/queue/queue.ts:23](https://github.com/havelessbemore/dastal/blob/8c69c82/src/queue/queue.ts#L23)
+Defined in: [src/queue/queue.ts:23](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/queue.ts#L23)
 
 ___
 
@@ -94,7 +94,7 @@ Inserts the specified value into this queue
 
 The new size of the queue
 
-Defined in: [src/queue/queue.ts:31](https://github.com/havelessbemore/dastal/blob/8c69c82/src/queue/queue.ts#L31)
+Defined in: [src/queue/queue.ts:31](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/queue.ts#L31)
 
 ___
 
@@ -108,4 +108,4 @@ Retrieves, but does not remove, the head of this queue
 
 The value at the head of the queue or `undefined` if this queue is empty.
 
-Defined in: [src/queue/queue.ts:37](https://github.com/havelessbemore/dastal/blob/8c69c82/src/queue/queue.ts#L37)
+Defined in: [src/queue/queue.ts:37](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/queue.ts#L37)

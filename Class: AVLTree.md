@@ -49,7 +49,7 @@ Instantiate a tree.
 
 **Returns:** [*AVLTree*](../wiki/Class:%20AVLTree)<T\>
 
-Defined in: [src/tree/avlTree.ts:52](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L52)
+Defined in: [src/tree/avlTree.ts:55](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L55)
 
 \+ **new AVLTree**<T\>(`compareFn`: [*CompareFn*](../wiki/Home#comparefn)<T\>, `allowDuplicates`: *boolean*, `elements?`: *Iterable*<T\>): [*AVLTree*](../wiki/Class:%20AVLTree)<T\>
 
@@ -71,7 +71,7 @@ Instantiate a tree.
 
 **Returns:** [*AVLTree*](../wiki/Class:%20AVLTree)<T\>
 
-Defined in: [src/tree/avlTree.ts:59](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L59)
+Defined in: [src/tree/avlTree.ts:62](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L62)
 
 ## Properties
 
@@ -81,7 +81,7 @@ Defined in: [src/tree/avlTree.ts:59](https://github.com/havelessbemore/dastal/bl
 
 The function to determine the order of elements.
 
-Defined in: [src/tree/avlTree.ts:37](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L37)
+Defined in: [src/tree/avlTree.ts:40](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L40)
 
 ___
 
@@ -94,7 +94,7 @@ Indicates how to handle duplicates:
 - = 0 : Do now allow duplicates
 - > 0 : Add to right subtree
 
-Defined in: [src/tree/avlTree.ts:44](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L44)
+Defined in: [src/tree/avlTree.ts:47](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L47)
 
 ___
 
@@ -104,7 +104,7 @@ ___
 
 The number of elements in the list.
 
-Defined in: [src/tree/avlTree.ts:48](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L48)
+Defined in: [src/tree/avlTree.ts:51](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L51)
 
 ___
 
@@ -114,7 +114,7 @@ ___
 
 The root of the tree.
 
-Defined in: [src/tree/avlTree.ts:52](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L52)
+Defined in: [src/tree/avlTree.ts:55](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L55)
 
 ## Accessors
 
@@ -128,7 +128,7 @@ The number of elements in the tree.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree).[size](../wiki/Interface:%20SortedTree#size)
 
-Defined in: [src/tree/avlTree.ts:176](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L176)
+Defined in: [src/tree/avlTree.ts:177](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L177)
 
 ## Methods
 
@@ -146,7 +146,7 @@ An iterator through the list
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: [src/tree/avlTree.ts:192](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L192)
+Defined in: [src/tree/avlTree.ts:193](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L193)
 
 ___
 
@@ -166,7 +166,7 @@ Inserts an element into the tree.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: [src/tree/avlTree.ts:84](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L84)
+Defined in: [src/tree/avlTree.ts:87](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L87)
 
 ___
 
@@ -182,7 +182,7 @@ ___
 
 **Returns:** *void*
 
-Defined in: [src/tree/avlTree.ts:206](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L206)
+Defined in: [src/tree/avlTree.ts:207](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L207)
 
 ___
 
@@ -196,7 +196,7 @@ Remove all elements.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: [src/tree/avlTree.ts:110](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L110)
+Defined in: [src/tree/avlTree.ts:117](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L117)
 
 ___
 
@@ -208,7 +208,7 @@ ___
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: [src/tree/avlTree.ts:115](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L115)
+Defined in: [src/tree/avlTree.ts:122](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L122)
 
 ___
 
@@ -228,7 +228,7 @@ Check if an element is in the tree.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: [src/tree/avlTree.ts:119](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L119)
+Defined in: [src/tree/avlTree.ts:126](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L126)
 
 ___
 
@@ -248,7 +248,7 @@ Delete an element from the tree.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: [src/tree/avlTree.ts:125](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L125)
+Defined in: [src/tree/avlTree.ts:130](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L130)
 
 ___
 
@@ -262,7 +262,7 @@ Get the maximum element.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: [src/tree/avlTree.ts:136](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L136)
+Defined in: [src/tree/avlTree.ts:141](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L141)
 
 ___
 
@@ -276,7 +276,7 @@ Get the minimum element.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: [src/tree/avlTree.ts:142](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L142)
+Defined in: [src/tree/avlTree.ts:145](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L145)
 
 ___
 
@@ -290,7 +290,7 @@ Remove the maximum element.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: [src/tree/avlTree.ts:148](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L148)
+Defined in: [src/tree/avlTree.ts:149](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L149)
 
 ___
 
@@ -304,7 +304,7 @@ Remove the minimum element.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: [src/tree/avlTree.ts:162](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L162)
+Defined in: [src/tree/avlTree.ts:163](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L163)
 
 ___
 
@@ -320,7 +320,7 @@ Iterate through the tree in sorted order (i.e in-order traversal).
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: [src/tree/avlTree.ts:180](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L180)
+Defined in: [src/tree/avlTree.ts:181](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L181)
 
 ___
 
@@ -341,4 +341,4 @@ Update a specific element.
 
 Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
 
-Defined in: [src/tree/avlTree.ts:198](https://github.com/havelessbemore/dastal/blob/8c69c82/src/tree/avlTree.ts#L198)
+Defined in: [src/tree/avlTree.ts:199](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTree.ts#L199)
