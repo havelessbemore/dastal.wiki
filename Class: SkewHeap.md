@@ -33,13 +33,13 @@ approximately 1.44*log<sub>2</sub>(n).
 
 ## Implements
 
-- [*Heap*](../wiki/Interface:%20Heap)<T\>
+- [Heap](../wiki/Interface:%20Heap)<T\>
 
 ## Constructors
 
 ### constructor
 
-\+ **new SkewHeap**<T\>(`compareFn`: [*CompareFn*](../wiki/Home#comparefn)<T\>, `elements?`: *Iterable*<T\>): [*SkewHeap*](../wiki/Class:%20SkewHeap)<T\>
+• **new SkewHeap**<T\>(`compareFn`, `elements?`)
 
 Instantiate a heap.
 
@@ -53,80 +53,98 @@ Instantiate a heap.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `compareFn` | [*CompareFn*](../wiki/Home#comparefn)<T\> | The function to determine the order of elements. |
-| `elements?` | *Iterable*<T\> | A set of elements to initialize the heap with. |
+| `compareFn` | [CompareFn](../wiki/Home#comparefn)<T\> | The function to determine the order of elements. |
+| `elements?` | `Iterable`<T\> | A set of elements to initialize the heap with. |
 
-**Returns:** [*SkewHeap*](../wiki/Class:%20SkewHeap)<T\>
+#### Defined in
 
-Defined in: [src/heap/skewHeap.ts:47](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L47)
+[src/heap/skewHeap.ts:47](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L47)
 
 ## Properties
 
 ### compare
 
-• `Protected` **compare**: [*CompareFn*](../wiki/Home#comparefn)<T\>
+• `Protected` **compare**: [CompareFn](../wiki/Home#comparefn)<T\>
 
 The function to determine the order of elements.
 
-Defined in: [src/heap/skewHeap.ts:39](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L39)
+#### Defined in
+
+[src/heap/skewHeap.ts:39](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L39)
 
 ___
 
 ### length
 
-• `Protected` **length**: *number*
+• `Protected` **length**: `number`
 
 The number of elements in the list.
 
-Defined in: [src/heap/skewHeap.ts:43](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L43)
+#### Defined in
+
+[src/heap/skewHeap.ts:43](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L43)
 
 ___
 
 ### root
 
-• `Protected` **root**: *undefined* \| [*BinaryTreeNode*](../wiki/Interface:%20BinaryTreeNode)<T\>
+• `Protected` **root**: `undefined` \| [BinaryTreeNode](../wiki/Interface:%20BinaryTreeNode)<T\>
 
 The node at the "top" of the heap.
 
-Defined in: [src/heap/skewHeap.ts:47](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L47)
+#### Defined in
+
+[src/heap/skewHeap.ts:47](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L47)
 
 ## Accessors
 
 ### size
 
-• get **size**(): *number*
+• `get` **size**(): `number`
 
-The number of elements in the heap.
+The number of elements in the collection.
 
-**Returns:** *number*
+#### Returns
 
-Implementation of: [Heap](../wiki/Interface:%20Heap).[size](../wiki/Interface:%20Heap#size)
+`number`
 
-Defined in: [src/heap/skewHeap.ts:168](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L168)
+#### Implementation of
+
+[Heap](../wiki/Interface:%20Heap).[size](../wiki/Interface:%20Heap#size)
+
+#### Defined in
+
+[src/heap/skewHeap.ts:168](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L168)
 
 ## Methods
 
 ### [Symbol.iterator]
 
-▸ **[Symbol.iterator]**(): *Iterator*<T, any, undefined\>
+▸ **[Symbol.iterator]**(): `Iterator`<T, any, undefined\>
 
 Receive an iterator through the list.
 
 **Note:** Unexpected behavior can occur if the collection is modified during iteration.
 
-**Returns:** *Iterator*<T, any, undefined\>
+#### Returns
+
+`Iterator`<T, any, undefined\>
 
 An iterator through the list
 
-Implementation of: [Heap](../wiki/Interface:%20Heap)
+#### Implementation of
 
-Defined in: [src/heap/skewHeap.ts:194](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L194)
+[Heap](../wiki/Interface:%20Heap).[[Symbol.iterator]](../wiki/Interface:%20Heap#%5Bsymbol.iterator%5D)
+
+#### Defined in
+
+[src/heap/skewHeap.ts:194](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L194)
 
 ___
 
 ### addAll
 
-▸ **addAll**(`elements`: *Iterable*<T\>): *number*
+▸ **addAll**(`elements`): `number`
 
 Insert a set of elements into the heap.
 
@@ -134,49 +152,67 @@ Insert a set of elements into the heap.
 
 | Name | Type |
 | :------ | :------ |
-| `elements` | *Iterable*<T\> |
+| `elements` | `Iterable`<T\> |
 
-**Returns:** *number*
+#### Returns
+
+`number`
 
 The new size of the list.
 
-Implementation of: [Heap](../wiki/Interface:%20Heap)
+#### Implementation of
 
-Defined in: [src/heap/skewHeap.ts:60](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L60)
+[Heap](../wiki/Interface:%20Heap).[addAll](../wiki/Interface:%20Heap#addall)
+
+#### Defined in
+
+[src/heap/skewHeap.ts:60](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L60)
 
 ___
 
 ### clear
 
-▸ **clear**(): *void*
+▸ **clear**(): `void`
 
-Remove all elements.
+Removes all elements.
 
-**Returns:** *void*
+#### Returns
 
-Implementation of: [Heap](../wiki/Interface:%20Heap)
+`void`
 
-Defined in: [src/heap/skewHeap.ts:75](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L75)
+#### Implementation of
+
+[Heap](../wiki/Interface:%20Heap).[clear](../wiki/Interface:%20Heap#clear)
+
+#### Defined in
+
+[src/heap/skewHeap.ts:75](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L75)
 
 ___
 
 ### comparator
 
-▸ **comparator**(): [*CompareFn*](../wiki/Home#comparefn)<T\>
+▸ **comparator**(): [CompareFn](../wiki/Home#comparefn)<T\>
 
-**Returns:** [*CompareFn*](../wiki/Home#comparefn)<T\>
+#### Returns
+
+[CompareFn](../wiki/Home#comparefn)<T\>
 
 The function with which elements are sorted
 
-Implementation of: [Heap](../wiki/Interface:%20Heap)
+#### Implementation of
 
-Defined in: [src/heap/skewHeap.ts:80](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L80)
+[Heap](../wiki/Interface:%20Heap).[comparator](../wiki/Interface:%20Heap#comparator)
+
+#### Defined in
+
+[src/heap/skewHeap.ts:80](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L80)
 
 ___
 
 ### contains
 
-▸ **contains**(`element`: T): *boolean*
+▸ **contains**(`element`): `boolean`
 
 Check if an element is in the heap.
 
@@ -184,21 +220,27 @@ Check if an element is in the heap.
 
 | Name | Type |
 | :------ | :------ |
-| `element` | T |
+| `element` | `T` |
 
-**Returns:** *boolean*
+#### Returns
+
+`boolean`
 
 `true` if the element was found, otherwise `false`.
 
-Implementation of: [Heap](../wiki/Interface:%20Heap)
+#### Implementation of
 
-Defined in: [src/heap/skewHeap.ts:84](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L84)
+[Heap](../wiki/Interface:%20Heap).[contains](../wiki/Interface:%20Heap#contains)
+
+#### Defined in
+
+[src/heap/skewHeap.ts:84](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L84)
 
 ___
 
 ### delete
 
-▸ **delete**(`element`: T): *boolean*
+▸ **delete**(`element`): `boolean`
 
 Delete an element from the heap.
 
@@ -206,21 +248,27 @@ Delete an element from the heap.
 
 | Name | Type |
 | :------ | :------ |
-| `element` | T |
+| `element` | `T` |
 
-**Returns:** *boolean*
+#### Returns
+
+`boolean`
 
 `true` if the element was found and deleted, otherwise `false`.
 
-Implementation of: [Heap](../wiki/Interface:%20Heap)
+#### Implementation of
 
-Defined in: [src/heap/skewHeap.ts:93](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L93)
+[Heap](../wiki/Interface:%20Heap).[delete](../wiki/Interface:%20Heap#delete)
+
+#### Defined in
+
+[src/heap/skewHeap.ts:93](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L93)
 
 ___
 
 ### merge
 
-▸ **merge**(`heap`: [*Heap*](../wiki/Interface:%20Heap)<T\>): [*SkewHeap*](../wiki/Class:%20SkewHeap)<T\>
+▸ **merge**(`heap`): [SkewHeap](../wiki/Class:%20SkewHeap)<T\>
 
 Join with a different heap and modify the existing heap to
 contain elements of both. Does not modify the input.
@@ -229,53 +277,71 @@ contain elements of both. Does not modify the input.
 
 | Name | Type |
 | :------ | :------ |
-| `heap` | [*Heap*](../wiki/Interface:%20Heap)<T\> |
+| `heap` | [Heap](../wiki/Interface:%20Heap)<T\> |
 
-**Returns:** [*SkewHeap*](../wiki/Class:%20SkewHeap)<T\>
+#### Returns
 
-The new heap size.
+[SkewHeap](../wiki/Class:%20SkewHeap)<T\>
 
-Implementation of: [Heap](../wiki/Interface:%20Heap)
+The heap.
 
-Defined in: [src/heap/skewHeap.ts:118](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L118)
+#### Implementation of
+
+[Heap](../wiki/Interface:%20Heap).[merge](../wiki/Interface:%20Heap#merge)
+
+#### Defined in
+
+[src/heap/skewHeap.ts:118](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L118)
 
 ___
 
 ### peek
 
-▸ **peek**(): *undefined* \| T
+▸ **peek**(): `undefined` \| `T`
 
 Retrieves, but does not remove, the top of the heap.
 
-**Returns:** *undefined* \| T
+#### Returns
+
+`undefined` \| `T`
 
 The element at the top of the heap or `undefined` if empty.
 
-Implementation of: [Heap](../wiki/Interface:%20Heap)
+#### Implementation of
 
-Defined in: [src/heap/skewHeap.ts:133](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L133)
+[Heap](../wiki/Interface:%20Heap).[peek](../wiki/Interface:%20Heap#peek)
+
+#### Defined in
+
+[src/heap/skewHeap.ts:133](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L133)
 
 ___
 
 ### pop
 
-▸ **pop**(): *undefined* \| T
+▸ **pop**(): `undefined` \| `T`
 
 Remove the top of the heap (AKA extract).
 
-**Returns:** *undefined* \| T
+#### Returns
+
+`undefined` \| `T`
 
 The element at the top of the heap or `undefined` if empty.
 
-Implementation of: [Heap](../wiki/Interface:%20Heap)
+#### Implementation of
 
-Defined in: [src/heap/skewHeap.ts:137](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L137)
+[Heap](../wiki/Interface:%20Heap).[pop](../wiki/Interface:%20Heap#pop)
+
+#### Defined in
+
+[src/heap/skewHeap.ts:137](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L137)
 
 ___
 
 ### push
 
-▸ **push**(`value`: T): *number*
+▸ **push**(`value`): `number`
 
 Inserts an element into the heap (AKA insert, add).
 
@@ -283,21 +349,27 @@ Inserts an element into the heap (AKA insert, add).
 
 | Name | Type |
 | :------ | :------ |
-| `value` | T |
+| `value` | `T` |
 
-**Returns:** *number*
+#### Returns
+
+`number`
 
 The new size of the heap.
 
-Implementation of: [Heap](../wiki/Interface:%20Heap)
+#### Implementation of
 
-Defined in: [src/heap/skewHeap.ts:147](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L147)
+[Heap](../wiki/Interface:%20Heap).[push](../wiki/Interface:%20Heap#push)
+
+#### Defined in
+
+[src/heap/skewHeap.ts:147](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L147)
 
 ___
 
 ### pushPop
 
-▸ **pushPop**(`value`: T): T
+▸ **pushPop**(`value`): `T`
 
 Insert an element and then remove the top of the heap.
 
@@ -305,21 +377,27 @@ Insert an element and then remove the top of the heap.
 
 | Name | Type |
 | :------ | :------ |
-| `value` | T |
+| `value` | `T` |
 
-**Returns:** T
+#### Returns
+
+`T`
 
 The element at the top of the heap.
 
-Implementation of: [Heap](../wiki/Interface:%20Heap)
+#### Implementation of
 
-Defined in: [src/heap/skewHeap.ts:152](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L152)
+[Heap](../wiki/Interface:%20Heap).[pushPop](../wiki/Interface:%20Heap#pushpop)
+
+#### Defined in
+
+[src/heap/skewHeap.ts:152](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L152)
 
 ___
 
 ### replace
 
-▸ **replace**(`value`: T): *undefined* \| T
+▸ **replace**(`value`): `undefined` \| `T`
 
 Remove the top of the heap and then insert a new element (AKA popPush).
 
@@ -327,37 +405,49 @@ Remove the top of the heap and then insert a new element (AKA popPush).
 
 | Name | Type |
 | :------ | :------ |
-| `value` | T |
+| `value` | `T` |
 
-**Returns:** *undefined* \| T
+#### Returns
+
+`undefined` \| `T`
 
 The element at the top of the heap or `undefined` if empty.
 
-Implementation of: [Heap](../wiki/Interface:%20Heap)
+#### Implementation of
 
-Defined in: [src/heap/skewHeap.ts:157](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L157)
+[Heap](../wiki/Interface:%20Heap).[replace](../wiki/Interface:%20Heap#replace)
+
+#### Defined in
+
+[src/heap/skewHeap.ts:157](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L157)
 
 ___
 
 ### sorted
 
-▸ **sorted**(): *Iterable*<T\>
+▸ **sorted**(): `Iterable`<T\>
 
 Iterate through the heap in sorted order.
 
 **Note:** Unexpected behavior can occur if the collection is modified during iteration.
 
-**Returns:** *Iterable*<T\>
+#### Returns
 
-Implementation of: [Heap](../wiki/Interface:%20Heap)
+`Iterable`<T\>
 
-Defined in: [src/heap/skewHeap.ts:172](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L172)
+#### Implementation of
+
+[Heap](../wiki/Interface:%20Heap).[sorted](../wiki/Interface:%20Heap#sorted)
+
+#### Defined in
+
+[src/heap/skewHeap.ts:172](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L172)
 
 ___
 
 ### update
 
-▸ **update**(`curElement`: T, `newElement`: T): *boolean*
+▸ **update**(`curElement`, `newElement`): `boolean`
 
 Update a specific element.
 
@@ -365,13 +455,19 @@ Update a specific element.
 
 | Name | Type |
 | :------ | :------ |
-| `curElement` | T |
-| `newElement` | T |
+| `curElement` | `T` |
+| `newElement` | `T` |
 
-**Returns:** *boolean*
+#### Returns
+
+`boolean`
 
 `true` if curElement was found and updated, otherwise `false`.
 
-Implementation of: [Heap](../wiki/Interface:%20Heap)
+#### Implementation of
 
-Defined in: [src/heap/skewHeap.ts:200](https://github.com/havelessbemore/dastal/blob/99eb870/src/heap/skewHeap.ts#L200)
+[Heap](../wiki/Interface:%20Heap).[update](../wiki/Interface:%20Heap#update)
+
+#### Defined in
+
+[src/heap/skewHeap.ts:200](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/skewHeap.ts#L200)

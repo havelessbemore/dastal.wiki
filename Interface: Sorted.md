@@ -12,18 +12,22 @@ Represents an object containing a set of sorted elements.
 
 - **Sorted**
 
-  ↳ [*Heap*](../wiki/Interface:%20Heap)
+  ↳ [Heap](../wiki/Interface:%20Heap)
 
-  ↳ [*SortedTree*](../wiki/Interface:%20SortedTree)
+  ↳ [SortedTree](../wiki/Interface:%20SortedTree)
 
 ## Methods
 
 ### comparator
 
-▸ **comparator**(): [*CompareFn*](../wiki/Home#comparefn)<T\>
+▸ **comparator**(): [CompareFn](../wiki/Home#comparefn)<T\>
 
-**Returns:** [*CompareFn*](../wiki/Home#comparefn)<T\>
+#### Returns
+
+[CompareFn](../wiki/Home#comparefn)<T\>
 
 The function with which elements are sorted
 
-Defined in: [src/index.ts:47](https://github.com/havelessbemore/dastal/blob/99eb870/src/index.ts#L47)
+#### Defined in
+
+[src/index.ts:59](https://github.com/havelessbemore/dastal/blob/e94627b/src/index.ts#L59)

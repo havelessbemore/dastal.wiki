@@ -14,36 +14,42 @@ Each node links to its left and right child.
 
 - **BinaryTreeNode**
 
-  ↳ [*AATreeNode*](../wiki/Interface:%20AATreeNode)
+  ↳ [AATreeNode](../wiki/Interface:%20AATreeNode)
 
-  ↳ [*AVLTreeNode*](../wiki/Interface:%20AVLTreeNode)
+  ↳ [AVLTreeNode](../wiki/Interface:%20AVLTreeNode)
 
 ## Properties
 
 ### left
 
-• `Optional` **left**: [*BinaryTreeNode*](../wiki/Interface:%20BinaryTreeNode)<T\>
+• `Optional` **left**: [BinaryTreeNode](../wiki/Interface:%20BinaryTreeNode)<T\>
 
 A link to the node's left child.
 
-Defined in: [src/tree/binaryTreeNode.ts:10](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/binaryTreeNode.ts#L10)
+#### Defined in
+
+[src/tree/binaryTreeNode.ts:10](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/binaryTreeNode.ts#L10)
 
 ___
 
 ### right
 
-• `Optional` **right**: [*BinaryTreeNode*](../wiki/Interface:%20BinaryTreeNode)<T\>
+• `Optional` **right**: [BinaryTreeNode](../wiki/Interface:%20BinaryTreeNode)<T\>
 
 A link to the node's right child.
 
-Defined in: [src/tree/binaryTreeNode.ts:14](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/binaryTreeNode.ts#L14)
+#### Defined in
+
+[src/tree/binaryTreeNode.ts:14](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/binaryTreeNode.ts#L14)
 
 ___
 
 ### value
 
-• **value**: T
+• **value**: `T`
 
 The value of the node
 
-Defined in: [src/tree/binaryTreeNode.ts:18](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/binaryTreeNode.ts#L18)
+#### Defined in
+
+[src/tree/binaryTreeNode.ts:18](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/binaryTreeNode.ts#L18)

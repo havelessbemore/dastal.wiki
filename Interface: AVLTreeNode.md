@@ -13,7 +13,7 @@ If at any time they differ by more than one, rebalancing is done to restore this
 
 ## Hierarchy
 
-- [*BinaryTreeNode*](../wiki/Interface:%20BinaryTreeNode)<T\>
+- [BinaryTreeNode](../wiki/Interface:%20BinaryTreeNode)<T\>
 
   ↳ **AVLTreeNode**
 
@@ -21,44 +21,58 @@ If at any time they differ by more than one, rebalancing is done to restore this
 
 ### balanceFactor
 
-• **balanceFactor**: *number*
+• **balanceFactor**: `number`
 
 The delta rank of the node.
 
-Defined in: [src/tree/avlTreeNode.ts:13](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/avlTreeNode.ts#L13)
+#### Defined in
+
+[src/tree/avlTreeNode.ts:13](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/avlTreeNode.ts#L13)
 
 ___
 
 ### left
 
-• `Optional` **left**: [*AVLTreeNode*](../wiki/Interface:%20AVLTreeNode)<T\>
+• `Optional` **left**: [AVLTreeNode](../wiki/Interface:%20AVLTreeNode)<T\>
 
 A link to the node's left child.
 
-Inherited from: [BinaryTreeNode](../wiki/Interface:%20BinaryTreeNode).[left](../wiki/Interface:%20BinaryTreeNode#left)
+#### Inherited from
 
-Defined in: [src/tree/binaryTreeNode.ts:10](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/binaryTreeNode.ts#L10)
+[BinaryTreeNode](../wiki/Interface:%20BinaryTreeNode).[left](../wiki/Interface:%20BinaryTreeNode#left)
+
+#### Defined in
+
+[src/tree/binaryTreeNode.ts:10](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/binaryTreeNode.ts#L10)
 
 ___
 
 ### right
 
-• `Optional` **right**: [*AVLTreeNode*](../wiki/Interface:%20AVLTreeNode)<T\>
+• `Optional` **right**: [AVLTreeNode](../wiki/Interface:%20AVLTreeNode)<T\>
 
 A link to the node's right child.
 
-Inherited from: [BinaryTreeNode](../wiki/Interface:%20BinaryTreeNode).[right](../wiki/Interface:%20BinaryTreeNode#right)
+#### Inherited from
 
-Defined in: [src/tree/binaryTreeNode.ts:14](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/binaryTreeNode.ts#L14)
+[BinaryTreeNode](../wiki/Interface:%20BinaryTreeNode).[right](../wiki/Interface:%20BinaryTreeNode#right)
+
+#### Defined in
+
+[src/tree/binaryTreeNode.ts:14](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/binaryTreeNode.ts#L14)
 
 ___
 
 ### value
 
-• **value**: T
+• **value**: `T`
 
 The value of the node
 
-Inherited from: [BinaryTreeNode](../wiki/Interface:%20BinaryTreeNode).[value](../wiki/Interface:%20BinaryTreeNode#value)
+#### Inherited from
 
-Defined in: [src/tree/binaryTreeNode.ts:18](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/binaryTreeNode.ts#L18)
+[BinaryTreeNode](../wiki/Interface:%20BinaryTreeNode).[value](../wiki/Interface:%20BinaryTreeNode#value)
+
+#### Defined in
+
+[src/tree/binaryTreeNode.ts:18](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/binaryTreeNode.ts#L18)

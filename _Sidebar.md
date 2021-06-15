@@ -1,5 +1,10 @@
-## [dastal - v2.1.0](../wiki/Home)
+## [dastal - v3.0.0](../wiki/Home)
 
+
+### Namespaces
+
+- [math](../wiki/Module:%20math)
+- [u32](../wiki/Module:%20u32)
 
 ### Classes
 
@@ -10,6 +15,8 @@
 - [ArrayStack](../wiki/Class:%20ArrayStack)
 - [BinaryHeap](../wiki/Class:%20BinaryHeap)
 - [DoublyLinkedList](../wiki/Class:%20DoublyLinkedList)
+- [InOrderSegmentTree](../wiki/Class:%20InOrderSegmentTree)
+- [LevelOrderSegmentTree](../wiki/Class:%20LevelOrderSegmentTree)
 - [LinkedList](../wiki/Class:%20LinkedList)
 - [LinkedQueue](../wiki/Class:%20LinkedQueue)
 - [LinkedStack](../wiki/Class:%20LinkedStack)
@@ -25,6 +32,7 @@
 - [LinkedNode](../wiki/Interface:%20LinkedNode)
 - [List](../wiki/Interface:%20List)
 - [Queue](../wiki/Interface:%20Queue)
+- [SegmentTree](../wiki/Interface:%20SegmentTree)
 - [Sortable](../wiki/Interface:%20Sortable)
 - [Sorted](../wiki/Interface:%20Sorted)
 - [SortedTree](../wiki/Interface:%20SortedTree)

@@ -23,13 +23,13 @@ in slightly faster search times.
 
 ## Implements
 
-- [*SortedTree*](../wiki/Interface:%20SortedTree)<T\>
+- [SortedTree](../wiki/Interface:%20SortedTree)<T\>
 
 ## Constructors
 
 ### constructor
 
-\+ **new AATree**<T\>(`compareFn`: [*CompareFn*](../wiki/Home#comparefn)<T\>, `elements?`: *Iterable*<T\>): [*AATree*](../wiki/Class:%20AATree)<T\>
+• **new AATree**<T\>(`compareFn`, `elements?`)
 
 Instantiate a tree.
 
@@ -43,14 +43,14 @@ Instantiate a tree.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `compareFn` | [*CompareFn*](../wiki/Home#comparefn)<T\> | The function to determine the order of elements. |
-| `elements?` | *Iterable*<T\> | A set of elements to initialize the tree with. |
+| `compareFn` | [CompareFn](../wiki/Home#comparefn)<T\> | The function to determine the order of elements. |
+| `elements?` | `Iterable`<T\> | A set of elements to initialize the tree with. |
 
-**Returns:** [*AATree*](../wiki/Class:%20AATree)<T\>
+#### Defined in
 
-Defined in: [src/tree/aaTree.ts:54](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L54)
+[src/tree/aaTree.ts:56](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L56)
 
-\+ **new AATree**<T\>(`compareFn`: [*CompareFn*](../wiki/Home#comparefn)<T\>, `allowDuplicates`: *boolean*, `elements?`: *Iterable*<T\>): [*AATree*](../wiki/Class:%20AATree)<T\>
+• **new AATree**<T\>(`compareFn`, `allowDuplicates`, `elements?`)
 
 Instantiate a tree.
 
@@ -64,94 +64,114 @@ Instantiate a tree.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `compareFn` | [*CompareFn*](../wiki/Home#comparefn)<T\> | The function to determine the order of elements. |
-| `allowDuplicates` | *boolean* | Whether to allow duplicates |
-| `elements?` | *Iterable*<T\> | A set of elements to initialize the tree with. |
+| `compareFn` | [CompareFn](../wiki/Home#comparefn)<T\> | The function to determine the order of elements. |
+| `allowDuplicates` | `boolean` | Whether to allow duplicates |
+| `elements?` | `Iterable`<T\> | A set of elements to initialize the tree with. |
 
-**Returns:** [*AATree*](../wiki/Class:%20AATree)<T\>
+#### Defined in
 
-Defined in: [src/tree/aaTree.ts:61](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L61)
+[src/tree/aaTree.ts:63](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L63)
 
 ## Properties
 
 ### compare
 
-• `Protected` **compare**: [*CompareFn*](../wiki/Home#comparefn)<T\>
+• `Protected` **compare**: [CompareFn](../wiki/Home#comparefn)<T\>
 
 The function to determine the order of elements.
 
-Defined in: [src/tree/aaTree.ts:39](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L39)
+#### Defined in
+
+[src/tree/aaTree.ts:41](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L41)
 
 ___
 
 ### dupeWeight
 
-• `Protected` **dupeWeight**: *number*
+• `Protected` **dupeWeight**: `number`
 
 Indicates how to handle duplicates:
 - < 0 : Add to left subtree
 - = 0 : Do now allow duplicates
 - > 0 : Add to right subtree
 
-Defined in: [src/tree/aaTree.ts:46](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L46)
+#### Defined in
+
+[src/tree/aaTree.ts:48](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L48)
 
 ___
 
 ### length
 
-• `Protected` **length**: *number*
+• `Protected` **length**: `number`
 
 The number of elements in the list.
 
-Defined in: [src/tree/aaTree.ts:50](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L50)
+#### Defined in
+
+[src/tree/aaTree.ts:52](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L52)
 
 ___
 
 ### root
 
-• `Protected` **root**: *undefined* \| [*AATreeNode*](../wiki/Interface:%20AATreeNode)<T\>
+• `Protected` **root**: `undefined` \| [AATreeNode](../wiki/Interface:%20AATreeNode)<T\>
 
 The node at the "top" of the heap.
 
-Defined in: [src/tree/aaTree.ts:54](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L54)
+#### Defined in
+
+[src/tree/aaTree.ts:56](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L56)
 
 ## Accessors
 
 ### size
 
-• get **size**(): *number*
+• `get` **size**(): `number`
 
-The number of elements in the tree.
+The number of elements in the collection.
 
-**Returns:** *number*
+#### Returns
 
-Implementation of: [SortedTree](../wiki/Interface:%20SortedTree).[size](../wiki/Interface:%20SortedTree#size)
+`number`
 
-Defined in: [src/tree/aaTree.ts:180](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L180)
+#### Implementation of
+
+[SortedTree](../wiki/Interface:%20SortedTree).[size](../wiki/Interface:%20SortedTree#size)
+
+#### Defined in
+
+[src/tree/aaTree.ts:183](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L183)
 
 ## Methods
 
 ### [Symbol.iterator]
 
-▸ **[Symbol.iterator]**(): *Iterator*<T, any, undefined\>
+▸ **[Symbol.iterator]**(): `Iterator`<T, any, undefined\>
 
 Receive an iterator through the list.
 
 **Note:** Unexpected behavior can occur if the collection is modified during iteration.
 
-**Returns:** *Iterator*<T, any, undefined\>
+#### Returns
+
+`Iterator`<T, any, undefined\>
 
 An iterator through the list
 
-Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
+#### Implementation of
 
-Defined in: [src/tree/aaTree.ts:196](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L196)
+[SortedTree](../wiki/Interface:%20SortedTree).[[Symbol.iterator]](../wiki/Interface:%20SortedTree#%5Bsymbol.iterator%5D)
+
+#### Defined in
+
+[src/tree/aaTree.ts:199](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L199)
 
 ___
 
 ### add
 
-▸ **add**(`element`: T): *number*
+▸ **add**(`element`): [AATree](../wiki/Class:%20AATree)<T\>
 
 Inserts an element into the tree.
 
@@ -159,81 +179,83 @@ Inserts an element into the tree.
 
 | Name | Type |
 | :------ | :------ |
-| `element` | T |
+| `element` | `T` |
 
-**Returns:** *number*
+#### Returns
 
-Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
+[AATree](../wiki/Class:%20AATree)<T\>
 
-Defined in: [src/tree/aaTree.ts:85](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L85)
+#### Implementation of
+
+[SortedTree](../wiki/Interface:%20SortedTree).[add](../wiki/Interface:%20SortedTree#add)
+
+#### Defined in
+
+[src/tree/aaTree.ts:87](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L87)
 
 ___
 
 ### build
 
-▸ `Protected` **build**(`obj`: *Iterable*<T\>): *void*
+▸ `Protected` **build**(`obj`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `obj` | *Iterable*<T\> |
+| `obj` | `Iterable`<T\> |
 
-**Returns:** *void*
+#### Returns
 
-Defined in: [src/tree/aaTree.ts:210](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L210)
+`void`
+
+#### Defined in
+
+[src/tree/aaTree.ts:213](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L213)
 
 ___
 
 ### clear
 
-▸ **clear**(): *void*
+▸ **clear**(): `void`
 
-Remove all elements.
+Removes all elements.
 
-**Returns:** *void*
+#### Returns
 
-Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
+`void`
 
-Defined in: [src/tree/aaTree.ts:114](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L114)
+#### Implementation of
+
+[SortedTree](../wiki/Interface:%20SortedTree).[clear](../wiki/Interface:%20SortedTree#clear)
+
+#### Defined in
+
+[src/tree/aaTree.ts:117](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L117)
 
 ___
 
 ### comparator
 
-▸ **comparator**(): [*CompareFn*](../wiki/Home#comparefn)<T\>
+▸ **comparator**(): [CompareFn](../wiki/Home#comparefn)<T\>
 
-**Returns:** [*CompareFn*](../wiki/Home#comparefn)<T\>
+#### Returns
 
-Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
+[CompareFn](../wiki/Home#comparefn)<T\>
 
-Defined in: [src/tree/aaTree.ts:119](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L119)
+#### Implementation of
 
-___
+[SortedTree](../wiki/Interface:%20SortedTree).[comparator](../wiki/Interface:%20SortedTree#comparator)
 
-### contains
+#### Defined in
 
-▸ **contains**(`element`: T): *boolean*
-
-Check if an element is in the tree.
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `element` | T |
-
-**Returns:** *boolean*
-
-Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
-
-Defined in: [src/tree/aaTree.ts:123](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L123)
+[src/tree/aaTree.ts:122](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L122)
 
 ___
 
 ### delete
 
-▸ **delete**(`element`: T): *boolean*
+▸ **delete**(`element`): `boolean`
 
 Delete an element from the tree.
 
@@ -241,91 +263,153 @@ Delete an element from the tree.
 
 | Name | Type |
 | :------ | :------ |
-| `element` | T |
+| `element` | `T` |
 
-**Returns:** *boolean*
+#### Returns
 
-Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
+`boolean`
 
-Defined in: [src/tree/aaTree.ts:127](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L127)
+#### Implementation of
+
+[SortedTree](../wiki/Interface:%20SortedTree).[delete](../wiki/Interface:%20SortedTree#delete)
+
+#### Defined in
+
+[src/tree/aaTree.ts:126](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L126)
+
+___
+
+### has
+
+▸ **has**(`element`): `boolean`
+
+Check if an element is in the tree.
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `element` | `T` |
+
+#### Returns
+
+`boolean`
+
+#### Implementation of
+
+[SortedTree](../wiki/Interface:%20SortedTree).[has](../wiki/Interface:%20SortedTree#has)
+
+#### Defined in
+
+[src/tree/aaTree.ts:139](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L139)
 
 ___
 
 ### max
 
-▸ **max**(): *undefined* \| T
+▸ **max**(): `undefined` \| `T`
 
 Get the maximum element.
 
-**Returns:** *undefined* \| T
+#### Returns
 
-Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
+`undefined` \| `T`
 
-Defined in: [src/tree/aaTree.ts:140](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L140)
+#### Implementation of
+
+[SortedTree](../wiki/Interface:%20SortedTree).[max](../wiki/Interface:%20SortedTree#max)
+
+#### Defined in
+
+[src/tree/aaTree.ts:143](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L143)
 
 ___
 
 ### min
 
-▸ **min**(): *undefined* \| T
+▸ **min**(): `undefined` \| `T`
 
 Get the minimum element.
 
-**Returns:** *undefined* \| T
+#### Returns
 
-Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
+`undefined` \| `T`
 
-Defined in: [src/tree/aaTree.ts:144](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L144)
+#### Implementation of
+
+[SortedTree](../wiki/Interface:%20SortedTree).[min](../wiki/Interface:%20SortedTree#min)
+
+#### Defined in
+
+[src/tree/aaTree.ts:147](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L147)
 
 ___
 
 ### pop
 
-▸ **pop**(): *undefined* \| T
+▸ **pop**(): `undefined` \| `T`
 
 Remove the maximum element.
 
-**Returns:** *undefined* \| T
+#### Returns
 
-Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
+`undefined` \| `T`
 
-Defined in: [src/tree/aaTree.ts:148](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L148)
+#### Implementation of
+
+[SortedTree](../wiki/Interface:%20SortedTree).[pop](../wiki/Interface:%20SortedTree#pop)
+
+#### Defined in
+
+[src/tree/aaTree.ts:151](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L151)
 
 ___
 
 ### shift
 
-▸ **shift**(): *undefined* \| T
+▸ **shift**(): `undefined` \| `T`
 
 Remove the minimum element.
 
-**Returns:** *undefined* \| T
+#### Returns
 
-Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
+`undefined` \| `T`
 
-Defined in: [src/tree/aaTree.ts:164](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L164)
+#### Implementation of
+
+[SortedTree](../wiki/Interface:%20SortedTree).[shift](../wiki/Interface:%20SortedTree#shift)
+
+#### Defined in
+
+[src/tree/aaTree.ts:167](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L167)
 
 ___
 
 ### sorted
 
-▸ **sorted**(): *Iterable*<T\>
+▸ **sorted**(): `Iterable`<T\>
 
 Iterate through the tree in sorted order (i.e in-order traversal).
 
 **Note:** Unexpected behavior can occur if the collection is modified during iteration.
 
-**Returns:** *Iterable*<T\>
+#### Returns
 
-Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
+`Iterable`<T\>
 
-Defined in: [src/tree/aaTree.ts:184](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L184)
+#### Implementation of
+
+[SortedTree](../wiki/Interface:%20SortedTree).[sorted](../wiki/Interface:%20SortedTree#sorted)
+
+#### Defined in
+
+[src/tree/aaTree.ts:187](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L187)
 
 ___
 
 ### update
 
-▸ **update**(`curElement`: T, `newElement`: T): *boolean*
+▸ **update**(`curElement`, `newElement`): `boolean`
 
 Update a specific element.
 
@@ -333,11 +417,17 @@ Update a specific element.
 
 | Name | Type |
 | :------ | :------ |
-| `curElement` | T |
-| `newElement` | T |
+| `curElement` | `T` |
+| `newElement` | `T` |
 
-**Returns:** *boolean*
+#### Returns
 
-Implementation of: [SortedTree](../wiki/Interface:%20SortedTree)
+`boolean`
 
-Defined in: [src/tree/aaTree.ts:202](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/aaTree.ts#L202)
+#### Implementation of
+
+[SortedTree](../wiki/Interface:%20SortedTree).[update](../wiki/Interface:%20SortedTree#update)
+
+#### Defined in
+
+[src/tree/aaTree.ts:205](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/aaTree.ts#L205)

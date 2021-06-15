@@ -10,13 +10,13 @@ A linked list implementation of the [Stack](../wiki/Interface:%20Stack) interfac
 
 ## Implements
 
-- [*Stack*](../wiki/Interface:%20Stack)<T\>
+- [Stack](../wiki/Interface:%20Stack)<T\>
 
 ## Constructors
 
 ### constructor
 
-\+ **new LinkedStack**<T\>(`elements?`: *Iterable*<T\>): [*LinkedStack*](../wiki/Class:%20LinkedStack)<T\>
+• **new LinkedStack**<T\>(`elements?`)
 
 Instantiate the stack.
 
@@ -30,101 +30,133 @@ Instantiate the stack.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `elements?` | *Iterable*<T\> | A set of elements to initialize the stack with. |
+| `elements?` | `Iterable`<T\> | A set of elements to initialize the stack with. |
 
-**Returns:** [*LinkedStack*](../wiki/Class:%20LinkedStack)<T\>
+#### Defined in
 
-Defined in: [src/stack/linkedStack.ts:11](https://github.com/havelessbemore/dastal/blob/99eb870/src/stack/linkedStack.ts#L11)
+[src/stack/linkedStack.ts:11](https://github.com/havelessbemore/dastal/blob/e94627b/src/stack/linkedStack.ts#L11)
 
 ## Properties
 
 ### list
 
-• `Protected` **list**: [*List*](../wiki/Interface:%20List)<T\>
+• `Protected` **list**: [List](../wiki/Interface:%20List)<T\>
 
 The list containing every element.
 
-Defined in: [src/stack/linkedStack.ts:11](https://github.com/havelessbemore/dastal/blob/99eb870/src/stack/linkedStack.ts#L11)
+#### Defined in
+
+[src/stack/linkedStack.ts:11](https://github.com/havelessbemore/dastal/blob/e94627b/src/stack/linkedStack.ts#L11)
 
 ## Accessors
 
 ### size
 
-• get **size**(): *number*
+• `get` **size**(): `number`
 
-The number of elements in the stack
+The number of elements in the collection.
 
-**Returns:** *number*
+#### Returns
 
-Implementation of: [Stack](../wiki/Interface:%20Stack).[size](../wiki/Interface:%20Stack#size)
+`number`
 
-Defined in: [src/stack/linkedStack.ts:40](https://github.com/havelessbemore/dastal/blob/99eb870/src/stack/linkedStack.ts#L40)
+#### Implementation of
+
+[Stack](../wiki/Interface:%20Stack).[size](../wiki/Interface:%20Stack#size)
+
+#### Defined in
+
+[src/stack/linkedStack.ts:40](https://github.com/havelessbemore/dastal/blob/e94627b/src/stack/linkedStack.ts#L40)
 
 ## Methods
 
 ### [Symbol.iterator]
 
-▸ **[Symbol.iterator]**(): *Iterator*<T, any, undefined\>
+▸ **[Symbol.iterator]**(): `Iterator`<T, any, undefined\>
 
 Receive an iterator through the stack.
 
 **Note:** Unexpected behavior can occur if the collection is modified during iteration.
 
-**Returns:** *Iterator*<T, any, undefined\>
+#### Returns
+
+`Iterator`<T, any, undefined\>
 
 An iterator through the stack
 
-Implementation of: [Stack](../wiki/Interface:%20Stack)
+#### Implementation of
 
-Defined in: [src/stack/linkedStack.ts:50](https://github.com/havelessbemore/dastal/blob/99eb870/src/stack/linkedStack.ts#L50)
+[Stack](../wiki/Interface:%20Stack).[[Symbol.iterator]](../wiki/Interface:%20Stack#%5Bsymbol.iterator%5D)
+
+#### Defined in
+
+[src/stack/linkedStack.ts:50](https://github.com/havelessbemore/dastal/blob/e94627b/src/stack/linkedStack.ts#L50)
 
 ___
 
 ### clear
 
-▸ **clear**(): *void*
+▸ **clear**(): `void`
 
-Removes all elements from the stack
+Removes all elements.
 
-**Returns:** *void*
+#### Returns
 
-Implementation of: [Stack](../wiki/Interface:%20Stack)
+`void`
 
-Defined in: [src/stack/linkedStack.ts:24](https://github.com/havelessbemore/dastal/blob/99eb870/src/stack/linkedStack.ts#L24)
+#### Implementation of
+
+[Stack](../wiki/Interface:%20Stack).[clear](../wiki/Interface:%20Stack#clear)
+
+#### Defined in
+
+[src/stack/linkedStack.ts:24](https://github.com/havelessbemore/dastal/blob/e94627b/src/stack/linkedStack.ts#L24)
 
 ___
 
 ### peek
 
-▸ **peek**(): *undefined* \| T
+▸ **peek**(): `undefined` \| `T`
 
 Retrieves, but does not remove, the top of the stack
 
-**Returns:** *undefined* \| T
+#### Returns
 
-Implementation of: [Stack](../wiki/Interface:%20Stack)
+`undefined` \| `T`
 
-Defined in: [src/stack/linkedStack.ts:28](https://github.com/havelessbemore/dastal/blob/99eb870/src/stack/linkedStack.ts#L28)
+#### Implementation of
+
+[Stack](../wiki/Interface:%20Stack).[peek](../wiki/Interface:%20Stack#peek)
+
+#### Defined in
+
+[src/stack/linkedStack.ts:28](https://github.com/havelessbemore/dastal/blob/e94627b/src/stack/linkedStack.ts#L28)
 
 ___
 
 ### pop
 
-▸ **pop**(): *undefined* \| T
+▸ **pop**(): `undefined` \| `T`
 
 Retrieves and removes the top of the stack
 
-**Returns:** *undefined* \| T
+#### Returns
 
-Implementation of: [Stack](../wiki/Interface:%20Stack)
+`undefined` \| `T`
 
-Defined in: [src/stack/linkedStack.ts:32](https://github.com/havelessbemore/dastal/blob/99eb870/src/stack/linkedStack.ts#L32)
+#### Implementation of
+
+[Stack](../wiki/Interface:%20Stack).[pop](../wiki/Interface:%20Stack#pop)
+
+#### Defined in
+
+[src/stack/linkedStack.ts:32](https://github.com/havelessbemore/dastal/blob/e94627b/src/stack/linkedStack.ts#L32)
 
 ___
 
 ### push
 
-▸ **push**(`element`: T): *number*
+▸ **push**(`element`): `number`
 
 Inserts an element into the stack
 
@@ -132,10 +164,16 @@ Inserts an element into the stack
 
 | Name | Type |
 | :------ | :------ |
-| `element` | T |
+| `element` | `T` |
 
-**Returns:** *number*
+#### Returns
 
-Implementation of: [Stack](../wiki/Interface:%20Stack)
+`number`
 
-Defined in: [src/stack/linkedStack.ts:36](https://github.com/havelessbemore/dastal/blob/99eb870/src/stack/linkedStack.ts#L36)
+#### Implementation of
+
+[Stack](../wiki/Interface:%20Stack).[push](../wiki/Interface:%20Stack#push)
+
+#### Defined in
+
+[src/stack/linkedStack.ts:36](https://github.com/havelessbemore/dastal/blob/e94627b/src/stack/linkedStack.ts#L36)

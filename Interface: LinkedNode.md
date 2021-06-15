@@ -14,18 +14,22 @@ Each node links to its next neighbor.
 
 ### next
 
-• `Optional` **next**: [*LinkedNode*](../wiki/Interface:%20LinkedNode)<T\>
+• `Optional` **next**: [LinkedNode](../wiki/Interface:%20LinkedNode)<T\>
 
 A link to the node's neighbor.
 
-Defined in: [src/list/linkedNode.ts:10](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedNode.ts#L10)
+#### Defined in
+
+[src/list/linkedNode.ts:10](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/linkedNode.ts#L10)
 
 ___
 
 ### value
 
-• **value**: T
+• **value**: `T`
 
 The value of the node.
 
-Defined in: [src/list/linkedNode.ts:14](https://github.com/havelessbemore/dastal/blob/99eb870/src/list/linkedNode.ts#L14)
+#### Defined in
+
+[src/list/linkedNode.ts:14](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/linkedNode.ts#L14)

@@ -10,13 +10,13 @@ A linked list implementation of the [Queue](../wiki/Interface:%20Queue) interfac
 
 ## Implements
 
-- [*Queue*](../wiki/Interface:%20Queue)<T\>
+- [Queue](../wiki/Interface:%20Queue)<T\>
 
 ## Constructors
 
 ### constructor
 
-\+ **new LinkedQueue**<T\>(`elements?`: *Iterable*<T\>): [*LinkedQueue*](../wiki/Class:%20LinkedQueue)<T\>
+• **new LinkedQueue**<T\>(`elements?`)
 
 Instantiate the queue.
 
@@ -30,87 +30,113 @@ Instantiate the queue.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `elements?` | *Iterable*<T\> | A set of elements to initialize the queue with. |
+| `elements?` | `Iterable`<T\> | A set of elements to initialize the queue with. |
 
-**Returns:** [*LinkedQueue*](../wiki/Class:%20LinkedQueue)<T\>
+#### Defined in
 
-Defined in: [src/queue/linkedQueue.ts:11](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/linkedQueue.ts#L11)
+[src/queue/linkedQueue.ts:11](https://github.com/havelessbemore/dastal/blob/e94627b/src/queue/linkedQueue.ts#L11)
 
 ## Properties
 
 ### list
 
-• `Protected` **list**: [*List*](../wiki/Interface:%20List)<T\>
+• `Protected` **list**: [List](../wiki/Interface:%20List)<T\>
 
 The list containing every element.
 
-Defined in: [src/queue/linkedQueue.ts:11](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/linkedQueue.ts#L11)
+#### Defined in
+
+[src/queue/linkedQueue.ts:11](https://github.com/havelessbemore/dastal/blob/e94627b/src/queue/linkedQueue.ts#L11)
 
 ## Accessors
 
 ### size
 
-• get **size**(): *number*
+• `get` **size**(): `number`
 
-The number of elements in this queue
+The number of elements in the collection.
 
-**Returns:** *number*
+#### Returns
 
-Implementation of: [Queue](../wiki/Interface:%20Queue).[size](../wiki/Interface:%20Queue#size)
+`number`
 
-Defined in: [src/queue/linkedQueue.ts:37](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/linkedQueue.ts#L37)
+#### Implementation of
+
+[Queue](../wiki/Interface:%20Queue).[size](../wiki/Interface:%20Queue#size)
+
+#### Defined in
+
+[src/queue/linkedQueue.ts:37](https://github.com/havelessbemore/dastal/blob/e94627b/src/queue/linkedQueue.ts#L37)
 
 ## Methods
 
 ### [Symbol.iterator]
 
-▸ **[Symbol.iterator]**(): *Iterator*<T, any, undefined\>
+▸ **[Symbol.iterator]**(): `Iterator`<T, any, undefined\>
 
 Receive an iterator through the queue.
 
 **Note:** Unexpected behavior can occur if the collection is modified during iteration.
 
-**Returns:** *Iterator*<T, any, undefined\>
+#### Returns
+
+`Iterator`<T, any, undefined\>
 
 An iterator through the queue
 
-Implementation of: [Queue](../wiki/Interface:%20Queue)
+#### Implementation of
 
-Defined in: [src/queue/linkedQueue.ts:47](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/linkedQueue.ts#L47)
+[Queue](../wiki/Interface:%20Queue).[[Symbol.iterator]](../wiki/Interface:%20Queue#%5Bsymbol.iterator%5D)
+
+#### Defined in
+
+[src/queue/linkedQueue.ts:47](https://github.com/havelessbemore/dastal/blob/e94627b/src/queue/linkedQueue.ts#L47)
 
 ___
 
 ### clear
 
-▸ **clear**(): *void*
+▸ **clear**(): `void`
 
-Removes all elements from this queue
+Removes all elements.
 
-**Returns:** *void*
+#### Returns
 
-Implementation of: [Queue](../wiki/Interface:%20Queue)
+`void`
 
-Defined in: [src/queue/linkedQueue.ts:21](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/linkedQueue.ts#L21)
+#### Implementation of
+
+[Queue](../wiki/Interface:%20Queue).[clear](../wiki/Interface:%20Queue#clear)
+
+#### Defined in
+
+[src/queue/linkedQueue.ts:21](https://github.com/havelessbemore/dastal/blob/e94627b/src/queue/linkedQueue.ts#L21)
 
 ___
 
 ### dequeue
 
-▸ **dequeue**(): *undefined* \| T
+▸ **dequeue**(): `undefined` \| `T`
 
 Retrieves and removes the head of this queue
 
-**Returns:** *undefined* \| T
+#### Returns
 
-Implementation of: [Queue](../wiki/Interface:%20Queue)
+`undefined` \| `T`
 
-Defined in: [src/queue/linkedQueue.ts:25](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/linkedQueue.ts#L25)
+#### Implementation of
+
+[Queue](../wiki/Interface:%20Queue).[dequeue](../wiki/Interface:%20Queue#dequeue)
+
+#### Defined in
+
+[src/queue/linkedQueue.ts:25](https://github.com/havelessbemore/dastal/blob/e94627b/src/queue/linkedQueue.ts#L25)
 
 ___
 
 ### enqueue
 
-▸ **enqueue**(`element`: T): *number*
+▸ **enqueue**(`element`): `number`
 
 Inserts the specified value into this queue
 
@@ -118,24 +144,36 @@ Inserts the specified value into this queue
 
 | Name | Type |
 | :------ | :------ |
-| `element` | T |
+| `element` | `T` |
 
-**Returns:** *number*
+#### Returns
 
-Implementation of: [Queue](../wiki/Interface:%20Queue)
+`number`
 
-Defined in: [src/queue/linkedQueue.ts:29](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/linkedQueue.ts#L29)
+#### Implementation of
+
+[Queue](../wiki/Interface:%20Queue).[enqueue](../wiki/Interface:%20Queue#enqueue)
+
+#### Defined in
+
+[src/queue/linkedQueue.ts:29](https://github.com/havelessbemore/dastal/blob/e94627b/src/queue/linkedQueue.ts#L29)
 
 ___
 
 ### peek
 
-▸ **peek**(): *undefined* \| T
+▸ **peek**(): `undefined` \| `T`
 
 Retrieves, but does not remove, the head of this queue
 
-**Returns:** *undefined* \| T
+#### Returns
 
-Implementation of: [Queue](../wiki/Interface:%20Queue)
+`undefined` \| `T`
 
-Defined in: [src/queue/linkedQueue.ts:33](https://github.com/havelessbemore/dastal/blob/99eb870/src/queue/linkedQueue.ts#L33)
+#### Implementation of
+
+[Queue](../wiki/Interface:%20Queue).[peek](../wiki/Interface:%20Queue#peek)
+
+#### Defined in
+
+[src/queue/linkedQueue.ts:33](https://github.com/havelessbemore/dastal/blob/e94627b/src/queue/linkedQueue.ts#L33)

@@ -10,46 +10,56 @@ Represents a sorted tree data structure.
 
 ## Hierarchy
 
-- [*Tree*](../wiki/Interface:%20Tree)<T\>
+- [Tree](../wiki/Interface:%20Tree)<T\>
 
-- [*Sorted*](../wiki/Interface:%20Sorted)<T\>
+- [Sorted](../wiki/Interface:%20Sorted)<T\>
 
   ↳ **SortedTree**
 
 ## Implemented by
 
-- [*AATree*](../wiki/Class:%20AATree)
-- [*AVLTree*](../wiki/Class:%20AVLTree)
+- [AATree](../wiki/Class:%20AATree)
+- [AVLTree](../wiki/Class:%20AVLTree)
 
 ## Properties
 
 ### size
 
-• `Readonly` **size**: *number*
+• `Readonly` **size**: `number`
 
-The number of elements in the tree.
+The number of elements in the collection.
 
-Inherited from: [Tree](../wiki/Interface:%20Tree).[size](../wiki/Interface:%20Tree#size)
+#### Inherited from
 
-Defined in: [src/tree/tree.ts:60](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/tree.ts#L60)
+[Tree](../wiki/Interface:%20Tree).[size](../wiki/Interface:%20Tree#size)
+
+#### Defined in
+
+[src/collection/collection.ts:5](https://github.com/havelessbemore/dastal/blob/e94627b/src/collection/collection.ts#L5)
 
 ## Methods
 
 ### [Symbol.iterator]
 
-▸ **[Symbol.iterator]**(): *Iterator*<T, any, undefined\>
+▸ **[Symbol.iterator]**(): `Iterator`<T, any, undefined\>
 
-**Returns:** *Iterator*<T, any, undefined\>
+#### Returns
 
-Inherited from: [Tree](../wiki/Interface:%20Tree)
+`Iterator`<T, any, undefined\>
 
-Defined in: node_modules/typescript/lib/lib.es2015.iterable.d.ts:51
+#### Inherited from
+
+[Tree](../wiki/Interface:%20Tree).[[Symbol.iterator]](../wiki/Interface:%20Tree#%5Bsymbol.iterator%5D)
+
+#### Defined in
+
+node_modules/typescript/lib/lib.es2015.iterable.d.ts:51
 
 ___
 
 ### add
 
-▸ **add**(`element`: T): *number*
+▸ **add**(`element`): [SortedTree](../wiki/Interface:%20SortedTree)<T\>
 
 Inserts an element into the tree.
 
@@ -57,71 +67,67 @@ Inserts an element into the tree.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `element` | T | The element to be inserted. |
+| `element` | `T` | The element to be inserted. |
 
-**Returns:** *number*
+#### Returns
 
-The new size of the tree.
+[SortedTree](../wiki/Interface:%20SortedTree)<T\>
 
-Inherited from: [Tree](../wiki/Interface:%20Tree)
+The tree object.
 
-Defined in: [src/tree/tree.ts:36](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/tree.ts#L36)
+#### Inherited from
+
+[Tree](../wiki/Interface:%20Tree).[add](../wiki/Interface:%20Tree#add)
+
+#### Defined in
+
+[src/tree/tree.ts:38](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/tree.ts#L38)
 
 ___
 
 ### clear
 
-▸ **clear**(): *void*
+▸ **clear**(): `void`
 
-Remove all elements.
+Removes all elements.
 
-**Returns:** *void*
+#### Returns
 
-Inherited from: [Tree](../wiki/Interface:%20Tree)
+`void`
 
-Defined in: [src/tree/tree.ts:40](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/tree.ts#L40)
+#### Inherited from
+
+[Tree](../wiki/Interface:%20Tree).[clear](../wiki/Interface:%20Tree#clear)
+
+#### Defined in
+
+[src/tree/tree.ts:42](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/tree.ts#L42)
 
 ___
 
 ### comparator
 
-▸ **comparator**(): [*CompareFn*](../wiki/Home#comparefn)<T\>
+▸ **comparator**(): [CompareFn](../wiki/Home#comparefn)<T\>
 
-**Returns:** [*CompareFn*](../wiki/Home#comparefn)<T\>
+#### Returns
+
+[CompareFn](../wiki/Home#comparefn)<T\>
 
 The function with which elements are sorted
 
-Inherited from: [Sorted](../wiki/Interface:%20Sorted)
+#### Inherited from
 
-Defined in: [src/index.ts:47](https://github.com/havelessbemore/dastal/blob/99eb870/src/index.ts#L47)
+[Sorted](../wiki/Interface:%20Sorted).[comparator](../wiki/Interface:%20Sorted#comparator)
 
-___
+#### Defined in
 
-### contains
-
-▸ **contains**(`element`: T): *boolean*
-
-Check if an element is in the tree.
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `element` | T | The element to find. |
-
-**Returns:** *boolean*
-
-`true` if the element was found, otherwise `false`.
-
-Inherited from: [Tree](../wiki/Interface:%20Tree)
-
-Defined in: [src/tree/tree.ts:48](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/tree.ts#L48)
+[src/index.ts:59](https://github.com/havelessbemore/dastal/blob/e94627b/src/index.ts#L59)
 
 ___
 
 ### delete
 
-▸ **delete**(`element`: T): *boolean*
+▸ **delete**(`element`): `boolean`
 
 Delete an element from the tree.
 
@@ -129,83 +135,137 @@ Delete an element from the tree.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `element` | T | The element to delete. |
+| `element` | `T` | The element to delete. |
 
-**Returns:** *boolean*
+#### Returns
+
+`boolean`
 
 `true` if the element was found and deleted, otherwise `false`.
 
-Inherited from: [Tree](../wiki/Interface:%20Tree)
+#### Inherited from
 
-Defined in: [src/tree/tree.ts:56](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/tree.ts#L56)
+[Tree](../wiki/Interface:%20Tree).[delete](../wiki/Interface:%20Tree#delete)
+
+#### Defined in
+
+[src/tree/tree.ts:50](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/tree.ts#L50)
+
+___
+
+### has
+
+▸ **has**(`element`): `boolean`
+
+Check if an element is in the tree.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `element` | `T` | The element to find. |
+
+#### Returns
+
+`boolean`
+
+`true` if the element was found, otherwise `false`.
+
+#### Inherited from
+
+[Tree](../wiki/Interface:%20Tree).[has](../wiki/Interface:%20Tree#has)
+
+#### Defined in
+
+[src/tree/tree.ts:58](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/tree.ts#L58)
 
 ___
 
 ### max
 
-▸ **max**(): *undefined* \| T
+▸ **max**(): `undefined` \| `T`
 
 Get the maximum element.
 
-**Returns:** *undefined* \| T
+#### Returns
 
-Defined in: [src/tree/sortedTree.ts:11](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/sortedTree.ts#L11)
+`undefined` \| `T`
+
+#### Defined in
+
+[src/tree/sortedTree.ts:11](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/sortedTree.ts#L11)
 
 ___
 
 ### min
 
-▸ **min**(): *undefined* \| T
+▸ **min**(): `undefined` \| `T`
 
 Get the minimum element.
 
-**Returns:** *undefined* \| T
+#### Returns
 
-Defined in: [src/tree/sortedTree.ts:15](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/sortedTree.ts#L15)
+`undefined` \| `T`
+
+#### Defined in
+
+[src/tree/sortedTree.ts:15](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/sortedTree.ts#L15)
 
 ___
 
 ### pop
 
-▸ **pop**(): *undefined* \| T
+▸ **pop**(): `undefined` \| `T`
 
 Remove the maximum element.
 
-**Returns:** *undefined* \| T
+#### Returns
 
-Defined in: [src/tree/sortedTree.ts:19](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/sortedTree.ts#L19)
+`undefined` \| `T`
+
+#### Defined in
+
+[src/tree/sortedTree.ts:19](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/sortedTree.ts#L19)
 
 ___
 
 ### shift
 
-▸ **shift**(): *undefined* \| T
+▸ **shift**(): `undefined` \| `T`
 
 Remove the minimum element.
 
-**Returns:** *undefined* \| T
+#### Returns
 
-Defined in: [src/tree/sortedTree.ts:23](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/sortedTree.ts#L23)
+`undefined` \| `T`
+
+#### Defined in
+
+[src/tree/sortedTree.ts:23](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/sortedTree.ts#L23)
 
 ___
 
 ### sorted
 
-▸ **sorted**(): *Iterable*<T\>
+▸ **sorted**(): `Iterable`<T\>
 
 Iterate through the tree in sorted order (i.e in-order traversal).
 
 **Note:** Unexpected behavior can occur if the collection is modified during iteration.
 
-**Returns:** *Iterable*<T\>
+#### Returns
 
-Defined in: [src/tree/sortedTree.ts:29](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/sortedTree.ts#L29)
+`Iterable`<T\>
+
+#### Defined in
+
+[src/tree/sortedTree.ts:29](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/sortedTree.ts#L29)
 
 ___
 
 ### update
 
-▸ **update**(`curElement`: T, `newElement`: T): *boolean*
+▸ **update**(`curElement`, `newElement`): `boolean`
 
 Update a specific element.
 
@@ -213,13 +273,19 @@ Update a specific element.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `curElement` | T | The element to update. |
-| `newElement` | T | The new element to insert. |
+| `curElement` | `T` | The element to update. |
+| `newElement` | `T` | The new element to insert. |
 
-**Returns:** *boolean*
+#### Returns
+
+`boolean`
 
 `true` if curElement was found and updated, otherwise `false`.
 
-Inherited from: [Tree](../wiki/Interface:%20Tree)
+#### Inherited from
 
-Defined in: [src/tree/tree.ts:69](https://github.com/havelessbemore/dastal/blob/99eb870/src/tree/tree.ts#L69)
+[Tree](../wiki/Interface:%20Tree).[update](../wiki/Interface:%20Tree#update)
+
+#### Defined in
+
+[src/tree/tree.ts:67](https://github.com/havelessbemore/dastal/blob/e94627b/src/tree/tree.ts#L67)
