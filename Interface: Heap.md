@@ -52,7 +52,7 @@ Add & Remove
 
 ## Hierarchy
 
-- `Collection`<T\>
+- [Collection](../wiki/Interface:%20Collection)<T\>
 
 - [Sorted](../wiki/Interface:%20Sorted)<T\>
 
@@ -73,11 +73,11 @@ The number of elements in the collection.
 
 #### Inherited from
 
-Collection.size
+[Collection](../wiki/Interface:%20Collection).[size](../wiki/Interface:%20Collection#size)
 
 #### Defined in
 
-[src/collection/collection.ts:5](https://github.com/havelessbemore/dastal/blob/e94627b/src/collection/collection.ts#L5)
+[src/collection/collection.ts:5](https://github.com/havelessbemore/dastal/blob/2fe24da/src/collection/collection.ts#L5)
 
 ## Methods
 
@@ -91,7 +91,7 @@ Collection.size
 
 #### Inherited from
 
-Collection.\_\_@iterator
+[Collection](../wiki/Interface:%20Collection).[[Symbol.iterator]](../wiki/Interface:%20Collection#%5Bsymbol.iterator%5D)
 
 #### Defined in
 
@@ -119,7 +119,7 @@ The new size of the list.
 
 #### Defined in
 
-[src/heap/heap.ts:57](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/heap.ts#L57)
+[src/heap/heap.ts:57](https://github.com/havelessbemore/dastal/blob/2fe24da/src/heap/heap.ts#L57)
 
 ___
 
@@ -135,7 +135,7 @@ Removes all elements.
 
 #### Defined in
 
-[src/heap/heap.ts:61](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/heap.ts#L61)
+[src/heap/heap.ts:61](https://github.com/havelessbemore/dastal/blob/2fe24da/src/heap/heap.ts#L61)
 
 ___
 
@@ -155,7 +155,7 @@ The function with which elements are sorted
 
 #### Defined in
 
-[src/index.ts:59](https://github.com/havelessbemore/dastal/blob/e94627b/src/index.ts#L59)
+[src/index.ts:59](https://github.com/havelessbemore/dastal/blob/2fe24da/src/index.ts#L59)
 
 ___
 
@@ -179,7 +179,7 @@ Check if an element is in the heap.
 
 #### Defined in
 
-[src/heap/heap.ts:69](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/heap.ts#L69)
+[src/heap/heap.ts:69](https://github.com/havelessbemore/dastal/blob/2fe24da/src/heap/heap.ts#L69)
 
 ___
 
@@ -203,7 +203,7 @@ Delete an element from the heap.
 
 #### Defined in
 
-[src/heap/heap.ts:77](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/heap.ts#L77)
+[src/heap/heap.ts:77](https://github.com/havelessbemore/dastal/blob/2fe24da/src/heap/heap.ts#L77)
 
 ___
 
@@ -228,7 +228,7 @@ The heap.
 
 #### Defined in
 
-[src/heap/heap.ts:86](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/heap.ts#L86)
+[src/heap/heap.ts:86](https://github.com/havelessbemore/dastal/blob/2fe24da/src/heap/heap.ts#L86)
 
 ___
 
@@ -246,7 +246,7 @@ The element at the top of the heap or `undefined` if empty.
 
 #### Defined in
 
-[src/heap/heap.ts:92](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/heap.ts#L92)
+[src/heap/heap.ts:92](https://github.com/havelessbemore/dastal/blob/2fe24da/src/heap/heap.ts#L92)
 
 ___
 
@@ -264,7 +264,7 @@ The element at the top of the heap or `undefined` if empty.
 
 #### Defined in
 
-[src/heap/heap.ts:98](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/heap.ts#L98)
+[src/heap/heap.ts:98](https://github.com/havelessbemore/dastal/blob/2fe24da/src/heap/heap.ts#L98)
 
 ___
 
@@ -288,7 +288,7 @@ The new size of the heap.
 
 #### Defined in
 
-[src/heap/heap.ts:106](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/heap.ts#L106)
+[src/heap/heap.ts:106](https://github.com/havelessbemore/dastal/blob/2fe24da/src/heap/heap.ts#L106)
 
 ___
 
@@ -312,7 +312,7 @@ The element at the top of the heap.
 
 #### Defined in
 
-[src/heap/heap.ts:114](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/heap.ts#L114)
+[src/heap/heap.ts:114](https://github.com/havelessbemore/dastal/blob/2fe24da/src/heap/heap.ts#L114)
 
 ___
 
@@ -336,7 +336,7 @@ The element at the top of the heap or `undefined` if empty.
 
 #### Defined in
 
-[src/heap/heap.ts:122](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/heap.ts#L122)
+[src/heap/heap.ts:122](https://github.com/havelessbemore/dastal/blob/2fe24da/src/heap/heap.ts#L122)
 
 ___
 
@@ -354,7 +354,7 @@ Iterate through the heap in sorted order.
 
 #### Defined in
 
-[src/heap/heap.ts:128](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/heap.ts#L128)
+[src/heap/heap.ts:128](https://github.com/havelessbemore/dastal/blob/2fe24da/src/heap/heap.ts#L128)
 
 ___
 
@@ -379,4 +379,4 @@ Update a specific element.
 
 #### Defined in
 
-[src/heap/heap.ts:137](https://github.com/havelessbemore/dastal/blob/e94627b/src/heap/heap.ts#L137)
+[src/heap/heap.ts:137](https://github.com/havelessbemore/dastal/blob/2fe24da/src/heap/heap.ts#L137)

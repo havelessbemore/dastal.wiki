@@ -1,9 +1,11 @@
-## [dastal - v3.0.0](../wiki/Home)
+## [dastal - v4.0.0](../wiki/Home)
 
 
 ### Namespaces
 
-- [math](../wiki/Module:%20math)
+- [ArrayUtils](../wiki/Module:%20ArrayUtils)
+- [IteratorUtils](../wiki/Module:%20IteratorUtils)
+- [NumberUtils](../wiki/Module:%20NumberUtils)
 - [u32](../wiki/Module:%20u32)
 
 ### Classes
@@ -27,6 +29,7 @@
 - [AATreeNode](../wiki/Interface:%20AATreeNode)
 - [AVLTreeNode](../wiki/Interface:%20AVLTreeNode)
 - [BinaryTreeNode](../wiki/Interface:%20BinaryTreeNode)
+- [Collection](../wiki/Interface:%20Collection)
 - [DoublyLinkedNode](../wiki/Interface:%20DoublyLinkedNode)
 - [Heap](../wiki/Interface:%20Heap)
 - [LinkedNode](../wiki/Interface:%20LinkedNode)

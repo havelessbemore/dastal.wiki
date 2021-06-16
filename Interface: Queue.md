@@ -19,7 +19,7 @@ Every implementation should specify its ordering properties. Otherwise, insertio
 
 ## Hierarchy
 
-- `Collection`<T\>
+- [Collection](../wiki/Interface:%20Collection)<T\>
 
   ↳ **Queue**
 
@@ -38,11 +38,11 @@ The number of elements in the collection.
 
 #### Inherited from
 
-Collection.size
+[Collection](../wiki/Interface:%20Collection).[size](../wiki/Interface:%20Collection#size)
 
 #### Defined in
 
-[src/collection/collection.ts:5](https://github.com/havelessbemore/dastal/blob/e94627b/src/collection/collection.ts#L5)
+[src/collection/collection.ts:5](https://github.com/havelessbemore/dastal/blob/2fe24da/src/collection/collection.ts#L5)
 
 ## Methods
 
@@ -56,7 +56,7 @@ Collection.size
 
 #### Inherited from
 
-Collection.\_\_@iterator
+[Collection](../wiki/Interface:%20Collection).[[Symbol.iterator]](../wiki/Interface:%20Collection#%5Bsymbol.iterator%5D)
 
 #### Defined in
 
@@ -76,7 +76,7 @@ Removes all elements.
 
 #### Defined in
 
-[src/queue/queue.ts:19](https://github.com/havelessbemore/dastal/blob/e94627b/src/queue/queue.ts#L19)
+[src/queue/queue.ts:19](https://github.com/havelessbemore/dastal/blob/2fe24da/src/queue/queue.ts#L19)
 
 ___
 
@@ -94,7 +94,7 @@ The value at the head of the queue or `undefined` if this queue is empty.
 
 #### Defined in
 
-[src/queue/queue.ts:25](https://github.com/havelessbemore/dastal/blob/e94627b/src/queue/queue.ts#L25)
+[src/queue/queue.ts:25](https://github.com/havelessbemore/dastal/blob/2fe24da/src/queue/queue.ts#L25)
 
 ___
 
@@ -118,7 +118,7 @@ The new size of the queue
 
 #### Defined in
 
-[src/queue/queue.ts:33](https://github.com/havelessbemore/dastal/blob/e94627b/src/queue/queue.ts#L33)
+[src/queue/queue.ts:33](https://github.com/havelessbemore/dastal/blob/2fe24da/src/queue/queue.ts#L33)
 
 ___
 
@@ -136,4 +136,4 @@ The value at the head of the queue or `undefined` if this queue is empty.
 
 #### Defined in
 
-[src/queue/queue.ts:39](https://github.com/havelessbemore/dastal/blob/e94627b/src/queue/queue.ts#L39)
+[src/queue/queue.ts:39](https://github.com/havelessbemore/dastal/blob/2fe24da/src/queue/queue.ts#L39)

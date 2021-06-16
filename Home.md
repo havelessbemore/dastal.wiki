@@ -1,8 +1,11 @@
-# dastal - v3.0.0
+# dastal - v4.0.0
 
 ## Namespaces
 
-- [math](../wiki/Module:%20math)
+- [ArrayUtils](../wiki/Module:%20ArrayUtils)
+- [IteratorUtils](../wiki/Module:%20IteratorUtils)
+- [NumberUtils](../wiki/Module:%20NumberUtils)
+- [u32](../wiki/Module:%20u32)
 
 ## Classes
 
@@ -25,6 +28,7 @@
 - [AATreeNode](../wiki/Interface:%20AATreeNode)
 - [AVLTreeNode](../wiki/Interface:%20AVLTreeNode)
 - [BinaryTreeNode](../wiki/Interface:%20BinaryTreeNode)
+- [Collection](../wiki/Interface:%20Collection)
 - [DoublyLinkedNode](../wiki/Interface:%20DoublyLinkedNode)
 - [Heap](../wiki/Interface:%20Heap)
 - [LinkedNode](../wiki/Interface:%20LinkedNode)
@@ -77,7 +81,7 @@ the inputs, depending on the use case.
 
 #### Defined in
 
-[src/index.ts:21](https://github.com/havelessbemore/dastal/blob/e94627b/src/index.ts#L21)
+[src/index.ts:21](https://github.com/havelessbemore/dastal/blob/2fe24da/src/index.ts#L21)
 
 ___
 
@@ -119,4 +123,28 @@ A function used to determine the order of a set of elements.
 
 #### Defined in
 
-[src/index.ts:33](https://github.com/havelessbemore/dastal/blob/e94627b/src/index.ts#L33)
+[src/index.ts:33](https://github.com/havelessbemore/dastal/blob/2fe24da/src/index.ts#L33)
+
+## Functions
+
+### isCollection
+
+▸ **isCollection**(`obj`): obj is Collection<unknown\>
+
+Check if a value is a [Collection](../wiki/Interface:%20Collection).
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `obj` | `any` | The value to check. |
+
+#### Returns
+
+obj is Collection<unknown\>
+
+- `true` if obj is a Collection, `false` otherwise.
+
+#### Defined in
+
+[src/collection/index.ts:14](https://github.com/havelessbemore/dastal/blob/2fe24da/src/collection/index.ts#L14)

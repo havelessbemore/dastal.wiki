@@ -34,7 +34,7 @@ Instantiate the list.
 
 #### Defined in
 
-[src/list/arrayList.ts:13](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L13)
+[src/list/arrayList.ts:13](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L13)
 
 ## Properties
 
@@ -46,7 +46,7 @@ The array containing every element.
 
 #### Defined in
 
-[src/list/arrayList.ts:13](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L13)
+[src/list/arrayList.ts:13](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L13)
 
 ## Accessors
 
@@ -66,7 +66,7 @@ The number of elements in the collection.
 
 #### Defined in
 
-[src/list/arrayList.ts:116](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L116)
+[src/list/arrayList.ts:113](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L113)
 
 ## Methods
 
@@ -90,7 +90,7 @@ An iterator through the list
 
 #### Defined in
 
-[src/list/arrayList.ts:146](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L146)
+[src/list/arrayList.ts:136](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L136)
 
 ___
 
@@ -117,7 +117,7 @@ Add the element at the specified index.
 
 #### Defined in
 
-[src/list/arrayList.ts:23](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L23)
+[src/list/arrayList.ts:23](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L23)
 
 ___
 
@@ -144,7 +144,7 @@ Add elements at the specified index.
 
 #### Defined in
 
-[src/list/arrayList.ts:30](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L30)
+[src/list/arrayList.ts:30](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L30)
 
 ___
 
@@ -164,7 +164,7 @@ Removes all elements.
 
 #### Defined in
 
-[src/list/arrayList.ts:40](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L40)
+[src/list/arrayList.ts:37](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L37)
 
 ___
 
@@ -190,7 +190,7 @@ Combines the list with multiple iterables into a new list. Does not modify the e
 
 #### Defined in
 
-[src/list/arrayList.ts:44](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L44)
+[src/list/arrayList.ts:41](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L41)
 
 ___
 
@@ -224,7 +224,7 @@ the copied sequence will be trimmed to fit list.size
 
 #### Defined in
 
-[src/list/arrayList.ts:52](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L52)
+[src/list/arrayList.ts:49](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L49)
 
 ___
 
@@ -255,7 +255,7 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 #### Defined in
 
-[src/list/arrayList.ts:60](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L60)
+[src/list/arrayList.ts:57](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L57)
 
 ___
 
@@ -281,7 +281,7 @@ Return the element at the specified index.
 
 #### Defined in
 
-[src/list/arrayList.ts:67](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L67)
+[src/list/arrayList.ts:64](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L64)
 
 ___
 
@@ -308,7 +308,7 @@ Update the element at the specified index.
 
 #### Defined in
 
-[src/list/arrayList.ts:71](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L71)
+[src/list/arrayList.ts:68](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L68)
 
 ___
 
@@ -328,7 +328,7 @@ Retrieves and removes the end of the list.
 
 #### Defined in
 
-[src/list/arrayList.ts:80](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L80)
+[src/list/arrayList.ts:77](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L77)
 
 ___
 
@@ -354,7 +354,7 @@ Inserts the specified value into the end of the list
 
 #### Defined in
 
-[src/list/arrayList.ts:84](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L84)
+[src/list/arrayList.ts:81](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L81)
 
 ___
 
@@ -383,7 +383,7 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 #### Defined in
 
-[src/list/arrayList.ts:88](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L88)
+[src/list/arrayList.ts:85](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L85)
 
 ___
 
@@ -413,7 +413,7 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 #### Defined in
 
-[src/list/arrayList.ts:92](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L92)
+[src/list/arrayList.ts:89](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L89)
 
 ___
 
@@ -440,7 +440,7 @@ Update the element at the specified index.
 
 #### Defined in
 
-[src/list/arrayList.ts:103](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L103)
+[src/list/arrayList.ts:100](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L100)
 
 ___
 
@@ -460,7 +460,7 @@ Retrieves and removes the first element in the list.
 
 #### Defined in
 
-[src/list/arrayList.ts:112](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L112)
+[src/list/arrayList.ts:109](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L109)
 
 ___
 
@@ -490,7 +490,7 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 #### Defined in
 
-[src/list/arrayList.ts:120](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L120)
+[src/list/arrayList.ts:117](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L117)
 
 ___
 
@@ -516,7 +516,7 @@ Sorts the elements in place.
 
 #### Defined in
 
-[src/list/arrayList.ts:135](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L135)
+[src/list/arrayList.ts:125](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L125)
 
 ___
 
@@ -545,7 +545,7 @@ Returns any deleted elements.
 
 #### Defined in
 
-[src/list/arrayList.ts:124](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L124)
+[src/list/arrayList.ts:121](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L121)
 
 ___
 
@@ -571,7 +571,7 @@ Inserts the specified value into the front of the list
 
 #### Defined in
 
-[src/list/arrayList.ts:150](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L150)
+[src/list/arrayList.ts:140](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L140)
 
 ___
 
@@ -597,7 +597,7 @@ Update the elements of the list
 
 #### Defined in
 
-[src/list/arrayList.ts:154](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L154)
+[src/list/arrayList.ts:144](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L144)
 
 ▸ **update**(`min`, `callback`): [ArrayList](../wiki/Class:%20ArrayList)<T\>
 
@@ -623,7 +623,7 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 #### Defined in
 
-[src/list/arrayList.ts:155](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L155)
+[src/list/arrayList.ts:145](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L145)
 
 ▸ **update**(`min`, `max`, `callback`): [ArrayList](../wiki/Class:%20ArrayList)<T\>
 
@@ -650,7 +650,7 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 #### Defined in
 
-[src/list/arrayList.ts:156](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L156)
+[src/list/arrayList.ts:146](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L146)
 
 ___
 
@@ -682,4 +682,4 @@ end of the list. For example, -2 refers to the second to last element of the lis
 
 #### Defined in
 
-[src/list/arrayList.ts:184](https://github.com/havelessbemore/dastal/blob/e94627b/src/list/arrayList.ts#L184)
+[src/list/arrayList.ts:174](https://github.com/havelessbemore/dastal/blob/2fe24da/src/list/arrayList.ts#L174)

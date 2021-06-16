@@ -36,4 +36,4 @@ The object this method was called on
 
 #### Defined in
 
-[src/index.ts:50](https://github.com/havelessbemore/dastal/blob/e94627b/src/index.ts#L50)
+[src/index.ts:50](https://github.com/havelessbemore/dastal/blob/2fe24da/src/index.ts#L50)
