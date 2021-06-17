@@ -22,7 +22,7 @@ Get the number of bits set of a 32-bit unsigned number ([source](https://graphic
 
 #### Defined in
 
-[src/math/u32.ts:10](https://github.com/havelessbemore/dastal/blob/d5a812e/src/math/u32.ts#L10)
+[src/math/u32.ts:10](https://github.com/havelessbemore/dastal/blob/351eddf/src/math/u32.ts#L10)
 
 ___
 
@@ -48,7 +48,7 @@ The inverted number
 
 #### Defined in
 
-[src/math/u32.ts:27](https://github.com/havelessbemore/dastal/blob/d5a812e/src/math/u32.ts#L27)
+[src/math/u32.ts:27](https://github.com/havelessbemore/dastal/blob/351eddf/src/math/u32.ts#L27)
 
 ___
 
@@ -72,7 +72,7 @@ Example: 8 (1000) -> true
 
 #### Defined in
 
-[src/math/u32.ts:38](https://github.com/havelessbemore/dastal/blob/d5a812e/src/math/u32.ts#L38)
+[src/math/u32.ts:38](https://github.com/havelessbemore/dastal/blob/351eddf/src/math/u32.ts#L38)
 
 ___
 
@@ -96,7 +96,7 @@ The lowest bit set
 
 #### Defined in
 
-[src/math/u32.ts:48](https://github.com/havelessbemore/dastal/blob/d5a812e/src/math/u32.ts#L48)
+[src/math/u32.ts:48](https://github.com/havelessbemore/dastal/blob/351eddf/src/math/u32.ts#L48)
 
 ___
 
@@ -120,7 +120,7 @@ Get the Least Significant Power of a 32-bit unsigned number
 
 #### Defined in
 
-[src/math/u32.ts:62](https://github.com/havelessbemore/dastal/blob/d5a812e/src/math/u32.ts#L62)
+[src/math/u32.ts:62](https://github.com/havelessbemore/dastal/blob/351eddf/src/math/u32.ts#L62)
 
 ___
 
@@ -144,7 +144,7 @@ Example: 54 (110110) -> 6 (000110)
 
 #### Defined in
 
-[src/math/u32.ts:72](https://github.com/havelessbemore/dastal/blob/d5a812e/src/math/u32.ts#L72)
+[src/math/u32.ts:72](https://github.com/havelessbemore/dastal/blob/351eddf/src/math/u32.ts#L72)
 
 ___
 
@@ -168,7 +168,7 @@ Get the Most Significant Bit of a 32-bit unsigned number
 
 #### Defined in
 
-[src/math/u32.ts:93](https://github.com/havelessbemore/dastal/blob/d5a812e/src/math/u32.ts#L93)
+[src/math/u32.ts:93](https://github.com/havelessbemore/dastal/blob/351eddf/src/math/u32.ts#L93)
 
 ___
 
@@ -192,7 +192,7 @@ Get the Most Significant Power of a 32-bit unsigned number
 
 #### Defined in
 
-[src/math/u32.ts:108](https://github.com/havelessbemore/dastal/blob/d5a812e/src/math/u32.ts#L108)
+[src/math/u32.ts:108](https://github.com/havelessbemore/dastal/blob/351eddf/src/math/u32.ts#L108)
 
 ___
 
@@ -216,7 +216,7 @@ Example: 50 (110010) -> 48 (110000)
 
 #### Defined in
 
-[src/math/u32.ts:123](https://github.com/havelessbemore/dastal/blob/d5a812e/src/math/u32.ts#L123)
+[src/math/u32.ts:123](https://github.com/havelessbemore/dastal/blob/351eddf/src/math/u32.ts#L123)
 
 ___
 
@@ -240,7 +240,7 @@ Example: 50 (110010) -> 19 (010011)
 
 #### Defined in
 
-[src/math/u32.ts:138](https://github.com/havelessbemore/dastal/blob/d5a812e/src/math/u32.ts#L138)
+[src/math/u32.ts:138](https://github.com/havelessbemore/dastal/blob/351eddf/src/math/u32.ts#L138)
 
 ___
 
@@ -262,4 +262,4 @@ Turn a number into an unsigned 32-bit number
 
 #### Defined in
 
-[src/math/u32.ts:150](https://github.com/havelessbemore/dastal/blob/d5a812e/src/math/u32.ts#L150)
+[src/math/u32.ts:150](https://github.com/havelessbemore/dastal/blob/351eddf/src/math/u32.ts#L150)

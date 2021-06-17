@@ -36,7 +36,7 @@ Construct a new segment tree
 
 #### Defined in
 
-[src/segmentTree/inOrderSegmentTree.ts:33](https://github.com/havelessbemore/dastal/blob/d5a812e/src/segmentTree/inOrderSegmentTree.ts#L33)
+[src/segmentTree/inOrderSegmentTree.ts:33](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/inOrderSegmentTree.ts#L33)
 
 ## Properties
 
@@ -48,7 +48,7 @@ The set of elements and aggregation nodes for the tree
 
 #### Defined in
 
-[src/segmentTree/inOrderSegmentTree.ts:29](https://github.com/havelessbemore/dastal/blob/d5a812e/src/segmentTree/inOrderSegmentTree.ts#L29)
+[src/segmentTree/inOrderSegmentTree.ts:29](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/inOrderSegmentTree.ts#L29)
 
 ___
 
@@ -60,7 +60,7 @@ The function used to aggregate elements
 
 #### Defined in
 
-[src/segmentTree/inOrderSegmentTree.ts:33](https://github.com/havelessbemore/dastal/blob/d5a812e/src/segmentTree/inOrderSegmentTree.ts#L33)
+[src/segmentTree/inOrderSegmentTree.ts:33](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/inOrderSegmentTree.ts#L33)
 
 ___
 
@@ -74,7 +74,7 @@ n elements require 2n memory.
 
 #### Defined in
 
-[src/segmentTree/inOrderSegmentTree.ts:25](https://github.com/havelessbemore/dastal/blob/d5a812e/src/segmentTree/inOrderSegmentTree.ts#L25)
+[src/segmentTree/inOrderSegmentTree.ts:25](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/inOrderSegmentTree.ts#L25)
 
 ## Accessors
 
@@ -94,7 +94,7 @@ The number of elements in the collection.
 
 #### Defined in
 
-[src/segmentTree/inOrderSegmentTree.ts:107](https://github.com/havelessbemore/dastal/blob/d5a812e/src/segmentTree/inOrderSegmentTree.ts#L107)
+[src/segmentTree/inOrderSegmentTree.ts:107](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/inOrderSegmentTree.ts#L107)
 
 ## Methods
 
@@ -114,7 +114,7 @@ Return an iterator through the tree's elements
 
 #### Defined in
 
-[src/segmentTree/inOrderSegmentTree.ts:114](https://github.com/havelessbemore/dastal/blob/d5a812e/src/segmentTree/inOrderSegmentTree.ts#L114)
+[src/segmentTree/inOrderSegmentTree.ts:114](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/inOrderSegmentTree.ts#L114)
 
 ___
 
@@ -136,7 +136,7 @@ A helper method used to build the tree
 
 #### Defined in
 
-[src/segmentTree/inOrderSegmentTree.ts:160](https://github.com/havelessbemore/dastal/blob/d5a812e/src/segmentTree/inOrderSegmentTree.ts#L160)
+[src/segmentTree/inOrderSegmentTree.ts:160](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/inOrderSegmentTree.ts#L160)
 
 ___
 
@@ -156,7 +156,7 @@ Removes all elements.
 
 #### Defined in
 
-[src/segmentTree/inOrderSegmentTree.ts:46](https://github.com/havelessbemore/dastal/blob/d5a812e/src/segmentTree/inOrderSegmentTree.ts#L46)
+[src/segmentTree/inOrderSegmentTree.ts:46](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/inOrderSegmentTree.ts#L46)
 
 ___
 
@@ -176,7 +176,7 @@ Retrieves and removes the last element
 
 #### Defined in
 
-[src/segmentTree/inOrderSegmentTree.ts:50](https://github.com/havelessbemore/dastal/blob/d5a812e/src/segmentTree/inOrderSegmentTree.ts#L50)
+[src/segmentTree/inOrderSegmentTree.ts:50](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/inOrderSegmentTree.ts#L50)
 
 ___
 
@@ -202,7 +202,7 @@ Appends an element to the tree
 
 #### Defined in
 
-[src/segmentTree/inOrderSegmentTree.ts:68](https://github.com/havelessbemore/dastal/blob/d5a812e/src/segmentTree/inOrderSegmentTree.ts#L68)
+[src/segmentTree/inOrderSegmentTree.ts:68](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/inOrderSegmentTree.ts#L68)
 
 ___
 
@@ -229,7 +229,7 @@ Get the aggregated result of a given range in the tree
 
 #### Defined in
 
-[src/segmentTree/inOrderSegmentTree.ts:81](https://github.com/havelessbemore/dastal/blob/d5a812e/src/segmentTree/inOrderSegmentTree.ts#L81)
+[src/segmentTree/inOrderSegmentTree.ts:81](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/inOrderSegmentTree.ts#L81)
 
 ___
 
@@ -252,7 +252,7 @@ A helper method to update complete aggregation nodes for an index
 
 #### Defined in
 
-[src/segmentTree/inOrderSegmentTree.ts:168](https://github.com/havelessbemore/dastal/blob/d5a812e/src/segmentTree/inOrderSegmentTree.ts#L168)
+[src/segmentTree/inOrderSegmentTree.ts:168](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/inOrderSegmentTree.ts#L168)
 
 ___
 
@@ -280,4 +280,4 @@ Update the elements of a given range in the tree
 
 #### Defined in
 
-[src/segmentTree/inOrderSegmentTree.ts:120](https://github.com/havelessbemore/dastal/blob/d5a812e/src/segmentTree/inOrderSegmentTree.ts#L120)
+[src/segmentTree/inOrderSegmentTree.ts:120](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/inOrderSegmentTree.ts#L120)

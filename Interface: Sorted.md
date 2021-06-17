@@ -30,4 +30,4 @@ The function with which elements are sorted
 
 #### Defined in
 
-[src/index.ts:59](https://github.com/havelessbemore/dastal/blob/d5a812e/src/index.ts#L59)
+[src/index.ts:59](https://github.com/havelessbemore/dastal/blob/351eddf/src/index.ts#L59)

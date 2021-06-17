@@ -49,7 +49,7 @@ Instantiate a tree.
 
 #### Defined in
 
-[src/tree/avlTree.ts:56](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L56)
+[src/tree/avlTree.ts:56](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L56)
 
 • **new AVLTree**<T\>(`compareFn`, `allowDuplicates`, `elements?`)
 
@@ -71,7 +71,7 @@ Instantiate a tree.
 
 #### Defined in
 
-[src/tree/avlTree.ts:63](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L63)
+[src/tree/avlTree.ts:63](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L63)
 
 ## Properties
 
@@ -83,7 +83,7 @@ The function to determine the order of elements.
 
 #### Defined in
 
-[src/tree/avlTree.ts:41](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L41)
+[src/tree/avlTree.ts:41](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L41)
 
 ___
 
@@ -98,7 +98,7 @@ Indicates how to handle duplicates:
 
 #### Defined in
 
-[src/tree/avlTree.ts:48](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L48)
+[src/tree/avlTree.ts:48](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L48)
 
 ___
 
@@ -110,7 +110,7 @@ The number of elements in the list.
 
 #### Defined in
 
-[src/tree/avlTree.ts:52](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L52)
+[src/tree/avlTree.ts:52](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L52)
 
 ___
 
@@ -122,7 +122,7 @@ The root of the tree.
 
 #### Defined in
 
-[src/tree/avlTree.ts:56](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L56)
+[src/tree/avlTree.ts:56](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L56)
 
 ## Accessors
 
@@ -142,7 +142,7 @@ The number of elements in the collection.
 
 #### Defined in
 
-[src/tree/avlTree.ts:180](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L180)
+[src/tree/avlTree.ts:180](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L180)
 
 ## Methods
 
@@ -166,7 +166,7 @@ An iterator through the list
 
 #### Defined in
 
-[src/tree/avlTree.ts:196](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L196)
+[src/tree/avlTree.ts:196](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L196)
 
 ___
 
@@ -192,7 +192,7 @@ Inserts an element into the tree.
 
 #### Defined in
 
-[src/tree/avlTree.ts:88](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L88)
+[src/tree/avlTree.ts:88](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L88)
 
 ___
 
@@ -212,7 +212,7 @@ ___
 
 #### Defined in
 
-[src/tree/avlTree.ts:210](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L210)
+[src/tree/avlTree.ts:210](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L210)
 
 ___
 
@@ -232,7 +232,7 @@ Removes all elements.
 
 #### Defined in
 
-[src/tree/avlTree.ts:120](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L120)
+[src/tree/avlTree.ts:120](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L120)
 
 ___
 
@@ -250,7 +250,7 @@ ___
 
 #### Defined in
 
-[src/tree/avlTree.ts:125](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L125)
+[src/tree/avlTree.ts:125](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L125)
 
 ___
 
@@ -276,7 +276,7 @@ Delete an element from the tree.
 
 #### Defined in
 
-[src/tree/avlTree.ts:129](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L129)
+[src/tree/avlTree.ts:129](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L129)
 
 ___
 
@@ -302,7 +302,7 @@ Check if an element is in the tree.
 
 #### Defined in
 
-[src/tree/avlTree.ts:140](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L140)
+[src/tree/avlTree.ts:140](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L140)
 
 ___
 
@@ -322,7 +322,7 @@ Get the maximum element.
 
 #### Defined in
 
-[src/tree/avlTree.ts:144](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L144)
+[src/tree/avlTree.ts:144](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L144)
 
 ___
 
@@ -342,7 +342,7 @@ Get the minimum element.
 
 #### Defined in
 
-[src/tree/avlTree.ts:148](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L148)
+[src/tree/avlTree.ts:148](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L148)
 
 ___
 
@@ -362,7 +362,7 @@ Remove the maximum element.
 
 #### Defined in
 
-[src/tree/avlTree.ts:152](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L152)
+[src/tree/avlTree.ts:152](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L152)
 
 ___
 
@@ -382,7 +382,7 @@ Remove the minimum element.
 
 #### Defined in
 
-[src/tree/avlTree.ts:166](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L166)
+[src/tree/avlTree.ts:166](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L166)
 
 ___
 
@@ -404,7 +404,7 @@ Iterate through the tree in sorted order (i.e in-order traversal).
 
 #### Defined in
 
-[src/tree/avlTree.ts:184](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L184)
+[src/tree/avlTree.ts:184](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L184)
 
 ___
 
@@ -431,4 +431,4 @@ Update a specific element.
 
 #### Defined in
 
-[src/tree/avlTree.ts:202](https://github.com/havelessbemore/dastal/blob/d5a812e/src/tree/avlTree.ts#L202)
+[src/tree/avlTree.ts:202](https://github.com/havelessbemore/dastal/blob/351eddf/src/tree/avlTree.ts#L202)
