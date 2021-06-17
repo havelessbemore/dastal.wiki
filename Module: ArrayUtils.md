@@ -16,7 +16,7 @@ submit a pull request with details supporting a new max length.
 
 #### Defined in
 
-src/collection/arrayUtils.ts:13
+[src/collection/arrayUtils.ts:13](https://github.com/havelessbemore/dastal/blob/d5a812e/src/collection/arrayUtils.ts#L13)
 
 ___
 
@@ -35,7 +35,7 @@ please submit a bug with your environment details and a new max length.
 
 #### Defined in
 
-src/collection/arrayUtils.ts:24
+[src/collection/arrayUtils.ts:24](https://github.com/havelessbemore/dastal/blob/d5a812e/src/collection/arrayUtils.ts#L24)
 
 ## Functions
 
@@ -65,7 +65,7 @@ obj is T[]
 
 #### Defined in
 
-src/collection/arrayUtils.ts:32
+[src/collection/arrayUtils.ts:32](https://github.com/havelessbemore/dastal/blob/d5a812e/src/collection/arrayUtils.ts#L32)
 
 ___
 
@@ -98,7 +98,7 @@ obj is T[]
 
 #### Defined in
 
-src/collection/arrayUtils.ts:45
+[src/collection/arrayUtils.ts:45](https://github.com/havelessbemore/dastal/blob/d5a812e/src/collection/arrayUtils.ts#L45)
 
 ___
 
@@ -133,4 +133,4 @@ Contrary to Array.splice, this will not throw an error if too many new elements 
 
 #### Defined in
 
-src/collection/arrayUtils.ts:63
+[src/collection/arrayUtils.ts:63](https://github.com/havelessbemore/dastal/blob/d5a812e/src/collection/arrayUtils.ts#L63)

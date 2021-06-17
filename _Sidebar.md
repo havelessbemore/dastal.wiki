@@ -1,4 +1,4 @@
-## [dastal - v4.0.0](../wiki/Home)
+## [dastal - v4.1.0](../wiki/Home)
 
 
 ### Namespaces
@@ -6,6 +6,7 @@
 - [ArrayUtils](../wiki/Module:%20ArrayUtils)
 - [IteratorUtils](../wiki/Module:%20IteratorUtils)
 - [NumberUtils](../wiki/Module:%20NumberUtils)
+- [StringUtils](../wiki/Module:%20StringUtils)
 - [u32](../wiki/Module:%20u32)
 
 ### Classes
