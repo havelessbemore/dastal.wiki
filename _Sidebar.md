@@ -1,4 +1,4 @@
-## [dastal - v4.1.1](../wiki/Home)
+## [dastal - v4.1.2](../wiki/Home)
 
 
 ### Namespaces

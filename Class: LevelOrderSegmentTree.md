@@ -1,7 +1,8 @@
 # Class: LevelOrderSegmentTree<T\>
 
 A [SegmentTree](../wiki/Interface:%20SegmentTree) with entries stored in level-order traversal.
-Memory usage: n elements require between 2n-1 to 4(n-1)-1 entries
+
+Memory usage: n elements require n - 1 + 2**(⌊log<sub>2</sub>(n-1)⌋ + 1) space.
 
 ## Type parameters
 
@@ -36,7 +37,7 @@ Construct a new [SegmentTree](../wiki/Interface:%20SegmentTree)
 
 #### Defined in
 
-[src/segmentTree/levelOrderSegmentTree.ts:39](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L39)
+[src/segmentTree/levelOrderSegmentTree.ts:34](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/segmentTree/levelOrderSegmentTree.ts#L34)
 
 ## Properties
 
@@ -48,7 +49,7 @@ The internal array used to store elements and aggregation nodes
 
 #### Defined in
 
-[src/segmentTree/levelOrderSegmentTree.ts:27](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L27)
+[src/segmentTree/levelOrderSegmentTree.ts:22](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/segmentTree/levelOrderSegmentTree.ts#L22)
 
 ___
 
@@ -60,7 +61,7 @@ The function used to aggregate elements
 
 #### Defined in
 
-[src/segmentTree/levelOrderSegmentTree.ts:31](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L31)
+[src/segmentTree/levelOrderSegmentTree.ts:26](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/segmentTree/levelOrderSegmentTree.ts#L26)
 
 ___
 
@@ -72,7 +73,7 @@ The used length (size) of our internal array
 
 #### Defined in
 
-[src/segmentTree/levelOrderSegmentTree.ts:35](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L35)
+[src/segmentTree/levelOrderSegmentTree.ts:30](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/segmentTree/levelOrderSegmentTree.ts#L30)
 
 ___
 
@@ -84,21 +85,7 @@ The start index for the lowest level
 
 #### Defined in
 
-[src/segmentTree/levelOrderSegmentTree.ts:39](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L39)
-
-___
-
-### MAX\_SIZE
-
-▪ `Static` `Readonly` **MAX\_SIZE**: `number`
-
-The maximum number of elements that can be added.
-
-n elements require 2^⌈log2(2n)⌉ - 1 memory:
-
-#### Defined in
-
-[src/segmentTree/levelOrderSegmentTree.ts:23](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L23)
+[src/segmentTree/levelOrderSegmentTree.ts:34](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/segmentTree/levelOrderSegmentTree.ts#L34)
 
 ## Accessors
 
@@ -118,7 +105,7 @@ The number of elements in the collection.
 
 #### Defined in
 
-[src/segmentTree/levelOrderSegmentTree.ts:123](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L123)
+[src/segmentTree/levelOrderSegmentTree.ts:118](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/segmentTree/levelOrderSegmentTree.ts#L118)
 
 ## Methods
 
@@ -138,7 +125,7 @@ Return an iterator through the elements
 
 #### Defined in
 
-[src/segmentTree/levelOrderSegmentTree.ts:130](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L130)
+[src/segmentTree/levelOrderSegmentTree.ts:125](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/segmentTree/levelOrderSegmentTree.ts#L125)
 
 ___
 
@@ -161,7 +148,7 @@ A helper method to aggregate a range of elements
 
 #### Defined in
 
-[src/segmentTree/levelOrderSegmentTree.ts:160](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L160)
+[src/segmentTree/levelOrderSegmentTree.ts:155](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/segmentTree/levelOrderSegmentTree.ts#L155)
 
 ___
 
@@ -183,7 +170,7 @@ A helper method used to build the tree
 
 #### Defined in
 
-[src/segmentTree/levelOrderSegmentTree.ts:180](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L180)
+[src/segmentTree/levelOrderSegmentTree.ts:175](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/segmentTree/levelOrderSegmentTree.ts#L175)
 
 ___
 
@@ -203,7 +190,7 @@ Removes all elements.
 
 #### Defined in
 
-[src/segmentTree/levelOrderSegmentTree.ts:54](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L54)
+[src/segmentTree/levelOrderSegmentTree.ts:49](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/segmentTree/levelOrderSegmentTree.ts#L49)
 
 ___
 
@@ -219,7 +206,7 @@ Shift the tree down a level
 
 #### Defined in
 
-[src/segmentTree/levelOrderSegmentTree.ts:227](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L227)
+[src/segmentTree/levelOrderSegmentTree.ts:224](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/segmentTree/levelOrderSegmentTree.ts#L224)
 
 ___
 
@@ -239,7 +226,7 @@ Retrieves and removes the last element
 
 #### Defined in
 
-[src/segmentTree/levelOrderSegmentTree.ts:60](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L60)
+[src/segmentTree/levelOrderSegmentTree.ts:55](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/segmentTree/levelOrderSegmentTree.ts#L55)
 
 ___
 
@@ -265,7 +252,7 @@ Appends an element to the tree
 
 #### Defined in
 
-[src/segmentTree/levelOrderSegmentTree.ts:77](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L77)
+[src/segmentTree/levelOrderSegmentTree.ts:72](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/segmentTree/levelOrderSegmentTree.ts#L72)
 
 ___
 
@@ -292,7 +279,7 @@ Get the aggregated result of a given range in the tree
 
 #### Defined in
 
-[src/segmentTree/levelOrderSegmentTree.ts:95](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L95)
+[src/segmentTree/levelOrderSegmentTree.ts:90](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/segmentTree/levelOrderSegmentTree.ts#L90)
 
 ___
 
@@ -308,7 +295,7 @@ Shift the tree to the highest non-full level
 
 #### Defined in
 
-[src/segmentTree/levelOrderSegmentTree.ts:256](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L256)
+[src/segmentTree/levelOrderSegmentTree.ts:254](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/segmentTree/levelOrderSegmentTree.ts#L254)
 
 ___
 
@@ -336,4 +323,4 @@ Update the elements of a given range in the tree
 
 #### Defined in
 
-[src/segmentTree/levelOrderSegmentTree.ts:136](https://github.com/havelessbemore/dastal/blob/351eddf/src/segmentTree/levelOrderSegmentTree.ts#L136)
+[src/segmentTree/levelOrderSegmentTree.ts:131](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/segmentTree/levelOrderSegmentTree.ts#L131)
