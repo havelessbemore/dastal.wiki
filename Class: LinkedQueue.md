@@ -34,7 +34,7 @@ Instantiate the queue.
 
 #### Defined in
 
-[src/queue/linkedQueue.ts:11](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/queue/linkedQueue.ts#L11)
+[src/queue/linkedQueue.ts:11](https://github.com/havelessbemore/dastal/blob/5081892/src/queue/linkedQueue.ts#L11)
 
 ## Properties
 
@@ -46,7 +46,7 @@ The list containing every element.
 
 #### Defined in
 
-[src/queue/linkedQueue.ts:11](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/queue/linkedQueue.ts#L11)
+[src/queue/linkedQueue.ts:11](https://github.com/havelessbemore/dastal/blob/5081892/src/queue/linkedQueue.ts#L11)
 
 ## Accessors
 
@@ -66,7 +66,7 @@ The number of elements in the collection.
 
 #### Defined in
 
-[src/queue/linkedQueue.ts:37](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/queue/linkedQueue.ts#L37)
+[src/queue/linkedQueue.ts:37](https://github.com/havelessbemore/dastal/blob/5081892/src/queue/linkedQueue.ts#L37)
 
 ## Methods
 
@@ -90,7 +90,7 @@ An iterator through the queue
 
 #### Defined in
 
-[src/queue/linkedQueue.ts:47](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/queue/linkedQueue.ts#L47)
+[src/queue/linkedQueue.ts:47](https://github.com/havelessbemore/dastal/blob/5081892/src/queue/linkedQueue.ts#L47)
 
 ___
 
@@ -110,7 +110,7 @@ Removes all elements.
 
 #### Defined in
 
-[src/queue/linkedQueue.ts:21](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/queue/linkedQueue.ts#L21)
+[src/queue/linkedQueue.ts:21](https://github.com/havelessbemore/dastal/blob/5081892/src/queue/linkedQueue.ts#L21)
 
 ___
 
@@ -130,7 +130,7 @@ Retrieves and removes the head of this queue
 
 #### Defined in
 
-[src/queue/linkedQueue.ts:25](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/queue/linkedQueue.ts#L25)
+[src/queue/linkedQueue.ts:25](https://github.com/havelessbemore/dastal/blob/5081892/src/queue/linkedQueue.ts#L25)
 
 ___
 
@@ -156,7 +156,7 @@ Inserts the specified value into this queue
 
 #### Defined in
 
-[src/queue/linkedQueue.ts:29](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/queue/linkedQueue.ts#L29)
+[src/queue/linkedQueue.ts:29](https://github.com/havelessbemore/dastal/blob/5081892/src/queue/linkedQueue.ts#L29)
 
 ___
 
@@ -176,4 +176,4 @@ Retrieves, but does not remove, the head of this queue
 
 #### Defined in
 
-[src/queue/linkedQueue.ts:33](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/queue/linkedQueue.ts#L33)
+[src/queue/linkedQueue.ts:33](https://github.com/havelessbemore/dastal/blob/5081892/src/queue/linkedQueue.ts#L33)

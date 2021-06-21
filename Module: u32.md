@@ -8,7 +8,7 @@ Bit hacks for 32-bit unsigned numbers.
 
 ▸ **bitsSet**(`a`): `number`
 
-Get the number of bits set of a 32-bit unsigned number ([source](https://graphics.stanford.edu/~seander/bithacks.html#CountBitsSetKernighan))
+Get the number of bits set of a 32-bit unsigned number ([source](https://graphics.stanford.edu/~seander/bithacks.html#CountBitsSetParallel))
 
 #### Parameters
 
@@ -22,7 +22,7 @@ Get the number of bits set of a 32-bit unsigned number ([source](https://graphic
 
 #### Defined in
 
-[src/math/u32.ts:10](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/math/u32.ts#L10)
+[src/math/u32.ts:10](https://github.com/havelessbemore/dastal/blob/5081892/src/math/u32.ts#L10)
 
 ___
 
@@ -48,7 +48,7 @@ The inverted number
 
 #### Defined in
 
-[src/math/u32.ts:27](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/math/u32.ts#L27)
+[src/math/u32.ts:24](https://github.com/havelessbemore/dastal/blob/5081892/src/math/u32.ts#L24)
 
 ___
 
@@ -72,7 +72,7 @@ Example: 8 (1000) -> true
 
 #### Defined in
 
-[src/math/u32.ts:38](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/math/u32.ts#L38)
+[src/math/u32.ts:35](https://github.com/havelessbemore/dastal/blob/5081892/src/math/u32.ts#L35)
 
 ___
 
@@ -96,7 +96,7 @@ The lowest bit set
 
 #### Defined in
 
-[src/math/u32.ts:48](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/math/u32.ts#L48)
+[src/math/u32.ts:45](https://github.com/havelessbemore/dastal/blob/5081892/src/math/u32.ts#L45)
 
 ___
 
@@ -120,7 +120,7 @@ Get the Least Significant Power of a 32-bit unsigned number
 
 #### Defined in
 
-[src/math/u32.ts:62](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/math/u32.ts#L62)
+[src/math/u32.ts:55](https://github.com/havelessbemore/dastal/blob/5081892/src/math/u32.ts#L55)
 
 ___
 
@@ -144,7 +144,53 @@ Example: 54 (110110) -> 6 (000110)
 
 #### Defined in
 
-[src/math/u32.ts:72](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/math/u32.ts#L72)
+[src/math/u32.ts:65](https://github.com/havelessbemore/dastal/blob/5081892/src/math/u32.ts#L65)
+
+___
+
+### lzb
+
+▸ **lzb**(`a`): `number`
+
+Get the Least Zeroed Bit of a 32-bit unsigned number
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `a` | `number` |
+
+#### Returns
+
+`number`
+
+#### Defined in
+
+[src/math/u32.ts:73](https://github.com/havelessbemore/dastal/blob/5081892/src/math/u32.ts#L73)
+
+___
+
+### lzp
+
+▸ **lzp**(`a`): `number`
+
+Get the Least Zeroed Power of a 32-bit unsigned number
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `a` | `number` |
+
+#### Returns
+
+`number`
+
+2**lzb(a)
+
+#### Defined in
+
+[src/math/u32.ts:83](https://github.com/havelessbemore/dastal/blob/5081892/src/math/u32.ts#L83)
 
 ___
 
@@ -168,7 +214,7 @@ Get the Most Significant Bit of a 32-bit unsigned number
 
 #### Defined in
 
-[src/math/u32.ts:93](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/math/u32.ts#L93)
+[src/math/u32.ts:104](https://github.com/havelessbemore/dastal/blob/5081892/src/math/u32.ts#L104)
 
 ___
 
@@ -192,7 +238,7 @@ Get the Most Significant Power of a 32-bit unsigned number
 
 #### Defined in
 
-[src/math/u32.ts:108](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/math/u32.ts#L108)
+[src/math/u32.ts:114](https://github.com/havelessbemore/dastal/blob/5081892/src/math/u32.ts#L114)
 
 ___
 
@@ -216,7 +262,7 @@ Example: 50 (110010) -> 48 (110000)
 
 #### Defined in
 
-[src/math/u32.ts:123](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/math/u32.ts#L123)
+[src/math/u32.ts:129](https://github.com/havelessbemore/dastal/blob/5081892/src/math/u32.ts#L129)
 
 ___
 
@@ -240,7 +286,7 @@ Example: 50 (110010) -> 19 (010011)
 
 #### Defined in
 
-[src/math/u32.ts:138](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/math/u32.ts#L138)
+[src/math/u32.ts:144](https://github.com/havelessbemore/dastal/blob/5081892/src/math/u32.ts#L144)
 
 ___
 
@@ -262,4 +308,4 @@ Turn a number into an unsigned 32-bit number
 
 #### Defined in
 
-[src/math/u32.ts:150](https://github.com/havelessbemore/dastal/blob/20d3f8b/src/math/u32.ts#L150)
+[src/math/u32.ts:156](https://github.com/havelessbemore/dastal/blob/5081892/src/math/u32.ts#L156)
